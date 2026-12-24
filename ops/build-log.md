@@ -7,7 +7,7 @@ The build specification and the design mock are kept outside this repository. Re
 - [x] 1. Repository, scripts, tests, Velo files, preview (24 December 2026)
 - [x] 2. Seed content: 18 articles, 10 events, local only (24 December 2026)
 - [x] 2b. Yuiichiro saw the 18 titles and said yes to a public repository without the specification and the mock (24 December 2026)
-- [ ] 3. Wix build (needs a yes, and a time when the editor is free)
+- [x] 3. Wix build, saved as a draft and not published: 2 collections, 4 pages, code files, `jobs.config`, one line in `masterPage.js` (24 December 2026)
 - [ ] 4. Launch (needs a yes to publish)
 - [ ] 5. Hand-over: schedule prompts, final report. `ops/INDEXING.md` is written and not run
 - [ ] 6. Press releases, only with an RSS URL (D7)
@@ -44,7 +44,14 @@ D1 to D11 are followed as written in the build file. Yuiichiro was told on 24 De
 - Ten entries, the limit for one run. Further candidates are in `events/candidates.tsv` as `todo`. No official page was found for HRFest Singapore 2027.
 
 **Wix**
-- `ops/WIX_SETUP.md` is not written: a browser tool is available, so the Wix build can be done in the editor.
+- `ops/WIX_SETUP.md` is not written: a browser tool is available, so the Wix build was done in the editor.
+- The Review Events (Item) page was made as a new page with the section pasted from the article page, because a copied page cannot change its collection.
+- The site had no `jobs.config`, so the file of this repository is used as it is.
+- `reviewText.js` adds space between paragraphs, because Wix removes the margins of text blocks.
+- None of the four pages is in the site menu.
+- Checked in the Wix preview: all four pages on desktop and in the mobile view, no errors in the console of the pages where it was opened. Not checked there, because the preview does not take a query string: `/review?topic=` and `/review?country=`.
+- To check after publishing, besides the list in the build file: the fonts of the article text (the editor preview shows a substitute font), the topic and country lists, and that `/review/events` opens the calendar and not an event page.
+- The seed articles have `publishAt` times from 13:00 to 21:30 SGT on 24 December 2026, so the import brings them in one by one.
 
 ## Refused by the site (not worked around)
 
