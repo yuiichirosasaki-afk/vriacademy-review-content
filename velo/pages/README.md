@@ -44,4 +44,4 @@ Place and size each element in the mobile editor too.
 | `velo/backend/reviewImport.js`, `velo/backend/eventsImport.js` | Backend |
 | `velo/backend/jobs.config` | Backend. If the site already has a `jobs.config`, add the two jobs to it; do not replace the file |
 
-`masterPage.js` belongs to the main site and is not in this repository. One line was changed for the Review (line 255, `&& key !== 'review'`): it stops the site code from adding hreflang links to the Review pages, which have no Japanese edition.
+`masterPage.js` belongs to the main site and is not in this repository. It also holds the block "VRIAcademy Review link (English site only)", which adds the link to the Review in the menus and the footer. One line was changed for the Review (line 255, `&& key !== 'review'`): it stops the site code from adding hreflang links to the Review pages, which have no Japanese edition.
