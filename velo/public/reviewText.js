@@ -16,7 +16,7 @@ export const SANS = "font-family:'IBM Plex Sans',system-ui,sans-serif";
 export function styler(mobile) {
   const S = (desk, mob) => (mobile ? mob : desk);
   const gap = (px) => `<p style="font-size:${px}px; line-height:1"><span>&nbsp;</span></p>`;
-  const kicker = (text, color) => `<h2 style="font-size:12px; letter-spacing:0.1em; line-height:1.4"><span style="${SANS}; color:${color || NAVY}"><strong>${text}</strong></span></h2>`;
+  const kicker = (text, color) => `<h2 style="font-size:12px; letter-spacing:0.1em; line-height:1.4"><span style="${SANS}; color:${color || NAVY}"><strong>${text}</strong></span></h2>${gap(5)}`;
   const note = (html) => `<p style="font-size:12px; line-height:1.55"><span style="${SANS}; color:${SUB}">${html}</span></p>`;
   const link = (href, text, color) => `<a href="${esc(href)}"><span style="color:${color || MUTED}">${esc(text)}</span></a>`;
   const outLink = (href, text, rel) => `<a href="${esc(href)}" target="_blank" rel="${rel || 'noopener nofollow'}"><span style="color:${ACCENT}"><u>${esc(text)}</u></span></a>`;
@@ -30,12 +30,20 @@ export function styler(mobile) {
     const size = o.size || S(17, 16);
     const font = o.sans ? SANS : SERIF;
     const li = (mark, indent, inner) => `<p style="font-size:${o.listSize || size}px; line-height:1.65; margin-left:${indent}px; text-indent:-${indent}px"><span style="${o.listSans ? SANS : font}; color:${TEXT}">${mark}&nbsp;&nbsp;${inner}</span></p>`;
-    return String(html || '')
+    // Wix text elements have no space between blocks, so the space is written as small empty lines.
+    const spaced = (out) => out
+      .replace(/(<\/p>|<\/h3>)\s*(?=<p |<h3 )/g, (m, end, at, all) => {
+        const next = all.slice(at + m.length);
+        if (next.startsWith('<h3')) return end + gap(20);
+        if (end === '</h3>') return end + gap(5);
+        return end + gap(/^<p [^>]*text-indent/.test(next) ? 5 : 11);
+      });
+    return spaced(String(html || '')
       .replace(/<ol>([\s\S]*?)<\/ol>/g, (m, inner) => { let n = 0; return inner.replace(/<li>([\s\S]*?)<\/li>/g, (mm, x) => li(`<strong>${++n}.</strong>`, 24, x)); })
       .replace(/<ul>([\s\S]*?)<\/ul>/g, (m, inner) => inner.replace(/<li>([\s\S]*?)<\/li>/g, (mm, x) => li('•', 18, x)))
       .replace(/<p>/g, `<p style="font-size:${size}px; line-height:1.65"><span style="${font}; color:${TEXT}">`).replace(/<\/p>/g, '</span></p>')
       .replace(/<h3>/g, `<h3 style="font-size:${o.h3 || S(23, 20)}px; line-height:1.3"><span style="${SERIF}; color:${NAVY}"><strong>`).replace(/<\/h3>/g, '</strong></span></h3>')
-      .replace(/<a\s[^>]*?href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g, `<a href="$1" target="_blank" rel="noopener${o.nofollow ? ' nofollow' : ''}"><span style="color:${ACCENT}"><u>$2</u></span></a>`);
+      .replace(/<a\s[^>]*?href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g, `<a href="$1" target="_blank" rel="noopener${o.nofollow ? ' nofollow' : ''}"><span style="color:${ACCENT}"><u>$2</u></span></a>`));
   };
   return { S, gap, kicker, note, link, outLink, crumbs, h1, lead, body };
 }
