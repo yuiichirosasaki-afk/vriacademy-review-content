@@ -9,7 +9,7 @@ The build specification and the design mock are kept outside this repository. Re
 - [x] 2b. Yuiichiro saw the 18 titles and said yes to a public repository without the specification and the mock (24 December 2026)
 - [x] 3. Wix build, saved as a draft and not published: 2 collections, 4 pages, code files, `jobs.config`, one line in `masterPage.js` (24 December 2026)
 - [x] 4. Launch: published 24 December 2026, about 14:26 JST, with Yuiichiro's yes
-- [ ] 5. Hand-over: schedule prompts, final report. `ops/INDEXING.md` is written and not run
+- [x] 5. Hand-over: schedule prompts in `ops/SCHEDULES.md` (no schedule is set up yet), final report given on 24 December 2026. `ops/INDEXING.md` is written and not run
 - [ ] 6. Press releases, only with an RSS URL (D7)
 
 ## Defaults
@@ -59,7 +59,8 @@ D1 to D11 are followed as written in the build file. Yuiichiro was told on 24 De
 - The hourly import works: the articles due at 13:30 and 14:00 SGT were on the site without a manual run. The guide and an event were checked in a phone view as well.
 - Found on phones: the pictures in "Related" are stretched to the height of the headline and cut off. Fixed in `review-ui.js` (`align-self`) and live since the third publish.
 - Link from the main site, with Yuiichiro's yes: a block in `masterPage.js` headed "VRIAcademy Review link" adds "Review" after "Blog" in the desktop and phone menus and under "Trainer" in the footer. It runs in English only; `/ja` is unchanged. The other text of the main pages is the same as before.
-- Open: the home page of the main site names cohorts from 12 January and 24 February 2027, `/pricing` names 12 January and 13 April. `house.json` follows `/pricing`. Yuiichiro decides which is right.
+- Decided by Yuiichiro on 24 December 2026: the second cohort starts on 13 April 2027, as `/pricing` and `house.json` say. The Review stays as it is. The home page of the main site still says 24 February and is left alone.
+- Google, 24 December 2026, about 19:00 JST: `/review`, `/review/events` and the first article are "unknown to Google", which is normal on the first day. The live test says `/review` can be indexed. No indexing was requested. The sitemap lists every published article and event, but not the two list pages `/review` and `/review/events`; Google finds them through the links on the main site.
 
 ## Refused by the site (not worked around)
 
