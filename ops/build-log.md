@@ -55,7 +55,7 @@ D1 to D11 are followed as written in the build file. Yuiichiro was told on 24 De
 
 **After publishing (24 December 2026)**
 - Checked: `/review`, a topic, a country, both together, `/review/events`, an article, an event, and `/ja/review`: status 200, own title and description, canonical link to the English URL, no hreflang. Headline and analysis are in the HTML without scripts. The article fonts are right. `/`, `/pricing`, `/ja`, `/blog` and `/ja/pricing` have the same text and head data as before.
-- Found: the front page and the topic and country lists carried the Course and FAQPage data of the main site. `reviewIndex.js` now sets a `CollectionPage`. It has to be put into both list pages in Wix and published again, which needs a yes.
+- Found: the front page and the topic and country lists carried the Course and FAQPage data of the main site. `reviewIndex.js` now sets a `CollectionPage`. It was put into both list pages and published again the same day, with Yuiichiro's yes; the pages now carry only their own data, and the main pages are unchanged.
 
 ## Refused by the site (not worked around)
 
