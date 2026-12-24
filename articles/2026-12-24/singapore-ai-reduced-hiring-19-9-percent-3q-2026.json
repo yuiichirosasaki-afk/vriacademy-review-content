@@ -1,0 +1,62 @@
+{
+  "slug": "singapore-ai-reduced-hiring-19-9-percent-3q-2026",
+  "title": "Singapore: 19.9% of AI-Adopting Firms Report Reduced Hiring in 3Q 2026, Up From 8.5% in 1Q",
+  "category": "Hiring & Retention",
+  "countries": [
+    "Singapore"
+  ],
+  "articleType": "analysis",
+  "dek": "Singapore's labour market kept growing in the third quarter of 2026, but the Ministry of Manpower says AI's effect on jobs is becoming more visible among the firms that use it. For HR teams, the report is less about layoffs than about which roles are still being opened.",
+  "summaryHtml": "<ul><li>Total employment rose by 25,100 in 3Q 2026, after an increase of 11,400 in 2Q, according to the Ministry of Manpower's Labour Market Report of 21 December 2026.</li><li>The share of firms adopting AI went from 21.1% in 1Q to 26.6% in 3Q. Among those adopters, 19.9% reported reduced hiring and 16.1% reduced headcount.</li><li>Retrenchments rose from 4,620 to 4,890, or 2.1 per 1,000 employees.</li><li>Vacancies for professionals, managers, executives and technicians (PMETs) fell for a second quarter, to 37,100 in September.</li><li>In October, 36.2% of firms planned to hire within three months, down from 42.3% in September; 12.8% planned to raise wages.</li></ul>",
+  "analysisHtml": "<h3>The 19.9% is a share of adopters, not of all firms</h3><p>The figure in the headline is easy to misread. It covers firms that have adopted AI, and those are about a quarter of all firms. Multiplying the two shares gives roughly 5% of firms that use AI and report reduced hiring. That is our own arithmetic, and it is only a rough guide, but it explains how total employment can grow while the AI figures worsen. The direction matters more than the level: the share reporting reduced hiring more than doubled in two quarters, and so did the share reporting reduced headcount, which stood at 6.2% in 1Q.</p><h3>Fewer openings are harder to see than layoffs</h3><p>A retrenchment is counted and discussed. A vacancy that is never opened is not. The report shows both at once: the retrenchment rate moved only from 2.0 to 2.1 per 1,000 employees, while PMET vacancies went from 43,000 in March to 39,300 in June and 37,100 in September. Entry-level PMET vacancies slipped from 31,700 to 30,000 between June and September. The ministry does not say that AI caused the fall in vacancies, and the data do not show it. Restructuring remains the main stated reason for retrenchment.</p><h3>Redesign is still the most common change</h3><p>Among adopters, 23.5% said they had redesigned jobs, 17.5% had created AI-related roles and 17.4% had redeployed workers. A firm can give more than one answer, so these shares should not be added together. They suggest that many employers are changing the content of jobs before the number of people. NTUC Assistant Secretary-General Yeo Wan Ling called for employers to bring workers into the conversation early and to invest in their training.</p><h3>What to watch in the next quarter</h3><p>The hiring and pay plans are the most cautious part of the report. The share of firms intending to raise wages, 12.8% in October, is the lowest since the series began in 2021. One month can be noise, since hiring intentions were lower still in August at 30.5%. If both stay low into 2027, retention may become easier for employers and job changes harder for employees. The report does not break down the AI results by company size in the text we read, so smaller firms should be careful about applying the averages to themselves.</p>",
+  "actionHtml": "<h3>For HR Directors</h3><ol><li>List the vacancies closed or left unfilled in the past two quarters and record the reason for each. Without that, nobody can say whether AI played a part.</li><li>Ask departments that use AI tools which tasks have changed, before they ask for fewer or different people.</li></ol><h3>For Talent Leads</h3><ol><li>Review entry-level job descriptions. If routine tasks have gone, say what a new graduate will do and learn instead.</li><li>Tell hiring managers that a larger pool of applicants does not shorten the search for scarce skills.</li></ol>",
+  "faqHtml": "<h3>How many workers were retrenched in Singapore in 3Q 2026?</h3><p>4,890, compared with 4,620 in 2Q 2026, according to the Ministry of Manpower. The rate was 2.1 per 1,000 employees.</p><h3>Is AI causing layoffs in Singapore?</h3><p>Among firms that adopted AI, 16.1% reported reduced headcount in 3Q 2026. The ministry names business reorganisation or restructuring as the main driver of retrenchment overall.</p><h3>What was Singapore's unemployment rate in September 2026?</h3><p>2.0% overall, 3.0% for residents and 3.1% for citizens.</p>",
+  "dataFigure": "19.9%",
+  "dataLabel": "of AI-adopting firms report reduced hiring, 3Q 2026",
+  "dataSource": "Ministry of Manpower, 21 December 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "1Q 2026",
+        "value": 8.5,
+        "display": "8.5%"
+      },
+      {
+        "label": "3Q 2026",
+        "value": 19.9,
+        "display": "19.9%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ministry of Manpower, Singapore",
+      "title": "Labour Market Report – Third Quarter 2026",
+      "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026",
+      "date": "21 December 2026"
+    },
+    {
+      "name": "NTUC",
+      "title": "Labour Market Report: Retrenchments rise in Q3 2026; more firms report reduced hiring due to AI",
+      "url": "https://www.ntuc.org.sg/uportal/news/Labour-Market-Report-Retrenchments-rise-in-Q3-2026-more-firms-report-reduced-hiring-due-to-AI",
+      "date": "21 December 2026"
+    }
+  ],
+  "audience": [
+    "HR Director",
+    "Talent Lead",
+    "HR Business Partner"
+  ],
+  "tags": [
+    "AI",
+    "Retrenchment",
+    "Vacancies",
+    "Ministry of Manpower",
+    "HR Tech"
+  ],
+  "seoTitle": "Singapore 3Q 2026: AI Adopters Report Reduced Hiring",
+  "seoDescription": "Singapore's 3Q 2026 labour report: 19.9% of AI-adopting firms reduced hiring, retrenchments reached 4,890 and PMET vacancies fell. What HR should check.",
+  "publishAt": "2026-12-24T21:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/singapore-ai-reduced-hiring-19-9-percent-3q-2026.jpg"
+}

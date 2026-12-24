@@ -1,0 +1,69 @@
+{
+  "slug": "indonesia-jakarta-minimum-wage-2027-7-1-percent",
+  "title": "Jakarta's 2027 Minimum Wage Is Rp6,136,941, Up 7.1%: What Employers Across Indonesia Should Check",
+  "category": "Pay & Benefits",
+  "countries": [
+    "Indonesia"
+  ],
+  "articleType": "analysis",
+  "dek": "Jakarta's provincial minimum wage rises by 7.1% on 1 January 2027. For many employers in Indonesia, however, a city, regency or sector rate decides the wage, and some provinces have set much larger increases.",
+  "summaryHtml": "<ul><li>Governor's Decree No. 1270 of 2026 sets Jakarta's provincial minimum wage (UMP) for 2027 at Rp6,136,941, Governor Pramono Anung Wibowo said on 20 November 2026.</li><li>That is Rp407,065, or 7.1%, more than the Rp5,729,876 of 2026. The previous increase was 6.1%.</li><li>The provincial, city and sector minimums for 2027 take effect on 1 January 2027, according to ANTARA.</li><li>Other provinces moved further: Industry.co.id lists 29.44% for West Java and 42.15% for Bali.</li></ul>",
+  "analysisHtml": "<h3>The provincial figure is often not the one that applies</h3><p>Indonesia has several layers: the provincial minimum (UMP), the city or regency minimum (UMK) and sector minimums at both levels. Where a higher local rate exists, the provincial figure is only the background. The industrial area of Bekasi, east of Jakarta, shows why. Its city wage council recommended Rp6,480,058 for 2027, above Jakarta's figure, Industry.co.id reported in November. That was a recommendation awaiting the governor of West Java, and we have not seen the final decree. An employer with sites on both sides of the city border needs two confirmed numbers, not one.</p><h3>Why the increases differ so much</h3><p>Under the new employment law, minimum wages follow either an estimate of decent living needs or a formula with inflation, economic growth and an index between 0.5 and 1. Law firm ABNR writes that the higher of the two applies. Where wages were far below the estimated living needs, the second route produces a jump. That may explain why a province with a low starting point can rise by 29% or 42% while Jakarta rises by 7%. A large percentage therefore says as much about the old level as about the new one.</p><h3>Pay above the minimum comes under pressure</h3><p>In Jakarta, 7.1% is more than one point above the previous year's rise. Employees who earn a little more than the minimum will compare. If the first grade moves and the second does not, the reward for two or three years of experience can disappear within one payroll run. No decree answers how far to pass the increase upwards. It is a budget decision, and it is better taken before the January payslips than after them.</p><h3>What remains uncertain</h3><p>The calculation is not always agreed. In Bekasi City, Industry.co.id reports, representatives of the employers' association Apindo left the council meeting after a vote on the index, while unions say the minutes remain valid. ANTARA also reports that wages in micro and small businesses are set by agreement, at 50% of the applicable minimum. We relied on ANTARA for the Jakarta decree; the text itself was not available to us at the time of writing. For other provinces, use the figures in the governor's decree and not a list from a website, because the list we used was compiled up to 21 November 2026 and does not cover every province.</p>",
+  "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Write down the city or regency of each worksite and find the 2027 decree that applies to it, including any sector rate.</li><li>List all employees below the new amount and those up to 10% above it.</li><li>Test the January payroll with the new figures before the cut-off date.</li></ol><h3>For HR Directors and CFOs</h3><ol><li>Decide whether the second and third pay grades move, and record the reason.</li><li>Prepare a short explanation for employees in provinces where the change is small compared with the figures in the news.</li></ol>",
+  "faqHtml": "<h3>What is the minimum wage in Jakarta in 2027?</h3><p>Rp6,136,941 a month from 1 January 2027, up 7.1% from Rp5,729,876.</p><h3>What is the difference between UMP and UMK?</h3><p>UMP is the minimum for a province. UMK is the minimum for a city or regency and is usually higher in industrial areas.</p><h3>Do small businesses have to pay the UMP?</h3><p>ANTARA reports that micro and small businesses set wages by agreement, at 50% of the applicable minimum wage. Check the definition of these businesses before relying on this.</p>",
+  "dataFigure": "7.1%",
+  "dataLabel": "rise in Jakarta's minimum wage for 2027",
+  "dataSource": "Governor of Jakarta, reported by ANTARA, 20 November 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "2026",
+        "value": 5729876,
+        "display": "Rp5.73m"
+      },
+      {
+        "label": "2027",
+        "value": 6136941,
+        "display": "Rp6.14m"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "ANTARA",
+      "title": "Jakarta sets 2027 minimum wage at Rp6.1 million, up 7.1 percent",
+      "url": "https://en.antaranews.com/news/444055/jakarta-sets-2027-minimum-wage-at-rp61-million-up-71-percent",
+      "date": "20 November 2026"
+    },
+    {
+      "name": "ABNR",
+      "title": "Protection First: Indonesia's New Labor Law and What It Means for Employers",
+      "url": "https://www.abnrlaw.com/news/protection-first-indonesias-new-labor-law-and-what-it-means-for-employers",
+      "date": "13 November 2026"
+    },
+    {
+      "name": "Industry.co.id",
+      "title": "Indonesia Minimum Wage 2027: Bekasi Set for Record IDR 6.48 Million",
+      "url": "https://men.industry.co.id/read/9910/indonesia-minimum-wage-2027-bekasi-set-for-record-idr-648-million",
+      "date": "22 November 2026"
+    }
+  ],
+  "audience": [
+    "Payroll Lead",
+    "C&B Lead",
+    "HR Director",
+    "CFO"
+  ],
+  "tags": [
+    "Minimum wage",
+    "UMP 2027",
+    "Jakarta",
+    "Deadline",
+    "Payroll"
+  ],
+  "seoTitle": "Jakarta Minimum Wage 2027: Rp6,136,941, Up 7.1%",
+  "seoDescription": "Jakarta's 2027 minimum wage is Rp6,136,941 from 1 January. How provincial and city rates in Indonesia differ and what payroll teams should check.",
+  "publishAt": "2026-12-24T18:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/indonesia-jakarta-minimum-wage-2027-7-1-percent.png"
+}

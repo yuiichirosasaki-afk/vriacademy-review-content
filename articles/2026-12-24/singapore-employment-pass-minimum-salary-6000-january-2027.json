@@ -1,0 +1,68 @@
+{
+  "slug": "singapore-employment-pass-minimum-salary-6000-january-2027",
+  "title": "Singapore Employment Pass: Minimum Salary Rises to S$6,000 for New Applications From 1 January 2027",
+  "category": "Hiring & Retention",
+  "countries": [
+    "Singapore"
+  ],
+  "articleType": "explainer",
+  "dek": "Two separate salary tests for Singapore's Employment Pass change on 1 January 2027, and they reach renewals on different dates. Employers planning offers or renewals need to check both.",
+  "summaryHtml": "<ul><li>The minimum qualifying salary for a new Employment Pass (EP) goes from S$5,600 to S$6,000 a month on 1 January 2027, and from S$6,200 to S$6,600 in financial services.</li><li>The minimum rises with age, up to S$11,500 at 45 and above, or S$12,700 in financial services.</li><li>For renewals, the new minimum applies to passes that expire from 1 January 2028.</li><li>The minimum for a new S Pass goes from S$3,300 to S$3,600, and from S$3,800 to S$4,000 in financial services.</li></ul>",
+  "analysisHtml": "<h3>Two tests, two timetables</h3><p>An EP candidate must first earn at least the qualifying salary. After that, unless exempt, the application needs 40 points under COMPASS, the points system. One COMPASS criterion, C1, also looks at salary, but compares it with local professional pay in the employer's sector. The two are often confused because both change on 1 January 2027 for new applications. They separate at renewal. Law firm Pinsent Masons reports that the 2027 C1 benchmarks apply to passes expiring from 1 July 2027, while the ministry's page puts the new qualifying salary at passes expiring from 1 January 2028. A pass that ends in September 2027 is therefore measured by the old minimum and the new C1 benchmark.</p><h3>Age makes the difference larger than S$400</h3><p>The headline figure is for candidates aged 23 or below. The scale climbs in even steps, so the gap between old and new grows with age: S$400 at the bottom and S$800 at 45 and above, where the minimum goes from S$10,700 to S$11,500. In financial services the top step rises by S$900. An experienced hire can fall below the line even when a junior one is safely above it. The employer also has to look at the candidate's age when the application is made, not only at the salary band of the job.</p><h3>What the change does not say</h3><p>The figures are minimums for eligibility. Meeting them does not guarantee a pass, and the ministry states that a candidate below the qualifying salary is not eligible whatever the COMPASS score. The rule that the job must first be advertised under the Fair Consideration Framework also stays in place for new applications. The March 2026 factsheet adds a longer view for S Pass holders: the minimum is expected to reach around S$4,000 to S$4,500 by around 2030. That is an expectation, not yet a rate.</p><h3>The effect inside the company</h3><p>Raising one foreign employee's pay to keep a pass can open a gap with local colleagues in the same job. Payroll sees one number, but the team sees two. It is likely that some employers will review whole salary bands, while others will hire at a different level or look for local candidates. Either choice takes longer than the application itself, which is a reason to plan by pass expiry date and not by calendar year.</p>",
+  "actionHtml": "<h3>For HR Managers</h3><ol><li>List all EP and S Pass holders with expiry date, age and fixed monthly salary, and mark those that expire from 1 July 2027 and from 1 January 2028.</li><li>Check open offers. The date of application, not the date of the offer, decides which minimum applies.</li><li>Use the ministry's Self-Assessment Tool before applying.</li></ol><h3>For CFOs and C&amp;B Leads</h3><ol><li>Estimate the cost of meeting the new minimum for each renewal, and the cost of adjusting pay for colleagues in the same role.</li></ol>",
+  "faqHtml": "<h3>What is the minimum salary for an Employment Pass in 2027?</h3><p>S$6,000 a month for new applications from 1 January 2027, and S$6,600 in financial services. The minimum is higher for older candidates.</p><h3>Does the new EP salary apply to renewals?</h3><p>It applies to renewals of passes that expire from 1 January 2028.</p><h3>Is the qualifying salary the same as COMPASS C1?</h3><p>No. The qualifying salary is a minimum to be eligible. C1 gives points for salary compared with local pay in the sector.</p>",
+  "dataFigure": "S$6,000",
+  "dataLabel": "minimum monthly salary for a new Employment Pass",
+  "dataSource": "Ministry of Manpower, page checked 24 December 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "2026",
+        "value": 5600,
+        "display": "S$5,600"
+      },
+      {
+        "label": "2027",
+        "value": 6000,
+        "display": "S$6,000"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ministry of Manpower, Singapore",
+      "title": "Eligibility for Employment Pass",
+      "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "date": "Checked 24 December 2026"
+    },
+    {
+      "name": "Ministry of Manpower, Singapore",
+      "title": "Factsheet: Foreign Workforce Policy Announcements at COS 2026",
+      "url": "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2026/factsheet-on-foreign-workforce-policies-03032026.pdf",
+      "date": "3 March 2026"
+    },
+    {
+      "name": "Pinsent Masons",
+      "title": "Singapore revises salary benchmarks for 2027 Employment Pass applications",
+      "url": "https://www.pinsentmasons.com/out-law/news/singapore-revises-salary-benchmarks-for-2027-employment-pass-applications",
+      "date": "2 September 2026"
+    }
+  ],
+  "audience": [
+    "HR Manager",
+    "Talent Lead",
+    "C&B Lead"
+  ],
+  "tags": [
+    "Employment Pass",
+    "S Pass",
+    "COMPASS",
+    "Deadline",
+    "Ministry of Manpower"
+  ],
+  "seoTitle": "Singapore Employment Pass Salary 2027: S$6,000 Minimum",
+  "seoDescription": "Singapore's Employment Pass minimum rises to S$6,000 on 1 January 2027. Who is covered, when renewals change and how it differs from COMPASS C1.",
+  "publishAt": "2026-12-24T13:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/singapore-employment-pass-minimum-salary-6000-january-2027.png"
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<!-- Local preview of <review-ui> without Wix. From the repository root:
+       python3 -m http.server 8787      then open http://localhost:8787/preview/
+     ?show=front | list | calendar | article-top | article-bottom | event-bottom    &topic=<slug> &country=<slug>
+     &sample=1 uses invented sample stories instead of feed.json and events.json;  &now=2027-04-14 shows another day;
+     &ja=1 shows the links as on /ja/review;  &slug=<slug> picks the article or event;  &bar=0 hides the bar.
+     Item pages also hold text elements built by page code (velo/pages/); those are checked in Wix preview. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview — VRIAcademy Review</title>
+<link rel="icon" href="data:,">
+<style>body{margin:0;background:#fff}#bar{font:12px system-ui;background:#222;padding:6px 10px;display:flex;flex-wrap:wrap;gap:4px 14px}#bar a{color:#fff}</style>
+<script type="importmap">{"imports": {"public/reviewConfig.js": "../velo/public/reviewConfig.js", "public/reviewShared.js": "../velo/public/reviewShared.js"}}</script>
+</head>
+<body>
+<div id="bar"></div>
+<div id="page"></div>
+<script type="module">
+import '../velo/public/custom-elements/review-ui.js';
+import { TOPICS, SITE, chrome, listView, calendarView, slimArticle, slimEvent, pickRelated, pickEvents, topicBySlug, topicByName, countryBySlug, countryByName, day } from 'public/reviewShared.js';
+
+const p = new URLSearchParams(location.search);
+const show = p.get('show') || 'front';
+const sample = p.get('sample') === '1';
+const now = p.get('now') ? new Date(p.get('now') + 'T09:00:00+08:00') : new Date();
+const url = SITE + (p.get('ja') === '1' ? '/ja' : '') + '/review';
+const topic = topicBySlug(p.get('topic'));
+const country = countryBySlug(p.get('country'));
+const RAW = 'https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/';
+const local = (u) => String(u || '').replace(RAW, '../');
+
+let articles; let events;
+if (sample) ({ articles, events } = (await import('./sample.js')).make(now));
+else {
+  const get = (f) => fetch('../' + f, { cache: 'no-store' }).then((r) => r.json());
+  articles = (await get('feed.json')).articles;
+  // the same names as in the ReviewEvents collection (backend/eventsImport.js)
+  events = (await get('events.json')).events.map((e) => ({ ...e, title: e.name, lastEditionJson: JSON.stringify(e.lastEdition) }));
+}
+articles = articles.map((a) => ({ ...a, heroImage: local(a.heroImage) }));
+
+const draw = (part, data) => {
+  const d = chrome(url, now, data);
+  d.house = { ...d.house, picture: local(d.house.picture) };
+  const el = document.createElement('review-ui');
+  el.setAttribute('part', part);
+  el.setAttribute('data', JSON.stringify(d));
+  document.getElementById('page').append(el);
+};
+const slug = p.get('slug');
+if (show === 'calendar') {
+  const v = calendarView(events, now);
+  draw('front', { view: 'events', section: 'events', country: country ? country.slug : '', ...v });
+} else if (show === 'article-top' || show === 'article-bottom') {
+  const a = articles.find((x) => x.slug === slug) || articles[0];
+  const only = a.countries.length === 1 ? countryByName(a.countries[0]).slug : '';
+  const rel = pickRelated(a, articles);
+  draw(show.slice(8), { narrow: true, plain: true, topic: topicByName(a.category).slug, country: only, audience: a.audience, relatedTitle: rel.title, related: rel.items.map(slimArticle) });
+} else if (show === 'event-bottom') {
+  const all = events.map((e) => slimEvent(e, day(now)));
+  const i = Math.max(0, events.findIndex((e) => e.slug === slug));
+  const c = countryByName(all[i].country);
+  draw('eventBottom', { narrow: true, plain: true, section: 'events', country: c ? c.slug : '', event: { ...all[i], officialUrl: events[i].officialUrl }, related: pickEvents(all[i], all) });
+} else {
+  const list = !!(topic || country);
+  const v = listView(topic, country);
+  const found = articles.filter((a) => (!topic || a.category === topic.name) && (!country || a.countries.includes(country.name)));
+  draw('front', { view: list ? 'list' : 'front', topic: topic ? topic.slug : '', country: country ? country.slug : '', heading: v.heading, intro: v.intro, articles: found.slice(0, 60).map(slimArticle) });
+}
+if (p.get('bar') === '0') document.getElementById('bar').remove();
+else {
+  const s = sample ? '&sample=1' : '';
+  document.getElementById('bar').innerHTML = [['Front', ''], ['Topic', 'show=list&topic=pay-benefits'], ['Country', 'show=list&country=indonesia'], ['Topic + country', 'show=list&topic=pay-benefits&country=vietnam'],
+    ['Empty list', 'show=list&topic=managers&country=thailand'], ['Calendar', 'show=calendar'], ['Article top', 'show=article-top'], ['Article bottom', 'show=article-bottom'], ['Event bottom', 'show=event-bottom']]
+    .map(([n, q]) => `<a href="?${q}${s}">${n}</a>`).join('') + `<a href="?${sample ? '' : 'sample=1'}">${sample ? 'Use feed.json' : 'Use sample data'}</a><a href="articles.html">Read all articles</a>`;
+}
+document.body.dataset.ready = TOPICS.length;
+</script>
+</body>
+</html>

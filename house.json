@@ -1,0 +1,26 @@
+{
+  "note": "Facts for the VRIAcademy house ads and course boxes on VRIAcademy Review. Source: https://www.vriacademy.com/pricing and the five pages under /courses/, read on 2026-12-24. The same dates are also written by hand in four page-code files of the main site (pricing, course item, Japanese home, Japanese curriculum); when cohort dates change, this file is the fifth place to update. scripts/build_config.py copies this file into velo/public/reviewConfig.js.",
+  "site": "https://www.vriacademy.com",
+  "links": {
+    "courses": "/curriculum",
+    "register": "/register",
+    "trainers": "/trainers",
+    "pricing": "/pricing",
+    "privacy": "/privacy-policy"
+  },
+  "cohorts": [
+    {"name": "Cohort 1", "start": "2027-01-12", "end": "2027-02-11", "days": "Tue & Thu"},
+    {"name": "Cohort 2", "start": "2027-04-13", "end": "2027-05-27", "days": ""}
+  ],
+  "courses": [
+    {"name": "Logical Thinking for Work Impact", "short": "Logical Thinking", "slug": "logical-thinking"},
+    {"name": "Task Management Essentials", "short": "Task Management", "slug": "task-management"},
+    {"name": "PDCA in Action", "short": "PDCA", "slug": "pdca"},
+    {"name": "Problem-Solving Fundamentals", "short": "Problem-Solving", "slug": "problem-solving"},
+    {"name": "Effective Output Skills", "short": "Output Skills", "slug": "clear-reporting"}
+  ],
+  "format": "5 live courses · 90 min · in English · achievement test",
+  "after": "Achievement test & certificate",
+  "contact": "marketing@vriacademy.com",
+  "picture": "images/house/online-training.jpg"
+}

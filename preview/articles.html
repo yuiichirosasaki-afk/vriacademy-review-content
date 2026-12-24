@@ -1,0 +1,15 @@
+<!doctype html>
+<!-- Every article of feed.json as plain text on one page, for reading before publication. Not the Wix layout. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>All articles — VRIAcademy Review</title><link rel="icon" href="data:,">
+<style>body{margin:0 auto;max-width:760px;padding:24px 20px 80px;font:16px/1.65 'IBM Plex Sans',system-ui,sans-serif;color:#243047}h1,h2{font-family:'Source Serif 4',Georgia,serif;color:#0F1B4C;line-height:1.25}h2{font-size:28px;margin:6px 0 10px}h3{color:#0F1B4C;margin:22px 0 4px;font-size:18px}h4{margin:32px 0 6px;color:#0A4FE0;font-size:14px;text-transform:uppercase;letter-spacing:.05em}article{border-top:3px solid #0F1B4C;margin-top:64px;padding-top:18px}img{width:100%;aspect-ratio:16/9;background:#EEF3FF;border-radius:4px}.m{color:#5B6475;font-size:14px}a{color:#0A4FE0}nav li{margin:6px 0}.dek{font-size:18px}</style></head>
+<body><h1>VRIAcademy Review: all articles</h1><nav><ol id="toc"></ol></nav><main id="m"></main>
+<script type="module">
+const RAW = 'https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/';
+const e = (s) => String(s || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const { articles } = await (await fetch('../feed.json', { cache: 'no-store' })).json();
+const T = { guide: ['In Brief', 'How to Do It', 'Try It This Week'], explainer: ['News in Brief', 'Explainer', 'What It Means for You'] };
+const meta = (a) => e([a.category, a.countries.join(', ') || 'All countries', a.articleType].join(' · '));
+toc.innerHTML = articles.map((a) => `<li><a href="#${a.slug}">${e(a.title)}</a><div class="m">${meta(a)}</div></li>`).join('');
+m.innerHTML = articles.map((a) => { const t = T[a.articleType] || ['News in Brief', 'Behind the News', 'What It Means for You'];
+  return `<article id="${a.slug}"><div class="m">${meta(a)} · ${e(a.publishAt.slice(0, 16).replace('T', ' '))} SGT</div><h2>${e(a.title)}</h2><p class="dek">${e(a.dek)}</p><img alt="" src="${e(a.heroImage.replace(RAW, '../'))}"><h4>${t[0]}</h4>${a.summaryHtml}<h4>${t[1]}</h4>${a.analysisHtml}<h4>${t[2]}</h4>${a.actionHtml}<h4>FAQ</h4>${a.faqHtml}${a.sources.length ? '<h4>Sources</h4><ul>' + a.sources.map((s) => `<li>${e(s.name)}: <a href="${e(s.url)}">${e(s.title)}</a> (${e(s.date)})</li>`).join('') + '</ul>' : ''}</article>`; }).join('');
+</script></body></html>

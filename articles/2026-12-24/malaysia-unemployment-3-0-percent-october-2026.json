@@ -1,0 +1,61 @@
+{
+  "slug": "malaysia-unemployment-3-0-percent-october-2026",
+  "title": "Malaysia's Unemployment Rate Edges Up to 3.0% in October 2026 as Hiring Barely Grows",
+  "category": "Hiring & Retention",
+  "countries": [
+    "Malaysia"
+  ],
+  "articleType": "analysis",
+  "dek": "Malaysia's statistics department reported a small rise in unemployment for October 2026, with the workforce almost unchanged. The headline looks calm, yet it describes a market in which employers mostly recruit from each other.",
+  "summaryHtml": "<ul><li>The unemployment rate was 3.0% in October 2026, against 2.9% in September, the Department of Statistics Malaysia (DOSM) said on 11 December 2026.</li><li>The number of unemployed rose by 3,500 to 516,700.</li><li>The labour force grew by 4,100 to 17.41 million, and the participation rate stayed at 71.0%.</li><li>The number of employees rose by about 1,000 to 12.65 million; own-account workers were unchanged at 3.17 million.</li></ul>",
+  "analysisHtml": "<h3>Very little moved, and that is the news</h3><p>In a labour force of 17.41 million, a change of 4,100 people is close to nothing. Employees increased by 0.01%. The rise from 2.9% to 3.0% is a tenth of a point and may owe something to rounding. DOSM itself speaks of continued stability. For HR, a flat total does not mean that nobody moves. It means that new jobs and lost jobs were nearly equal, so a company that wants to grow is likely to find its next hire in another company and not among people entering the workforce.</p><h3>Where the unused supply is</h3><p>According to Malay Mail's report on the release, 410,300 of the unemployed, or 79.4%, were actively looking for work. The larger group is outside the labour force altogether: 7.10 million people. Of these, 43.8% gave housework or family responsibilities as the main reason and 40.3% were in school or training. The gap between men and women points the same way, with participation at 83.1% for men and 57.2% for women. These figures do not show how many would accept a job. They do show where flexible hours or return-to-work programmes could widen the field, while another job advertisement would not.</p><h3>What the figures leave out</h3><p>The monthly release counts people, not the quality of the match. It does not say how long a vacancy stays open, which skills are missing or what employers pay. A low rate can exist together with graduates in jobs below their level, and with factories that cannot fill shifts. Regional differences also disappear in a national average. An employer in one state should not read 3.0% as a description of its own area, and should look for state-level data in the department's quarterly report.</p><h3>What is likely next</h3><p>DOSM has scheduled its next release for 11 January 2027. One month above or below 3.0% would say little. Three months in the same direction would be worth watching, above all if the number of employees stops growing. Seasonal hiring at the end of the year can also colour the November and December figures.</p>",
+  "actionHtml": "<h3>For HR Directors</h3><ol><li>Compare your own turnover and time-to-hire with last year before you use the national rate in a plan.</li><li>Look at which vacancies could be offered with shorter or flexible hours, and ask line managers what would have to change.</li></ol><h3>For Talent Leads</h3><ol><li>Ask new joiners where they worked before. If most come from direct competitors, retention deserves as much attention as recruitment.</li><li>Keep in touch with former employees who left for family reasons.</li></ol>",
+  "faqHtml": "<h3>What was Malaysia's unemployment rate in October 2026?</h3><p>3.0%, up from 2.9% in September 2026, according to the Department of Statistics Malaysia.</p><h3>How many people are unemployed in Malaysia?</h3><p>516,700 in October 2026, an increase of 0.7% from September.</p><h3>When is the next labour force release?</h3><p>DOSM lists 11 January 2027 as the date of its next release.</p>",
+  "dataFigure": "3.0%",
+  "dataLabel": "unemployment rate in Malaysia, October 2026",
+  "dataSource": "Department of Statistics Malaysia, 11 December 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Sep 2026",
+        "value": 2.9,
+        "display": "2.9%"
+      },
+      {
+        "label": "Oct 2026",
+        "value": 3.0,
+        "display": "3.0%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Department of Statistics Malaysia",
+      "title": "Labour Force Statistics, October 2026",
+      "url": "https://www.dosm.gov.my/portal-main/release-content/labour-force-statistics-oct2026",
+      "date": "11 December 2026"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Malaysia's labour market holds resilient at 17.4 million despite slight uptick in October unemployment",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/11/malaysias-labour-market-holds-resilient-at-174-million-despite-slight-uptick-in-october-unemployment/246804",
+      "date": "11 December 2026"
+    }
+  ],
+  "audience": [
+    "HR Director",
+    "Talent Lead",
+    "HR Business Partner"
+  ],
+  "tags": [
+    "Unemployment",
+    "DOSM",
+    "Labour force",
+    "Recruitment"
+  ],
+  "seoTitle": "Malaysia Unemployment Rate October 2026: 3.0%",
+  "seoDescription": "Malaysia's jobless rate was 3.0% in October 2026, with the labour force almost flat at 17.41 million. What the DOSM figures mean for hiring.",
+  "publishAt": "2026-12-24T20:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/malaysia-unemployment-3-0-percent-october-2026.png"
+}

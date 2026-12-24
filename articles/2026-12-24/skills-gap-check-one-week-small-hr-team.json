@@ -1,0 +1,29 @@
+{
+  "slug": "skills-gap-check-one-week-small-hr-team",
+  "category": "Training",
+  "articleType": "guide",
+  "title": "A Skills Gap Check in One Week: A Practical Method for Small HR Teams",
+  "dek": "Before you plan next year's training, find out which skills the work needs and which are missing. This guide shows a small HR team how to do that in five working days, with one sheet and short talks instead of a long survey.",
+  "summaryHtml": "<ul><li>Start from the work that must go well this year, not from a list of courses.</li><li>Describe each skill as something you can see a person do.</li><li>Rate with a simple four-level scale, checked by a sample of real work.</li><li>End with a ranked list of gaps, including those that training will not solve.</li></ul>",
+  "analysisHtml": "<h3>Day 1: Choose the work that matters</h3><p>Ask each department head one question: “Which two things must your team do well this year, and which one worries you?” Do not ask “What training do you need?”, because the answer will be the name of a course someone saw. You are looking for tasks: “close the accounts by the fifth working day”, “answer customer complaints within a day”, “hand over projects between two offices”.</p><p>With three departments you will have about six to nine tasks. Choose the four with the highest cost when they go wrong. A small check that is finished is worth more than a complete one that is still running in June.</p><h3>Day 2: Describe the skills so that you can see them</h3><p>For each task, write the two or three skills behind it as behaviour. “Communication” cannot be rated. “Writes a one-page update that opens with the conclusion” can. Use this pattern: a verb, a product and a standard.</p><ul><li>Not “good at Excel”, but “builds a monthly report with formulas that others can check”.</li><li>Not “leadership”, but “gives clear instructions with a goal, a deadline and a check date”.</li><li>Not “problem-solving”, but “describes a problem with numbers and finds a cause before proposing a solution”.</li></ul><p>Show the list to one experienced person in each team and ask what is missing. Ten to twelve skills in total is enough.</p><h3>Day 3: Rate, using real work</h3><p>Use four levels, and write them at the top of the sheet: <strong>1</strong> cannot do it yet; <strong>2</strong> does it with help; <strong>3</strong> does it alone; <strong>4</strong> can teach others. The team lead rates, and each person rates themselves. Where the two differ by two levels or more, look at a sample together: a report, an email, a handover note. The sample decides, not the higher position.</p><p>Tell people what the ratings are for, and keep that promise. Say: “This is for planning training. It is not part of the appraisal.” If you cannot say that honestly, people will rate themselves 3 on everything, and you will learn nothing. Store the sheet where only those who need it can open it.</p><h3>Day 4: Ask why the gap exists</h3><p>For each skill with several ones and twos, ask three questions before you write “training”:</p><ul><li>Do people know what is expected? If not, the fix is a clear standard.</li><li>Do they have the time, the tool and the access? If not, the fix is in the process.</li><li>Have they had a chance to practise and get comments? If not, training or coaching may help.</li></ul><p>In an honest check, some gaps will leave the training list here. That is a good result, because a course cannot repair a missing password or an unclear deadline.</p><h3>Day 5: Rank and present on one page</h3><p>Give every remaining gap two scores from 1 to 3: how much it hurts the task, and how many people it affects. Multiply them and sort. Present the top three on one page: the task, the gap, the number of people, the proposed action and how you will know in three months that it is closed. Example: “Handover between offices: six of nine people at level 2. Action: a shared handover sheet and two practice sessions. Check: number of follow-up questions per handover in April.”</p>",
+  "actionHtml": "<h3>For HR and L&amp;D managers</h3><ol><li>Send the one question to department heads this week.</li><li>Pick four tasks and draft the skills in the verb, product, standard pattern.</li><li>Test the four-level scale on one team before you use it everywhere.</li></ol><h3>For team leads</h3><ol><li>Collect one sample of real work per person before you rate.</li><li>Tell your team what the ratings will and will not be used for.</li></ol>",
+  "faqHtml": "<h3>What is a skills gap analysis?</h3><p>A comparison between the skills that the work requires and the skills that people have now. The difference helps to decide what to train, hire or change.</p><h3>How often should we do it?</h3><p>Once a year before the training plan, and again for a team when its work changes, for example with a new system or a new market.</p><h3>Do we need special software?</h3><p>No. For fewer than about 100 people, one shared sheet with limited access is enough.</p>",
+  "audience": [
+    "L&D Manager",
+    "HR Manager",
+    "Team Lead"
+  ],
+  "tags": [
+    "Skills gap",
+    "Training plan",
+    "Needs analysis",
+    "Checklist"
+  ],
+  "seoTitle": "Skills Gap Analysis in One Week: A Practical Guide",
+  "seoDescription": "A five-day skills gap check for small HR teams: choose key tasks, describe visible skills, rate with real work and rank the gaps.",
+  "publishAt": "2026-12-24T18:00:00+08:00",
+  "language": "en",
+  "countries": [],
+  "sources": [],
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/skills-gap-check-one-week-small-hr-team.png"
+}

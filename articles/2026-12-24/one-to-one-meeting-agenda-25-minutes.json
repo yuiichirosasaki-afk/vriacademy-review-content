@@ -1,0 +1,29 @@
+{
+  "slug": "one-to-one-meeting-agenda-25-minutes",
+  "category": "Managers",
+  "articleType": "guide",
+  "title": "One-to-One Meetings in 25 Minutes: An Agenda That Is Not a Status Report",
+  "dek": "A one-to-one that only repeats the task list wastes the best half hour a manager has with a team member. This guide sets out a 25-minute agenda, questions that get real answers and a simple shared note.",
+  "summaryHtml": "<ul><li>Move status updates out of the meeting and into a short note sent before it.</li><li>Run the 25 minutes in three blocks: their topics, your topics, next steps.</li><li>Ask questions that a person cannot answer with “fine”.</li><li>Keep one shared page per person so that promises are not lost.</li></ul>",
+  "analysisHtml": "<h3>1. Take the status report out</h3><p>If you spend the meeting asking “where are we with this?”, you are using a conversation to do the work of a list. Ask for a short note the day before, in three lines:</p><ul><li><strong>Done:</strong> supplier contract sent on Monday.</li><li><strong>Pending:</strong> two quotations, expected on Thursday.</li><li><strong>Next:</strong> comparison table by Friday noon.</li></ul><p>Read it before you sit down. If something in it worries you, that becomes one of your topics. The rest needs no discussion. A person who has nothing to add to the note can write it in three minutes.</p><h3>2. Follow a fixed order</h3><p>Use the same order every time, so nobody has to guess what is coming.</p><ul><li><strong>Minutes 0 to 12, their topics.</strong> They speak first. Anything goes: a blocked task, a colleague, a question about the future.</li><li><strong>Minutes 12 to 20, your topics.</strong> One piece of feedback, one piece of context from above, one question.</li><li><strong>Minutes 20 to 25, next steps.</strong> Who does what, by when.</li></ul><p>Putting their topics first matters. If you start, yours will fill the time, and the thing they wanted to raise will come out as you both stand up, or not at all.</p><h3>3. Ask questions that cannot be answered with “fine”</h3><p>“Is everything OK?” invites “yes”. Ask about something specific, and ask for a comparison or a choice:</p><ul><li>“Which task took longer this week than it should have? Why?”</li><li>“If you could stop doing one thing this month, what would it be?”</li><li>“What do you need from me that you have not got?”</li><li>“What did you learn this month that the rest of the team should know?”</li></ul><p>Pick two for each meeting. For someone who is quiet, or not comfortable in the meeting language, send the two questions the day before. You will get better answers, and it is a courtesy, not a favour. Then allow silence. Many managers fill a pause after two seconds and answer their own question.</p><h3>4. Keep one shared page</h3><p>Open one document per person that both of you can edit. Each meeting gets a date and at most five lines: topics, decisions, next steps with a name and a day. Example: “12 March. Decided: you take over the monthly supplier review. Next: I introduce you to the finance contact by Friday. You draft the checklist by the 20th.”</p><p>Start the next meeting by looking at the last entry. If you promised something and did not do it, say so first. Nothing teaches a team to keep commitments faster than a manager who tracks their own. Keep sensitive matters, such as health or a complaint, out of the shared page and ask HR where they should be recorded.</p><h3>5. Protect the slot</h3><p>Set a fixed time every week or every two weeks. If you must move it, move it to a new time in the same message; do not cancel. A cancelled one-to-one tells the person that everything else is more important. If you lead more than eight people, every two weeks is realistic. If you cannot manage even that, the question to raise with your own manager is the size of the team.</p>",
+  "actionHtml": "<h3>For team leads</h3><ol><li>Send each person a two-line message explaining the new format and the three-line note.</li><li>Put 25-minute slots in the calendar for the next six weeks.</li><li>Prepare two questions for the first meeting and send them the day before.</li></ol><h3>For HR</h3><ol><li>Offer the agenda and the shared page as a template, not as a rule.</li><li>Ask three managers to test it for a month, then ask their teams what changed.</li></ol>",
+  "faqHtml": "<h3>How long should a one-to-one meeting be?</h3><p>For most teams, 25 to 30 minutes every one or two weeks is enough, provided that status updates are sent in writing. New joiners often need more time in their first months.</p><h3>What if there is nothing to talk about?</h3><p>Use one of the prepared questions. If the meeting is really empty, end it after ten minutes, but keep the next one in the calendar.</p><h3>Can one-to-ones replace the yearly appraisal?</h3><p>No. They make it easier, because nothing in the appraisal should be a surprise. The formal process of your company still applies.</p>",
+  "audience": [
+    "Team Lead",
+    "Department Manager",
+    "HR Business Partner"
+  ],
+  "tags": [
+    "One-to-one meetings",
+    "Agenda",
+    "Team communication",
+    "Templates"
+  ],
+  "seoTitle": "One-to-One Meeting Agenda: 25 Minutes, Three Blocks",
+  "seoDescription": "A 25-minute one-to-one meeting agenda for team leads, with questions that get real answers and a simple shared note template.",
+  "publishAt": "2026-12-24T16:30:00+08:00",
+  "language": "en",
+  "countries": [],
+  "sources": [],
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/one-to-one-meeting-agenda-25-minutes.png"
+}

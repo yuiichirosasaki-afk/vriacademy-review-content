@@ -1,0 +1,29 @@
+{
+  "slug": "nemawashi-build-agreement-before-meeting",
+  "category": "Japanese Work Methods",
+  "articleType": "guide",
+  "title": "Nemawashi: How to Build Agreement Before the Decision Meeting",
+  "dek": "Nemawashi means talking to the people concerned one by one before a formal decision. This guide explains how to do it in a week for a proposal at work, what to say in each talk and where to stop, so that it stays open and fair.",
+  "summaryHtml": "<ul><li>Decide who needs to be heard before the meeting, and in what order.</li><li>Hold short talks that ask for objections, not for support.</li><li>Change the proposal openly and tell people what you changed.</li><li>Know the limits: which subjects must not be settled in private talks.</li></ul>",
+  "analysisHtml": "<h3>1. Understand what it is for</h3><p>The word comes from gardening: preparing the roots of a tree before it is moved. At work it means preparing people before a decision. A proposal that appears for the first time in a meeting forces everyone to react on the spot. Those with doubts either attack it or stay silent and slow it down later. Short talks beforehand let people think, and let you find the weak points while they are still easy to repair.</p><p>It is not a way to collect votes in secret, and it is not a request for permission from everyone. The decision is still made in the meeting, by the person or group responsible.</p><h3>2. Make the list (day 1)</h3><p>Write down the proposal in five lines: the problem, the proposal, the cost, the effect on other teams and the date. Then list the people to talk to. Four groups are enough:</p><ul><li>The person who decides.</li><li>The people who will have to do the work.</li><li>The people whose budget or schedule is touched.</li><li>The person most likely to disagree.</li></ul><p>Aim for four to six names. Begin with those who will do the work, because they know what is wrong with the plan. Talk to the decision-maker early for direction, and again at the end with the improved version. Do not leave the likely opponent until last. If they hear about it from others, they have a second reason to object.</p><h3>3. Hold ten-minute talks (days 2 to 4)</h3><p>Send the five lines first, then meet or call. Open with a sentence that makes disagreement easy: “This is a draft. I would like to know what would make it fail.” Then ask three questions:</p><ul><li>“What would this change in your team's week?”</li><li>“What have I missed?”</li><li>“What would you need to be able to support it?”</li></ul><p>Listen and take notes. Do not defend the plan. If you explain for eight of the ten minutes, you have held a small presentation, not a consultation. Close by repeating the main concern: “So the month-end closing is the problem, not the tool. Is that right?”</p><h3>4. Change the draft and say so (day 5)</h3><p>Put the comments side by side. Some you will accept, some you cannot. Answer both. Example: “Three of you mentioned the month-end closing, so the start moves from the 28th to the 8th. I have not changed the budget; the reason is in line four.” Send the same version to everyone at the same time. If different people hold different versions, trust is gone, and it does not return quickly.</p><p>If a comment shows that the idea does not work, stop. A proposal withdrawn after three talks costs a few hours. The same proposal rejected after launch costs months.</p><h3>5. Run a short, open meeting (day 6 or 7)</h3><p>Begin with the changes, credit the people who suggested them, and name the points that are still open. Ask again for objections, because some will be new, and somebody may not have been consulted. Then the person responsible decides, and one page records what was decided, by whom and from when.</p><p>Keep three subjects out of private talks altogether: anything about an individual's pay or performance, any choice between competing suppliers, and any matter where rules require a formal procedure or consultation with employee representatives. Settling those one by one in advance is unfair to the people who are not in the room, and it may breach company rules.</p>",
+  "actionHtml": "<h3>For team leads</h3><ol><li>Take one proposal you plan to present next month and write the five lines.</li><li>List four to six people and book ten minutes with each.</li><li>After the talks, send one version to everyone with a note on what changed.</li></ol><h3>For managers who decide</h3><ol><li>Ask “who has seen this, and what did they object to?” before you approve a proposal.</li><li>Thank people for objections raised early. It is the behaviour you want to see again.</li></ol>",
+  "faqHtml": "<h3>What does nemawashi mean in business?</h3><p>Informal talks with the people concerned before a formal decision, to find objections early and improve the proposal.</p><h3>Does nemawashi slow decisions down?</h3><p>It adds a few days before the meeting. In return, the meeting is shorter, and fewer questions come up after the decision. For small, reversible decisions it is not needed.</p><h3>Can it be done online?</h3><p>Yes. Send the five lines by message, then hold a short call. Avoid collecting comments in a large group chat, where people tend to wait for others to speak first.</p>",
+  "audience": [
+    "Team Lead",
+    "Project Manager",
+    "Department Manager"
+  ],
+  "tags": [
+    "Nemawashi",
+    "Decision-making",
+    "Meetings",
+    "Stakeholders"
+  ],
+  "seoTitle": "Nemawashi: Build Agreement Before the Meeting",
+  "seoDescription": "What nemawashi means and how to do it in a week: who to talk to, three questions to ask, and which subjects to keep out of private talks.",
+  "publishAt": "2026-12-24T20:00:00+08:00",
+  "language": "en",
+  "countries": [],
+  "sources": [],
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/nemawashi-build-agreement-before-meeting.png"
+}

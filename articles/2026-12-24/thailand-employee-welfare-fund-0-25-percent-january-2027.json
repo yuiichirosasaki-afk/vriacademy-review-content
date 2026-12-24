@@ -1,0 +1,80 @@
+{
+  "slug": "thailand-employee-welfare-fund-0-25-percent-january-2027",
+  "title": "Thailand's Employee Welfare Fund Starts 1 January 2027: 0.25% Each From Employer and Employee",
+  "category": "Labour Law",
+  "countries": [
+    "Thailand"
+  ],
+  "articleType": "analysis",
+  "dek": "From 1 January 2027, Thai employers with ten or more employees start paying into the Employee Welfare Fund for staff who are not in a provident fund. The amounts are small. The work lies in finding out who is covered.",
+  "summaryHtml": "<ul><li>A ministerial regulation in the Royal Gazette of 13 November 2026 sets the rate at 0.25% of wages from the employee and 0.25% from the employer, from 1 January 2027 to 31 December 2031.</li><li>From 1 January 2032 the rate is 0.5% each.</li><li>The start was moved from 1 October 2026. The Cabinet cited floods in late September and economic uncertainty.</li><li>The first payment, for January wages, is due by 15 February 2027, according to law firm Louis &amp; Partners.</li></ul>",
+  "analysisHtml": "<h3>A small amount with a long list behind it</h3><p>For a monthly wage of THB20,000 the deduction is THB50, with the same amount from the employer. For comparison, social security contributions reach THB875 a month on each side at the wage ceiling of THB17,500. The fund will not change a budget. What takes time is the list of people. Louis &amp; Partners describes the base as actual wages without a ceiling, so a copy of the social security set-up in the payroll system would give wrong results for higher salaries.</p><h3>The exemption is personal, not corporate</h3><p>Many companies assume that having a provident fund takes them out of the scheme. Published guidance reads the rule person by person. Payroll provider hrzoft cites an example from the labour protection department: in a company of ten where eight are members of a provident fund, the other two must join the welfare fund. Staff on probation, daily-paid workers and fixed-term employees are the ones most likely to be missing from a provident fund, and foreign employees count as well. When someone joins the provident fund after probation, their status changes, so the list has to be updated every month.</p><h3>Old settings are the likely source of mistakes</h3><p>An earlier regulation had the first rate period begin on 1 October 2026 and end on 30 September 2031. Companies that prepared in good time may still have those dates in their systems. The new regulation replaces both. It is worth checking that nothing was deducted from October to December 2026, and that the step to 0.5% is set for 1 January 2032.</p><h3>Late payment costs more than the contribution</h3><p>According to Louis &amp; Partners, a late payment carries a surcharge of 5% a month on the amount owed, and failing to file the employee list can lead to a fine of up to THB10,000, imprisonment of up to six months, or both. The fund itself pays support in cases such as the end of employment or death. Another delay is possible in theory, since the date has moved before, but we found no sign of one, and employers should plan for January.</p>",
+  "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Count employees across all branches, including daily-paid, fixed-term and foreign staff.</li><li>Split the list into provident fund members and others, and mark people on probation.</li><li>Set 0.25% for each side from January 2027, show it as its own line on the payslip and put 15 February 2027 in the calendar.</li></ol><h3>For HR Managers</h3><ol><li>Explain the new deduction before the January payslip, in the languages your staff read.</li><li>Confirm with your adviser which allowances count as wages under the Labour Protection Act.</li></ol>",
+  "faqHtml": "<h3>Who must pay into Thailand's Employee Welfare Fund?</h3><p>Employers with ten or more employees, together with those employees who are not covered by a provident fund or a comparable benefit that meets the rules.</p><h3>What is the contribution rate in 2027?</h3><p>0.25% of wages from the employee and 0.25% from the employer. It rises to 0.5% each on 1 January 2032.</p><h3>Does it replace social security?</h3><p>No. It is a separate fund under the Labour Protection Act, and social security contributions continue.</p>",
+  "dataFigure": "0.25%",
+  "dataLabel": "of wages, each from employer and employee",
+  "dataSource": "Royal Gazette of Thailand, 13 November 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "2027–2031",
+        "value": 0.25,
+        "display": "0.25%"
+      },
+      {
+        "label": "From 2032",
+        "value": 0.5,
+        "display": "0.5%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Royal Gazette of Thailand",
+      "title": "Ministerial Regulation on contribution rates for the Employee Welfare Fund, B.E. 2569 (in Thai)",
+      "url": "https://ratchakitcha.soc.go.th/documents/135735.pdf",
+      "date": "13 November 2026"
+    },
+    {
+      "name": "Louis & Partners Thailand",
+      "title": "Employee Welfare Fund Contributions Start 1 January 2027 at 0.25% Each for Employers and Employees",
+      "url": "https://www.louisconsultants.com/en/insights/mol-employee-welfare-fund-contribution-rates-1-january-2027/",
+      "date": "18 November 2026"
+    },
+    {
+      "name": "Thairath",
+      "title": "Cabinet postpones Employee Welfare Fund collection by three months to 1 January 2027 (in Thai)",
+      "url": "https://www.thairath.co.th/news/politic/2966197",
+      "date": "14 October 2026"
+    },
+    {
+      "name": "hrzoft",
+      "title": "Royal Gazette: Employee Welfare Fund collection starts 1 January 2027 (in Thai)",
+      "url": "https://www.hrzoft.com/th/article/detail/hrzoft-Employee-WelfareFund",
+      "date": "23 December 2026"
+    },
+    {
+      "name": "HR Forte",
+      "title": "Thailand 2027 Payroll Updates: What Employers Must Deduct from January",
+      "url": "https://www.hrforte.com/taxtok-hrforte/thailand-2027-payroll-updates-what-employers-must-deduct-from-january",
+      "date": "Checked 24 December 2026"
+    }
+  ],
+  "audience": [
+    "Payroll Lead",
+    "HR Manager",
+    "CFO"
+  ],
+  "tags": [
+    "Employee Welfare Fund",
+    "Payroll",
+    "Provident fund",
+    "Deadline",
+    "Labour Protection Act"
+  ],
+  "seoTitle": "Thailand Employee Welfare Fund 2027: 0.25% Rate",
+  "seoDescription": "Thailand's Employee Welfare Fund starts on 1 January 2027 at 0.25% each. Who is covered, who is exempt and what payroll must do by 15 February.",
+  "publishAt": "2026-12-24T15:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-employee-welfare-fund-0-25-percent-january-2027.png"
+}

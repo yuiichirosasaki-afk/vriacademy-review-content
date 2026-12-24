@@ -1,0 +1,61 @@
+{
+  "slug": "indonesia-law-27-2026-employment-protection-employer-guide",
+  "title": "Indonesia's Law No. 27 of 2026: What Changed on Contracts, Outsourcing and Termination for Employers",
+  "category": "Labour Law",
+  "countries": [
+    "Indonesia"
+  ],
+  "articleType": "explainer",
+  "dek": "Indonesia's new employment law has been in force since 28 October 2026 and replaces the 2003 Manpower Law. Only some rules come with time to adapt, so employers should know which apply already and which wait for further regulations.",
+  "summaryHtml": "<ul><li>Law No. 27 of 2026 was promulgated and took effect on 28 October 2026, after the House of Representatives approved the bill on 6 October. It has 313 articles in 23 chapters.</li><li>Fixed-term contracts may run for two years, with two extensions of up to one year each, according to two law firms that have published readings of the text.</li><li>Outsourcing is limited to support services such as cleaning, catering for workers, security and worker transport, with special rules for mining and oil.</li><li>Companies have until 28 October 2027 to adjust outsourcing; the government has the same period to issue implementing regulations.</li></ul>",
+  "analysisHtml": "<h3>In force already, with one real grace period</h3><p>The most common misunderstanding is that everything waits until October 2027. The one-year period covers outsourcing arrangements, and agreements signed before the law stay valid until they expire. For the rest, both One Asia Lawyers and ABNR write that there is no general grace period. ABNR adds that the law has no transitional rule for fixed-term contracts already running, so that the new law appears to apply to them at once. That is a law firm's reading, not a ruling, and it is a question to put to counsel. Older government regulations, including GR 35 of 2021, continue only where they do not conflict with the law.</p><h3>Contracts: from five years to four</h3><p>Under the earlier regulation a fixed-term contract could last up to five years including extensions. The new maximum is four. The employer must announce an extension in writing at least seven days before the contract ends and register the contract within three working days of signing. Short deadlines like these are missed in ordinary months, not in unusual ones. A company with several hundred contracts will need a system that warns it in time, and a named person who acts on the warning.</p><h3>Termination: the procedure is now the main risk</h3><p>The law requires steps to prevent a termination, followed by talks between the two sides within 30 working days. Without an agreement, the employer needs a final decision of the industrial relations court, and a termination without either is void. Efficiency is no longer listed as a ground. The tables for severance and service pay are unchanged, but several multipliers went up: One Asia Lawyers gives the examples of closure after continuous losses, from 0.5 to 1 time, and retirement, from 1.75 to 2 times. The cost of ending a contract therefore depends more on time and on documents than before.</p><h3>What is still open</h3><p>Employers other than micro and small businesses must provide a severance reserve fund. The rate and the managing body are left to a government regulation. Until it is issued, nobody can calculate the cost, and any figure in circulation is a guess. This article relies on the two law firms' analyses and on press reports about the law's publication; we did not work from the Indonesian text, which the government has published on the legal database of the Ministry of State Secretariat. Check that text before acting. English translations of the title differ: both “Employment Protection” and “Manpower Protection” are in use.</p>",
+  "actionHtml": "<h3>For HR Directors</h3><ol><li>Ask counsel which fixed-term contracts that began before 28 October 2026 are affected, and in what way.</li><li>Put planned terminations on hold until the new steps and the required documents are clear.</li><li>Prepare changes to the company regulation or collective agreement on probation pay, long leave and collective leave.</li></ol><h3>For HR Operations</h3><ol><li>List all fixed-term contracts with start date, extensions and end date, and set reminders for the seven-day notice and the three-day registration.</li><li>List every outsourced job and mark those linked to production. Start with agreements that expire before October 2027.</li></ol><h3>For CFOs</h3><ol><li>Note the severance reserve fund as an open item in the 2027 budget, without a figure until the regulation appears.</li></ol>",
+  "faqHtml": "<h3>When did Law No. 27 of 2026 take effect?</h3><p>On 28 October 2026, the day it was promulgated.</p><h3>How long can a fixed-term contract last in Indonesia now?</h3><p>Two years, with up to two extensions of at most one year each, so four years in total, according to law firms that reviewed the text.</p><h3>Which work can be outsourced?</h3><p>Support services: cleaning, food for workers, security and transport for workers. Mining and oil companies have a separate arrangement.</p>",
+  "dataFigure": "28 Oct 2027",
+  "dataLabel": "deadline for companies to adjust outsourcing",
+  "dataSource": "Law No. 27 of 2026, as reported by One Asia Lawyers and ABNR",
+  "sources": [
+    {
+      "name": "ANTARA",
+      "title": "Indonesia publishes Employment Protection Law for public reference",
+      "url": "https://en.antaranews.com/news/441251/indonesia-publishes-employment-protection-law-for-public-reference",
+      "date": "9 November 2026"
+    },
+    {
+      "name": "Kompas",
+      "title": "The 2026 Employment Protection Law Document Has Finally Been Published",
+      "url": "https://www.kompas.id/artikel/2026-employment-protection-law-document-finally-released",
+      "date": "6 November 2026"
+    },
+    {
+      "name": "One Asia Lawyers",
+      "title": "Indonesia Enacts Law No. 27 of 2026 on Manpower Protection, Replacing the 2003 Manpower Law",
+      "url": "https://oneasia.legal/en/7603",
+      "date": "17 November 2026"
+    },
+    {
+      "name": "ABNR",
+      "title": "Protection First: Indonesia's New Labor Law and What It Means for Employers",
+      "url": "https://www.abnrlaw.com/news/protection-first-indonesias-new-labor-law-and-what-it-means-for-employers",
+      "date": "13 November 2026"
+    }
+  ],
+  "audience": [
+    "HR Director",
+    "HR Operations Manager",
+    "Legal Counsel",
+    "CFO"
+  ],
+  "tags": [
+    "Law No. 27 of 2026",
+    "PKWT",
+    "Outsourcing",
+    "Severance",
+    "Deadline"
+  ],
+  "seoTitle": "Indonesia Law No. 27 of 2026: A Guide for Employers",
+  "seoDescription": "Indonesia's Law No. 27 of 2026 is in force. What changed on fixed-term contracts, outsourcing and termination, and what must be done by October 2027.",
+  "publishAt": "2026-12-24T15:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/indonesia-law-27-2026-employment-protection-employer-guide.jpg"
+}

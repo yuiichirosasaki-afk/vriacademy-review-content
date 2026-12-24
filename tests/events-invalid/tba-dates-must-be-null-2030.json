@@ -1,0 +1,44 @@
+{
+  "slug": "tba-dates-must-be-null-2030",
+  "seriesId": "sample-summit",
+  "name": "Sample HR Summit 2030",
+  "isOwnEvent": false,
+  "type": "conference",
+  "country": "Singapore",
+  "city": "Singapore",
+  "venue": "Sample Hall",
+  "organizer": "Sample Events",
+  "startDate": "2030-03-03",
+  "endDate": "2030-03-04",
+  "dateStatus": "tba",
+  "tags": [
+    "HR leadership"
+  ],
+  "relevance": "A",
+  "exhibitors": null,
+  "visitors": {
+    "value": 1200,
+    "edition": "2029",
+    "sourceUrl": "https://example.org/figures"
+  },
+  "admission": "paid",
+  "lastEdition": {
+    "startDate": "2029-03-03",
+    "endDate": "2029-03-04",
+    "venue": "Sample Hall"
+  },
+  "officialUrl": "https://example.org/summit",
+  "sources": [
+    {
+      "name": "Sample Events",
+      "title": "Sample HR Summit",
+      "url": "https://example.org/summit",
+      "date": "2026-12-01"
+    }
+  ],
+  "verifiedAt": "2026-12-01",
+  "summaryHtml": "<p>A sample event.</p>",
+  "faqHtml": "<h3>When is it?</h3><p>3–4 March 2030.</p><h3>Is it free?</h3><p>No.</p>",
+  "seoTitle": "Sample HR Summit 2030: Dates, Venue and Agenda",
+  "seoDescription": "A sample description."
+}

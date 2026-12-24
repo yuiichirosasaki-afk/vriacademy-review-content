@@ -1,0 +1,892 @@
+{
+  "generatedAt": "2026-12-24T12:33:16+08:00",
+  "site": "VRIAcademy Review",
+  "articles": [
+    {
+      "slug": "singapore-ai-reduced-hiring-19-9-percent-3q-2026",
+      "title": "Singapore: 19.9% of AI-Adopting Firms Report Reduced Hiring in 3Q 2026, Up From 8.5% in 1Q",
+      "category": "Hiring & Retention",
+      "countries": [
+        "Singapore"
+      ],
+      "articleType": "analysis",
+      "dek": "Singapore's labour market kept growing in the third quarter of 2026, but the Ministry of Manpower says AI's effect on jobs is becoming more visible among the firms that use it. For HR teams, the report is less about layoffs than about which roles are still being opened.",
+      "summaryHtml": "<ul><li>Total employment rose by 25,100 in 3Q 2026, after an increase of 11,400 in 2Q, according to the Ministry of Manpower's Labour Market Report of 21 December 2026.</li><li>The share of firms adopting AI went from 21.1% in 1Q to 26.6% in 3Q. Among those adopters, 19.9% reported reduced hiring and 16.1% reduced headcount.</li><li>Retrenchments rose from 4,620 to 4,890, or 2.1 per 1,000 employees.</li><li>Vacancies for professionals, managers, executives and technicians (PMETs) fell for a second quarter, to 37,100 in September.</li><li>In October, 36.2% of firms planned to hire within three months, down from 42.3% in September; 12.8% planned to raise wages.</li></ul>",
+      "analysisHtml": "<h3>The 19.9% is a share of adopters, not of all firms</h3><p>The figure in the headline is easy to misread. It covers firms that have adopted AI, and those are about a quarter of all firms. Multiplying the two shares gives roughly 5% of firms that use AI and report reduced hiring. That is our own arithmetic, and it is only a rough guide, but it explains how total employment can grow while the AI figures worsen. The direction matters more than the level: the share reporting reduced hiring more than doubled in two quarters, and so did the share reporting reduced headcount, which stood at 6.2% in 1Q.</p><h3>Fewer openings are harder to see than layoffs</h3><p>A retrenchment is counted and discussed. A vacancy that is never opened is not. The report shows both at once: the retrenchment rate moved only from 2.0 to 2.1 per 1,000 employees, while PMET vacancies went from 43,000 in March to 39,300 in June and 37,100 in September. Entry-level PMET vacancies slipped from 31,700 to 30,000 between June and September. The ministry does not say that AI caused the fall in vacancies, and the data do not show it. Restructuring remains the main stated reason for retrenchment.</p><h3>Redesign is still the most common change</h3><p>Among adopters, 23.5% said they had redesigned jobs, 17.5% had created AI-related roles and 17.4% had redeployed workers. A firm can give more than one answer, so these shares should not be added together. They suggest that many employers are changing the content of jobs before the number of people. NTUC Assistant Secretary-General Yeo Wan Ling called for employers to bring workers into the conversation early and to invest in their training.</p><h3>What to watch in the next quarter</h3><p>The hiring and pay plans are the most cautious part of the report. The share of firms intending to raise wages, 12.8% in October, is the lowest since the series began in 2021. One month can be noise, since hiring intentions were lower still in August at 30.5%. If both stay low into 2027, retention may become easier for employers and job changes harder for employees. The report does not break down the AI results by company size in the text we read, so smaller firms should be careful about applying the averages to themselves.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>List the vacancies closed or left unfilled in the past two quarters and record the reason for each. Without that, nobody can say whether AI played a part.</li><li>Ask departments that use AI tools which tasks have changed, before they ask for fewer or different people.</li></ol><h3>For Talent Leads</h3><ol><li>Review entry-level job descriptions. If routine tasks have gone, say what a new graduate will do and learn instead.</li><li>Tell hiring managers that a larger pool of applicants does not shorten the search for scarce skills.</li></ol>",
+      "faqHtml": "<h3>How many workers were retrenched in Singapore in 3Q 2026?</h3><p>4,890, compared with 4,620 in 2Q 2026, according to the Ministry of Manpower. The rate was 2.1 per 1,000 employees.</p><h3>Is AI causing layoffs in Singapore?</h3><p>Among firms that adopted AI, 16.1% reported reduced headcount in 3Q 2026. The ministry names business reorganisation or restructuring as the main driver of retrenchment overall.</p><h3>What was Singapore's unemployment rate in September 2026?</h3><p>2.0% overall, 3.0% for residents and 3.1% for citizens.</p>",
+      "dataFigure": "19.9%",
+      "dataLabel": "of AI-adopting firms report reduced hiring, 3Q 2026",
+      "dataSource": "Ministry of Manpower, 21 December 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "1Q 2026",
+            "value": 8.5,
+            "display": "8.5%"
+          },
+          {
+            "label": "3Q 2026",
+            "value": 19.9,
+            "display": "19.9%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Ministry of Manpower, Singapore",
+          "title": "Labour Market Report – Third Quarter 2026",
+          "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026",
+          "date": "21 December 2026"
+        },
+        {
+          "name": "NTUC",
+          "title": "Labour Market Report: Retrenchments rise in Q3 2026; more firms report reduced hiring due to AI",
+          "url": "https://www.ntuc.org.sg/uportal/news/Labour-Market-Report-Retrenchments-rise-in-Q3-2026-more-firms-report-reduced-hiring-due-to-AI",
+          "date": "21 December 2026"
+        }
+      ],
+      "audience": [
+        "HR Director",
+        "Talent Lead",
+        "HR Business Partner"
+      ],
+      "tags": [
+        "AI",
+        "Retrenchment",
+        "Vacancies",
+        "Ministry of Manpower",
+        "HR Tech"
+      ],
+      "seoTitle": "Singapore 3Q 2026: AI Adopters Report Reduced Hiring",
+      "seoDescription": "Singapore's 3Q 2026 labour report: 19.9% of AI-adopting firms reduced hiring, retrenchments reached 4,890 and PMET vacancies fell. What HR should check.",
+      "publishAt": "2026-12-24T21:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/singapore-ai-reduced-hiring-19-9-percent-3q-2026.jpg"
+    },
+    {
+      "slug": "training-follow-up-plan-30-days",
+      "category": "Training",
+      "articleType": "guide",
+      "title": "After the Course: A 30-Day Follow-Up Plan That Turns Training Into Habit",
+      "dek": "A course ends, everybody is satisfied, and two weeks later the work looks the same. This guide gives HR and team leads a light 30-day plan, with one task per person, three short check-ins and a simple way to see what changed.",
+      "summaryHtml": "<ul><li>Agree on one task to practise before the course begins.</li><li>Use the new skill within three working days, on real work.</li><li>Hold three check-ins of ten minutes, on days 7, 14 and 30.</li><li>Compare a sample from before the course with one from after it.</li></ul>",
+      "analysisHtml": "<h3>1. Before the course: choose the task</h3><p>Follow-up starts before the first session. The team lead and the participant pick one regular task where the skill will be used. It should come up at least once a week. For a course on report writing, the task might be the weekly sales summary. For a course on planning, it might be Monday's task list.</p><p>Save one sample of that task as it is done now. You will need it on day 30. Then write one sentence together: “After the course, I will use it on the weekly sales summary, starting with the first one.” The sentence takes five minutes, and it tells the participant that the manager is interested in the result.</p><h3>2. Days 1 to 3: use it once, badly</h3><p>The first use should come within three working days, while the material is fresh. Expect it to be slower and a little clumsy. Say so: “The first one will take longer. That is part of the plan.” If the calendar is full, remove something else that week. A participant who returns to 60 unread messages and no time will go back to the old way, and it is hard to blame them.</p><p>Ask the participant to note one thing that worked and one that did not fit your workplace. The second note is just as useful. It shows where the method needs to be adapted.</p><h3>3. Days 7 and 14: two short check-ins</h3><p>Ten minutes each, with the real document open. Use the same three questions:</p><ul><li>“Show me where you used it.”</li><li>“What got in the way?”</li><li>“What will you do differently next time?”</li></ul><p>Look at the work, not at the course notes. Comment on one thing only. If the obstacle lies outside the participant, such as a template that forces the old format, the team lead takes it away. That is often the most valuable thing a manager does in the whole month.</p><p>If several colleagues took the same course, do the day 14 check-in as a group. Each person shows one example. People copy each other's good ideas faster than they copy a slide.</p><h3>4. Day 30: compare two samples</h3><p>Put the sample from before the course next to the latest one. Agree on two or three things to look at, chosen in advance: does the report open with the conclusion, is there a number to support it, did the reader have to ask a question? Mark each with yes or no. This takes 15 minutes, and it says more than a satisfaction form, which measures how people felt on the day.</p><p>Be careful with conclusions. One person's month does not prove that a course works. It does tell you whether this skill is being used in this team, and that is what you need for the next decision.</p><h3>5. Decide: keep, repeat or drop</h3><p>After day 30, choose one of three. <strong>Keep:</strong> the skill is used, so write it into the template or the checklist, and it no longer depends on memory. <strong>Repeat:</strong> it is used sometimes, so set another task and two more check-ins. <strong>Drop:</strong> it does not fit the work. Say so openly, and tell HR, because the next group should not take the same course for the same reason.</p><p>Collect the results on one line per participant: task, yes or no on each point, decision. Ten lines are enough for a useful conversation about next quarter's training.</p>",
+      "actionHtml": "<h3>For HR and L&amp;D managers</h3><ol><li>Add the “one task” sentence to the course confirmation email.</li><li>Put the day 7, 14 and 30 check-ins in the team lead's calendar on the day the course ends.</li><li>Collect the one-line results after a month and share them with department heads.</li></ol><h3>For team leads</h3><ol><li>Save a sample of current work before the course.</li><li>Clear two hours in the first week for the first try.</li><li>Remove one obstacle that the participant names.</li></ol>",
+      "faqHtml": "<h3>Why do employees not use what they learned in training?</h3><p>Common reasons are simple: there was no task to use it on, no time in the first week, a process that forces the old way, or nobody asked. The plan above deals with each of them.</p><h3>How do you measure training without a big budget?</h3><p>Compare two samples of real work, one from before and one from after, against two or three yes-or-no points chosen in advance.</p><h3>Who is responsible for follow-up, HR or the manager?</h3><p>Both. HR sets the dates and collects the results. The manager looks at the work and removes obstacles, because only the manager can.</p>",
+      "audience": [
+        "L&D Manager",
+        "HR Manager",
+        "Team Lead"
+      ],
+      "tags": [
+        "Training follow-up",
+        "Learning transfer",
+        "Check-ins",
+        "Training evaluation"
+      ],
+      "seoTitle": "Training Follow-Up Plan: 30 Days After the Course",
+      "seoDescription": "A 30-day training follow-up plan for HR and team leads: one task, three ten-minute check-ins and a before-and-after comparison.",
+      "publishAt": "2026-12-24T21:00:00+08:00",
+      "language": "en",
+      "countries": [],
+      "sources": [],
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/training-follow-up-plan-30-days.jpg"
+    },
+    {
+      "slug": "malaysia-unemployment-3-0-percent-october-2026",
+      "title": "Malaysia's Unemployment Rate Edges Up to 3.0% in October 2026 as Hiring Barely Grows",
+      "category": "Hiring & Retention",
+      "countries": [
+        "Malaysia"
+      ],
+      "articleType": "analysis",
+      "dek": "Malaysia's statistics department reported a small rise in unemployment for October 2026, with the workforce almost unchanged. The headline looks calm, yet it describes a market in which employers mostly recruit from each other.",
+      "summaryHtml": "<ul><li>The unemployment rate was 3.0% in October 2026, against 2.9% in September, the Department of Statistics Malaysia (DOSM) said on 11 December 2026.</li><li>The number of unemployed rose by 3,500 to 516,700.</li><li>The labour force grew by 4,100 to 17.41 million, and the participation rate stayed at 71.0%.</li><li>The number of employees rose by about 1,000 to 12.65 million; own-account workers were unchanged at 3.17 million.</li></ul>",
+      "analysisHtml": "<h3>Very little moved, and that is the news</h3><p>In a labour force of 17.41 million, a change of 4,100 people is close to nothing. Employees increased by 0.01%. The rise from 2.9% to 3.0% is a tenth of a point and may owe something to rounding. DOSM itself speaks of continued stability. For HR, a flat total does not mean that nobody moves. It means that new jobs and lost jobs were nearly equal, so a company that wants to grow is likely to find its next hire in another company and not among people entering the workforce.</p><h3>Where the unused supply is</h3><p>According to Malay Mail's report on the release, 410,300 of the unemployed, or 79.4%, were actively looking for work. The larger group is outside the labour force altogether: 7.10 million people. Of these, 43.8% gave housework or family responsibilities as the main reason and 40.3% were in school or training. The gap between men and women points the same way, with participation at 83.1% for men and 57.2% for women. These figures do not show how many would accept a job. They do show where flexible hours or return-to-work programmes could widen the field, while another job advertisement would not.</p><h3>What the figures leave out</h3><p>The monthly release counts people, not the quality of the match. It does not say how long a vacancy stays open, which skills are missing or what employers pay. A low rate can exist together with graduates in jobs below their level, and with factories that cannot fill shifts. Regional differences also disappear in a national average. An employer in one state should not read 3.0% as a description of its own area, and should look for state-level data in the department's quarterly report.</p><h3>What is likely next</h3><p>DOSM has scheduled its next release for 11 January 2027. One month above or below 3.0% would say little. Three months in the same direction would be worth watching, above all if the number of employees stops growing. Seasonal hiring at the end of the year can also colour the November and December figures.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>Compare your own turnover and time-to-hire with last year before you use the national rate in a plan.</li><li>Look at which vacancies could be offered with shorter or flexible hours, and ask line managers what would have to change.</li></ol><h3>For Talent Leads</h3><ol><li>Ask new joiners where they worked before. If most come from direct competitors, retention deserves as much attention as recruitment.</li><li>Keep in touch with former employees who left for family reasons.</li></ol>",
+      "faqHtml": "<h3>What was Malaysia's unemployment rate in October 2026?</h3><p>3.0%, up from 2.9% in September 2026, according to the Department of Statistics Malaysia.</p><h3>How many people are unemployed in Malaysia?</h3><p>516,700 in October 2026, an increase of 0.7% from September.</p><h3>When is the next labour force release?</h3><p>DOSM lists 11 January 2027 as the date of its next release.</p>",
+      "dataFigure": "3.0%",
+      "dataLabel": "unemployment rate in Malaysia, October 2026",
+      "dataSource": "Department of Statistics Malaysia, 11 December 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Sep 2026",
+            "value": 2.9,
+            "display": "2.9%"
+          },
+          {
+            "label": "Oct 2026",
+            "value": 3.0,
+            "display": "3.0%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Department of Statistics Malaysia",
+          "title": "Labour Force Statistics, October 2026",
+          "url": "https://www.dosm.gov.my/portal-main/release-content/labour-force-statistics-oct2026",
+          "date": "11 December 2026"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Malaysia's labour market holds resilient at 17.4 million despite slight uptick in October unemployment",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/11/malaysias-labour-market-holds-resilient-at-174-million-despite-slight-uptick-in-october-unemployment/246804",
+          "date": "11 December 2026"
+        }
+      ],
+      "audience": [
+        "HR Director",
+        "Talent Lead",
+        "HR Business Partner"
+      ],
+      "tags": [
+        "Unemployment",
+        "DOSM",
+        "Labour force",
+        "Recruitment"
+      ],
+      "seoTitle": "Malaysia Unemployment Rate October 2026: 3.0%",
+      "seoDescription": "Malaysia's jobless rate was 3.0% in October 2026, with the labour force almost flat at 17.41 million. What the DOSM figures mean for hiring.",
+      "publishAt": "2026-12-24T20:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/malaysia-unemployment-3-0-percent-october-2026.png"
+    },
+    {
+      "slug": "nemawashi-build-agreement-before-meeting",
+      "category": "Japanese Work Methods",
+      "articleType": "guide",
+      "title": "Nemawashi: How to Build Agreement Before the Decision Meeting",
+      "dek": "Nemawashi means talking to the people concerned one by one before a formal decision. This guide explains how to do it in a week for a proposal at work, what to say in each talk and where to stop, so that it stays open and fair.",
+      "summaryHtml": "<ul><li>Decide who needs to be heard before the meeting, and in what order.</li><li>Hold short talks that ask for objections, not for support.</li><li>Change the proposal openly and tell people what you changed.</li><li>Know the limits: which subjects must not be settled in private talks.</li></ul>",
+      "analysisHtml": "<h3>1. Understand what it is for</h3><p>The word comes from gardening: preparing the roots of a tree before it is moved. At work it means preparing people before a decision. A proposal that appears for the first time in a meeting forces everyone to react on the spot. Those with doubts either attack it or stay silent and slow it down later. Short talks beforehand let people think, and let you find the weak points while they are still easy to repair.</p><p>It is not a way to collect votes in secret, and it is not a request for permission from everyone. The decision is still made in the meeting, by the person or group responsible.</p><h3>2. Make the list (day 1)</h3><p>Write down the proposal in five lines: the problem, the proposal, the cost, the effect on other teams and the date. Then list the people to talk to. Four groups are enough:</p><ul><li>The person who decides.</li><li>The people who will have to do the work.</li><li>The people whose budget or schedule is touched.</li><li>The person most likely to disagree.</li></ul><p>Aim for four to six names. Begin with those who will do the work, because they know what is wrong with the plan. Talk to the decision-maker early for direction, and again at the end with the improved version. Do not leave the likely opponent until last. If they hear about it from others, they have a second reason to object.</p><h3>3. Hold ten-minute talks (days 2 to 4)</h3><p>Send the five lines first, then meet or call. Open with a sentence that makes disagreement easy: “This is a draft. I would like to know what would make it fail.” Then ask three questions:</p><ul><li>“What would this change in your team's week?”</li><li>“What have I missed?”</li><li>“What would you need to be able to support it?”</li></ul><p>Listen and take notes. Do not defend the plan. If you explain for eight of the ten minutes, you have held a small presentation, not a consultation. Close by repeating the main concern: “So the month-end closing is the problem, not the tool. Is that right?”</p><h3>4. Change the draft and say so (day 5)</h3><p>Put the comments side by side. Some you will accept, some you cannot. Answer both. Example: “Three of you mentioned the month-end closing, so the start moves from the 28th to the 8th. I have not changed the budget; the reason is in line four.” Send the same version to everyone at the same time. If different people hold different versions, trust is gone, and it does not return quickly.</p><p>If a comment shows that the idea does not work, stop. A proposal withdrawn after three talks costs a few hours. The same proposal rejected after launch costs months.</p><h3>5. Run a short, open meeting (day 6 or 7)</h3><p>Begin with the changes, credit the people who suggested them, and name the points that are still open. Ask again for objections, because some will be new, and somebody may not have been consulted. Then the person responsible decides, and one page records what was decided, by whom and from when.</p><p>Keep three subjects out of private talks altogether: anything about an individual's pay or performance, any choice between competing suppliers, and any matter where rules require a formal procedure or consultation with employee representatives. Settling those one by one in advance is unfair to the people who are not in the room, and it may breach company rules.</p>",
+      "actionHtml": "<h3>For team leads</h3><ol><li>Take one proposal you plan to present next month and write the five lines.</li><li>List four to six people and book ten minutes with each.</li><li>After the talks, send one version to everyone with a note on what changed.</li></ol><h3>For managers who decide</h3><ol><li>Ask “who has seen this, and what did they object to?” before you approve a proposal.</li><li>Thank people for objections raised early. It is the behaviour you want to see again.</li></ol>",
+      "faqHtml": "<h3>What does nemawashi mean in business?</h3><p>Informal talks with the people concerned before a formal decision, to find objections early and improve the proposal.</p><h3>Does nemawashi slow decisions down?</h3><p>It adds a few days before the meeting. In return, the meeting is shorter, and fewer questions come up after the decision. For small, reversible decisions it is not needed.</p><h3>Can it be done online?</h3><p>Yes. Send the five lines by message, then hold a short call. Avoid collecting comments in a large group chat, where people tend to wait for others to speak first.</p>",
+      "audience": [
+        "Team Lead",
+        "Project Manager",
+        "Department Manager"
+      ],
+      "tags": [
+        "Nemawashi",
+        "Decision-making",
+        "Meetings",
+        "Stakeholders"
+      ],
+      "seoTitle": "Nemawashi: Build Agreement Before the Meeting",
+      "seoDescription": "What nemawashi means and how to do it in a week: who to talk to, three questions to ask, and which subjects to keep out of private talks.",
+      "publishAt": "2026-12-24T20:00:00+08:00",
+      "language": "en",
+      "countries": [],
+      "sources": [],
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/nemawashi-build-agreement-before-meeting.png"
+    },
+    {
+      "slug": "singapore-skillsfuture-enterprise-credit-enhanced-10000",
+      "title": "Singapore's New S$10,000 SkillsFuture Enterprise Credit: What Changed for Employers on 1 December 2026",
+      "category": "Training",
+      "countries": [
+        "Singapore"
+      ],
+      "articleType": "explainer",
+      "dek": "Singapore has replaced its training credit for companies with a new version. The amount is the same, S$10,000. What differs is the moment at which the money helps, and unused credit from the old scheme has expired.",
+      "summaryHtml": "<ul><li>Since 1 December 2026, eligible employers can use S$10,000 of SkillsFuture Enterprise Credit (Enhanced) for supported training and workforce transformation programmes, the Ministry of Manpower said on 21 December.</li><li>The credit sits in an online wallet and offsets costs at enrolment, before the course starts, according to a memorandum to training providers of 17 April 2026.</li><li>The previous credit, which covered up to 90% of out-of-pocket costs, expired on 30 November 2026 together with all unused amounts.</li><li>The ministry says it is reviewing the support it gives to employers.</li></ul>",
+      "analysisHtml": "<h3>Same amount, different cash flow</h3><p>Under the old credit, S$10,000 could offset up to 90% of what a company still had to pay after other support. The new credit is applied at the start, so the company does not have to pay the full fee first. For a large employer this is a detail. For a small company that sends five people to a course in the same month, paying first and being reimbursed later can be the reason for sending nobody. If the change works as intended, the difference should show in the number of small companies that train at all, and not in the budgets of those that already did.</p><h3>What the credit does not solve</h3><p>Money is one obstacle to training, and time is another. A company with eight employees has to replace the hours of the person who is away, and no credit does that automatically. Nor does a credit answer the question of what to train. When support is easy to use, there is a risk that a team begins with the list of supported courses and looks for a need afterwards. It works better in the other direction: first the task that goes wrong, then the skill, then the course, and only then the funding.</p><h3>Why it matters now</h3><p>The launch comes at a time when the ministry's labour market report shows more firms adopting AI, 26.6% in the third quarter of 2026 against 21.1% in the first. Among adopters, 23.5% have redesigned jobs and 17.4% have moved workers to other roles. Both changes usually need training for people who already work there. The credit is therefore part of a larger question for employers: whether to look for new skills outside or to build them inside.</p><h3>What we could not confirm</h3><p>The two official texts behind this article speak of “eligible” companies without setting out the conditions, and this article does not list them. Descriptions on commercial websites differ on details, such as how much may go to which type of programme. Whether a company or a course qualifies is a matter for the official portal, not for a news article or a course provider.</p>",
+      "actionHtml": "<h3>For L&amp;D Managers</h3><ol><li>Check the 2027 training plan for any budget line that still counts on the old credit.</li><li>Write down the need and the expected result for each planned course before you look at funding.</li></ol><h3>For HR Directors and CFOs</h3><ol><li>Confirm your company's status on the official portal, and record the date and the answer.</li><li>Plan working time for training as well as fees; the hours are often the larger cost.</li></ol>",
+      "faqHtml": "<h3>What is the SkillsFuture Enterprise Credit (Enhanced)?</h3><p>A S$10,000 credit for eligible employers in Singapore, available since 1 December 2026, that reduces what they pay for supported training and workforce transformation programmes.</p><h3>Can companies still use the old credit?</h3><p>No. According to the official memorandum, unused amounts expired when the new credit started.</p><h3>Does the new credit cover every course?</h3><p>No. The ministry refers to supported programmes. The official portal shows which ones are supported.</p>",
+      "dataFigure": "S$10,000",
+      "dataLabel": "new training credit for each eligible employer",
+      "dataSource": "Ministry of Manpower, 21 December 2026",
+      "sources": [
+        {
+          "name": "Ministry of Manpower, Singapore",
+          "title": "Labour Market Report – Third Quarter 2026",
+          "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026",
+          "date": "21 December 2026"
+        },
+        {
+          "name": "SkillsFuture Singapore (TPGateway)",
+          "title": "Information Memorandum EED/2026/1: Launch of the Redesigned SkillsFuture Enterprise Credit",
+          "url": "https://www.tpgateway.gov.sg/resources/announcements-and-circulars/ssg-information-memorandum-eed-2026-1---launch-of-the-redesigned-skillsfuture-enterprise-credit-(sfec)-and-expiry-of-the-current-skillsfuture-enterprise-credit-(sfec)",
+          "date": "17 April 2026"
+        }
+      ],
+      "audience": [
+        "L&D Manager",
+        "HR Director",
+        "CFO"
+      ],
+      "tags": [
+        "SkillsFuture",
+        "Training budget",
+        "Ministry of Manpower",
+        "Workforce transformation"
+      ],
+      "seoTitle": "Singapore SkillsFuture Enterprise Credit: What Changed",
+      "seoDescription": "Singapore's S$10,000 SkillsFuture Enterprise Credit was replaced on 1 December 2026. What is new, what expired and what employers should check.",
+      "publishAt": "2026-12-24T19:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/singapore-skillsfuture-enterprise-credit-enhanced-10000.png"
+    },
+    {
+      "slug": "set-team-priorities-when-everything-is-urgent",
+      "category": "Managers",
+      "articleType": "guide",
+      "title": "When Everything Is Urgent: A 30-Minute Method for Setting Team Priorities",
+      "dek": "A team with ten urgent tasks has no priorities, only pressure. This guide shows team leads how to sort the week in half an hour, explain the order to the team and answer the next urgent request with a choice instead of a yes.",
+      "summaryHtml": "<ul><li>Collect every open task in one visible list before you judge any of them.</li><li>Sort by consequence and date, not by who asked loudest.</li><li>Limit the week to three priorities and name what will wait.</li><li>Use a sentence that offers a choice when a new urgent task arrives.</li></ul>",
+      "analysisHtml": "<h3>1. Put everything on one list</h3><p>Give the team ten minutes to write down every open task, one line each: what it is, who asked for it, when it is due and how many hours it needs. Include the small things, because ten small things are a day's work. Do not discuss yet. In most teams the first surprise is the length of the list, and the second is that two people are doing the same task.</p><p>Example of a useful line: “Update the price list for the Penang office, asked by Sales, due Friday, three hours.” Example of a line that needs work: “Website.”</p><h3>2. Ask two questions about each task</h3><p>“Urgent” is a feeling. Replace it with two questions that have answers:</p><ul><li><strong>What happens if this is not done this week?</strong> A fine, a stopped delivery and a slightly annoyed colleague are different answers.</li><li><strong>Is the date real?</strong> A date set by law, a customer contract or a payroll run is real. A date that somebody chose because it sounded good can move.</li></ul><p>Mark a task A if the consequence is serious and the date is real. Mark it B if only one of the two is true. Everything else is C. If you have more than three As, go back to the first question and be stricter. Ask the person who requested the task if you do not know. It takes one message: “What would happen on your side if this came on Wednesday instead of Monday?”</p><h3>3. Choose three, and name what waits</h3><p>Pick at most three priorities for the week and check the hours. If the three need 60 hours and the team has 45 free, you have two priorities. Then write a second, shorter list with the title “Not this week”. This list does more than the first one. It tells people that the task was seen and postponed on purpose, so nobody works on it quietly at night.</p><p>Example: “This week: payroll changes, client audit, onboarding of two new staff. Not this week: office move survey, new report format.”</p><h3>4. Explain the order in one minute</h3><p>People accept an order that they understand. Give the reason with each priority: “The payroll changes come first because the date is fixed and a mistake reaches every employee.” Then ask: “What does this order make difficult for you?” You will hear about a dependency you missed. Write the final list where everyone can see it, and do not keep a different version in your head.</p><h3>5. Handle the next urgent request</h3><p>By Wednesday something new will arrive, often from someone senior. Do not say yes, and do not say no. Show the list and offer a choice: “We can do this by Friday. To make room, the client audit would move to next week. Which do you prefer?” Now the person with the authority makes the trade-off, with the facts in view. If they answer “both”, ask which one may be late if only one can be finished. Record the answer in the list, so that the team knows the change was a decision and not a panic.</p><p>On Friday, take five minutes to compare the plan with what happened. If more than half of the week went to work that was not on the list, plan fewer hours next time. That is not a failure. It is your real capacity.</p>",
+      "actionHtml": "<h3>For team leads</h3><ol><li>Hold the 30-minute session on Monday, or on the first working day of the week.</li><li>Publish both lists: this week and not this week.</li><li>Use the choice sentence once, even if it feels uncomfortable.</li></ol><h3>For department heads</h3><ol><li>When you ask for something urgent, give the real date and the consequence.</li><li>Ask the team lead to show you the list before you add to it.</li></ol>",
+      "faqHtml": "<h3>How many priorities should a team have?</h3><p>Three for a week is a practical limit for a small team. With more, people choose for themselves, and they choose differently.</p><h3>What if my manager says everything is a priority?</h3><p>Ask about order instead of importance: “If we can finish only one by Friday, which one?” An order can be given even when everything matters.</p><h3>Should I use a tool?</h3><p>A shared sheet or a board is enough. The method works because the list is visible and short, not because of the software.</p>",
+      "audience": [
+        "Team Lead",
+        "Department Manager",
+        "HR Business Partner"
+      ],
+      "tags": [
+        "Priorities",
+        "Workload",
+        "Planning",
+        "Team communication"
+      ],
+      "seoTitle": "How to Set Team Priorities When Everything Is Urgent",
+      "seoDescription": "A 30-minute method for team leads: list every task, ask two questions, choose three priorities and handle the next urgent request.",
+      "publishAt": "2026-12-24T19:00:00+08:00",
+      "language": "en",
+      "countries": [],
+      "sources": [],
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/set-team-priorities-when-everything-is-urgent.png"
+    },
+    {
+      "slug": "indonesia-jakarta-minimum-wage-2027-7-1-percent",
+      "title": "Jakarta's 2027 Minimum Wage Is Rp6,136,941, Up 7.1%: What Employers Across Indonesia Should Check",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Indonesia"
+      ],
+      "articleType": "analysis",
+      "dek": "Jakarta's provincial minimum wage rises by 7.1% on 1 January 2027. For many employers in Indonesia, however, a city, regency or sector rate decides the wage, and some provinces have set much larger increases.",
+      "summaryHtml": "<ul><li>Governor's Decree No. 1270 of 2026 sets Jakarta's provincial minimum wage (UMP) for 2027 at Rp6,136,941, Governor Pramono Anung Wibowo said on 20 November 2026.</li><li>That is Rp407,065, or 7.1%, more than the Rp5,729,876 of 2026. The previous increase was 6.1%.</li><li>The provincial, city and sector minimums for 2027 take effect on 1 January 2027, according to ANTARA.</li><li>Other provinces moved further: Industry.co.id lists 29.44% for West Java and 42.15% for Bali.</li></ul>",
+      "analysisHtml": "<h3>The provincial figure is often not the one that applies</h3><p>Indonesia has several layers: the provincial minimum (UMP), the city or regency minimum (UMK) and sector minimums at both levels. Where a higher local rate exists, the provincial figure is only the background. The industrial area of Bekasi, east of Jakarta, shows why. Its city wage council recommended Rp6,480,058 for 2027, above Jakarta's figure, Industry.co.id reported in November. That was a recommendation awaiting the governor of West Java, and we have not seen the final decree. An employer with sites on both sides of the city border needs two confirmed numbers, not one.</p><h3>Why the increases differ so much</h3><p>Under the new employment law, minimum wages follow either an estimate of decent living needs or a formula with inflation, economic growth and an index between 0.5 and 1. Law firm ABNR writes that the higher of the two applies. Where wages were far below the estimated living needs, the second route produces a jump. That may explain why a province with a low starting point can rise by 29% or 42% while Jakarta rises by 7%. A large percentage therefore says as much about the old level as about the new one.</p><h3>Pay above the minimum comes under pressure</h3><p>In Jakarta, 7.1% is more than one point above the previous year's rise. Employees who earn a little more than the minimum will compare. If the first grade moves and the second does not, the reward for two or three years of experience can disappear within one payroll run. No decree answers how far to pass the increase upwards. It is a budget decision, and it is better taken before the January payslips than after them.</p><h3>What remains uncertain</h3><p>The calculation is not always agreed. In Bekasi City, Industry.co.id reports, representatives of the employers' association Apindo left the council meeting after a vote on the index, while unions say the minutes remain valid. ANTARA also reports that wages in micro and small businesses are set by agreement, at 50% of the applicable minimum. We relied on ANTARA for the Jakarta decree; the text itself was not available to us at the time of writing. For other provinces, use the figures in the governor's decree and not a list from a website, because the list we used was compiled up to 21 November 2026 and does not cover every province.</p>",
+      "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Write down the city or regency of each worksite and find the 2027 decree that applies to it, including any sector rate.</li><li>List all employees below the new amount and those up to 10% above it.</li><li>Test the January payroll with the new figures before the cut-off date.</li></ol><h3>For HR Directors and CFOs</h3><ol><li>Decide whether the second and third pay grades move, and record the reason.</li><li>Prepare a short explanation for employees in provinces where the change is small compared with the figures in the news.</li></ol>",
+      "faqHtml": "<h3>What is the minimum wage in Jakarta in 2027?</h3><p>Rp6,136,941 a month from 1 January 2027, up 7.1% from Rp5,729,876.</p><h3>What is the difference between UMP and UMK?</h3><p>UMP is the minimum for a province. UMK is the minimum for a city or regency and is usually higher in industrial areas.</p><h3>Do small businesses have to pay the UMP?</h3><p>ANTARA reports that micro and small businesses set wages by agreement, at 50% of the applicable minimum wage. Check the definition of these businesses before relying on this.</p>",
+      "dataFigure": "7.1%",
+      "dataLabel": "rise in Jakarta's minimum wage for 2027",
+      "dataSource": "Governor of Jakarta, reported by ANTARA, 20 November 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026",
+            "value": 5729876,
+            "display": "Rp5.73m"
+          },
+          {
+            "label": "2027",
+            "value": 6136941,
+            "display": "Rp6.14m"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ANTARA",
+          "title": "Jakarta sets 2027 minimum wage at Rp6.1 million, up 7.1 percent",
+          "url": "https://en.antaranews.com/news/444055/jakarta-sets-2027-minimum-wage-at-rp61-million-up-71-percent",
+          "date": "20 November 2026"
+        },
+        {
+          "name": "ABNR",
+          "title": "Protection First: Indonesia's New Labor Law and What It Means for Employers",
+          "url": "https://www.abnrlaw.com/news/protection-first-indonesias-new-labor-law-and-what-it-means-for-employers",
+          "date": "13 November 2026"
+        },
+        {
+          "name": "Industry.co.id",
+          "title": "Indonesia Minimum Wage 2027: Bekasi Set for Record IDR 6.48 Million",
+          "url": "https://men.industry.co.id/read/9910/indonesia-minimum-wage-2027-bekasi-set-for-record-idr-648-million",
+          "date": "22 November 2026"
+        }
+      ],
+      "audience": [
+        "Payroll Lead",
+        "C&B Lead",
+        "HR Director",
+        "CFO"
+      ],
+      "tags": [
+        "Minimum wage",
+        "UMP 2027",
+        "Jakarta",
+        "Deadline",
+        "Payroll"
+      ],
+      "seoTitle": "Jakarta Minimum Wage 2027: Rp6,136,941, Up 7.1%",
+      "seoDescription": "Jakarta's 2027 minimum wage is Rp6,136,941 from 1 January. How provincial and city rates in Indonesia differ and what payroll teams should check.",
+      "publishAt": "2026-12-24T18:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/indonesia-jakarta-minimum-wage-2027-7-1-percent.png"
+    },
+    {
+      "slug": "skills-gap-check-one-week-small-hr-team",
+      "category": "Training",
+      "articleType": "guide",
+      "title": "A Skills Gap Check in One Week: A Practical Method for Small HR Teams",
+      "dek": "Before you plan next year's training, find out which skills the work needs and which are missing. This guide shows a small HR team how to do that in five working days, with one sheet and short talks instead of a long survey.",
+      "summaryHtml": "<ul><li>Start from the work that must go well this year, not from a list of courses.</li><li>Describe each skill as something you can see a person do.</li><li>Rate with a simple four-level scale, checked by a sample of real work.</li><li>End with a ranked list of gaps, including those that training will not solve.</li></ul>",
+      "analysisHtml": "<h3>Day 1: Choose the work that matters</h3><p>Ask each department head one question: “Which two things must your team do well this year, and which one worries you?” Do not ask “What training do you need?”, because the answer will be the name of a course someone saw. You are looking for tasks: “close the accounts by the fifth working day”, “answer customer complaints within a day”, “hand over projects between two offices”.</p><p>With three departments you will have about six to nine tasks. Choose the four with the highest cost when they go wrong. A small check that is finished is worth more than a complete one that is still running in June.</p><h3>Day 2: Describe the skills so that you can see them</h3><p>For each task, write the two or three skills behind it as behaviour. “Communication” cannot be rated. “Writes a one-page update that opens with the conclusion” can. Use this pattern: a verb, a product and a standard.</p><ul><li>Not “good at Excel”, but “builds a monthly report with formulas that others can check”.</li><li>Not “leadership”, but “gives clear instructions with a goal, a deadline and a check date”.</li><li>Not “problem-solving”, but “describes a problem with numbers and finds a cause before proposing a solution”.</li></ul><p>Show the list to one experienced person in each team and ask what is missing. Ten to twelve skills in total is enough.</p><h3>Day 3: Rate, using real work</h3><p>Use four levels, and write them at the top of the sheet: <strong>1</strong> cannot do it yet; <strong>2</strong> does it with help; <strong>3</strong> does it alone; <strong>4</strong> can teach others. The team lead rates, and each person rates themselves. Where the two differ by two levels or more, look at a sample together: a report, an email, a handover note. The sample decides, not the higher position.</p><p>Tell people what the ratings are for, and keep that promise. Say: “This is for planning training. It is not part of the appraisal.” If you cannot say that honestly, people will rate themselves 3 on everything, and you will learn nothing. Store the sheet where only those who need it can open it.</p><h3>Day 4: Ask why the gap exists</h3><p>For each skill with several ones and twos, ask three questions before you write “training”:</p><ul><li>Do people know what is expected? If not, the fix is a clear standard.</li><li>Do they have the time, the tool and the access? If not, the fix is in the process.</li><li>Have they had a chance to practise and get comments? If not, training or coaching may help.</li></ul><p>In an honest check, some gaps will leave the training list here. That is a good result, because a course cannot repair a missing password or an unclear deadline.</p><h3>Day 5: Rank and present on one page</h3><p>Give every remaining gap two scores from 1 to 3: how much it hurts the task, and how many people it affects. Multiply them and sort. Present the top three on one page: the task, the gap, the number of people, the proposed action and how you will know in three months that it is closed. Example: “Handover between offices: six of nine people at level 2. Action: a shared handover sheet and two practice sessions. Check: number of follow-up questions per handover in April.”</p>",
+      "actionHtml": "<h3>For HR and L&amp;D managers</h3><ol><li>Send the one question to department heads this week.</li><li>Pick four tasks and draft the skills in the verb, product, standard pattern.</li><li>Test the four-level scale on one team before you use it everywhere.</li></ol><h3>For team leads</h3><ol><li>Collect one sample of real work per person before you rate.</li><li>Tell your team what the ratings will and will not be used for.</li></ol>",
+      "faqHtml": "<h3>What is a skills gap analysis?</h3><p>A comparison between the skills that the work requires and the skills that people have now. The difference helps to decide what to train, hire or change.</p><h3>How often should we do it?</h3><p>Once a year before the training plan, and again for a team when its work changes, for example with a new system or a new market.</p><h3>Do we need special software?</h3><p>No. For fewer than about 100 people, one shared sheet with limited access is enough.</p>",
+      "audience": [
+        "L&D Manager",
+        "HR Manager",
+        "Team Lead"
+      ],
+      "tags": [
+        "Skills gap",
+        "Training plan",
+        "Needs analysis",
+        "Checklist"
+      ],
+      "seoTitle": "Skills Gap Analysis in One Week: A Practical Guide",
+      "seoDescription": "A five-day skills gap check for small HR teams: choose key tasks, describe visible skills, rate with real work and rank the gaps.",
+      "publishAt": "2026-12-24T18:00:00+08:00",
+      "language": "en",
+      "countries": [],
+      "sources": [],
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/skills-gap-check-one-week-small-hr-team.png"
+    },
+    {
+      "slug": "philippines-13th-month-pay-report-15-january-2027",
+      "title": "Philippines: After the 24 December 13th-Month Pay Deadline, Employers Must Report by 15 January 2027",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Philippines"
+      ],
+      "articleType": "news",
+      "dek": "Paying the 13th-month pay is only the first of two duties. Employers in the Philippines must also file a compliance report with the labour department by 15 January 2027, and regional offices are already handling complaints about missing payments.",
+      "summaryHtml": "<ul><li>Covered private employers must release 13th-month pay on or before 24 December 2026 under Labor Advisory No. 21, Series of 2026, and Presidential Decree No. 851.</li><li>Compliance reports are due by 15 January 2027 through the online portal of the Department of Labor and Employment (DOLE).</li><li>The minimum is one-twelfth of the basic salary earned in the calendar year, for rank-and-file employees who worked at least one month.</li><li>DOLE's Central Visayas office had received 71 requests for assistance over non-payment by 17 December; 58 were still pending.</li></ul>",
+      "analysisHtml": "<h3>The report is a separate duty</h3><p>A company that pays on time can still miss the second deadline, because the report falls in the first weeks of January, together with year-end closing and tax forms. It is also a different kind of work. Payroll knows the amounts, HR knows who left during the year, and the report needs both. In Central Visayas, regional director Emmanuel Ferrer told the Daily Tribune that neither exemption nor postponement of the payment is allowed. We found no information on an extension for the report.</p><h3>Leavers are the group most often forgotten</h3><p>Employees who resigned or were dismissed during 2026 are entitled to a share based on what they earned. The labour department's own example, quoted by GMA News, is an employee who left in September after earning PHP177,236.28 in basic salary and is owed PHP14,769.69. The final pay of these people was often settled months ago. It is worth checking whether the 13th-month share was included, since a complaint from a former employee arrives without warning.</p><h3>What counts as basic salary</h3><p>The calculation leaves out allowances, overtime, premium pay, night-shift differential, holiday pay and the cash value of unused leave, unless a company policy, practice or collective agreement includes them. That exception cuts both ways. If a company has included an allowance for years, leaving it out in 2026 may be challenged as the withdrawal of a benefit. For employees with a fixed wage and commission, the department's example uses the fixed wage alone.</p><h3>What the reports do not tell us</h3><p>The number of complaints comes from one region and says nothing about the country as a whole. Nor does it show how many were late payments and how many were disputes about the amount. The text of the advisory could not be opened at the time of writing, so the rules here follow reports by GMA News, the Inquirer, The Freeman and the Daily Tribune, which agree on the two dates.</p>",
+      "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Compare the list of people paid with the list of everyone employed for at least one month in 2026, leavers included.</li><li>Keep the calculation for each person: basic salary earned, divided by twelve, and the date of payment.</li><li>File the report before the second week of January is over, and save the confirmation.</li></ol><h3>For HR Managers</h3><ol><li>Check who in the company has access to the reporting portal; the person may be on leave in early January.</li><li>Tell employees whom to ask about their amount. Many questions can be settled before they become a complaint.</li></ol>",
+      "faqHtml": "<h3>When is the 13th-month pay report due?</h3><p>15 January 2027, through DOLE's online portal.</p><h3>Is an employee who resigned entitled to 13th-month pay?</h3><p>Yes, in proportion to the basic salary earned during the year, if they worked at least one month.</p><h3>Who is covered?</h3><p>Rank-and-file employees in the private sector, whatever their position, employment status or way of being paid, according to the advisory as reported.</p>",
+      "dataFigure": "15 Jan 2027",
+      "dataLabel": "deadline for the 13th-month pay report",
+      "dataSource": "DOLE Central Visayas, reported 18 December 2026",
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "title": "DoLE-7 reminds release of 13th-month pay",
+          "url": "https://tribune.net.ph/2026/12/18/dole-7-reminds-release-of-13th-month-pay",
+          "date": "18 December 2026"
+        },
+        {
+          "name": "The Freeman",
+          "title": "Employers told: Release 13th-month before Christmas Day",
+          "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/21/2578233/employers-told-release-13th-month-christmas-day",
+          "date": "21 December 2026"
+        },
+        {
+          "name": "GMA News",
+          "title": "DOLE to employers: Release 13th month pay by Christmas Eve 2026",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1008943/dole-to-employers-release-13th-month-pay-by-istmas-eve-2026/story/",
+          "date": "10 November 2026"
+        },
+        {
+          "name": "Inquirer",
+          "title": "DOLE issues 13th-month pay guidelines to employers",
+          "url": "https://newsinfo.inquirer.net/2339128/dole-issues-13th-month-pay-guidelines-to-employers",
+          "date": "10 November 2026"
+        }
+      ],
+      "audience": [
+        "Payroll Lead",
+        "HR Manager",
+        "CFO"
+      ],
+      "tags": [
+        "13th-month pay",
+        "DOLE",
+        "Deadline",
+        "Compliance report"
+      ],
+      "seoTitle": "Philippines 13th-Month Pay Report: Due 15 January 2027",
+      "seoDescription": "Philippine employers must report 13th-month pay to DOLE by 15 January 2027. Who is covered, how leavers are counted and what to check before filing.",
+      "publishAt": "2026-12-24T17:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-13th-month-pay-report-15-january-2027.png"
+    },
+    {
+      "slug": "five-whys-without-blame-office-errors",
+      "category": "Japanese Work Methods",
+      "articleType": "guide",
+      "title": "The Five Whys Without Blame: Finding the Cause of a Repeated Office Error",
+      "dek": "Asking “why” five times is simple to explain and easy to do badly. This guide shows a team how to follow a repeated office error down to a cause it can change, without ending at “someone was careless”.",
+      "summaryHtml": "<ul><li>Write the problem as a fact with a number before you ask the first why.</li><li>Check each answer against evidence, so the chain does not become a story.</li><li>Recognise the two false endings: a person, and something you cannot change.</li><li>Finish with one change to the process and a date to see if it worked.</li></ul>",
+      "analysisHtml": "<h3>1. Write the problem in one sentence</h3><p>Start with a sentence that anyone could check. “Our invoices are a mess” cannot be checked. “In November, nine of 120 invoices went out with the wrong purchase order number” can. Include what, when and how many. If you do not have the number, spend a day counting before you hold a meeting. The count also gives you something to compare with later.</p><p>Invite the people who do the work, not only the people who manage it. Three to five is enough. Say at the start: “We are looking for the point where the process lets the error through. We are not looking for a name.” Then keep that promise.</p><h3>2. Ask why, one step at a time</h3><p>Each answer becomes the subject of the next question. Here is an example of a full chain:</p><ul><li><strong>Why did the invoices carry the wrong number?</strong> The number was copied from an old order.</li><li><strong>Why was it copied from an old order?</strong> The new number was not in the system when the invoice was prepared.</li><li><strong>Why was it not in the system?</strong> Sales enters it after the customer signs, sometimes three days later.</li><li><strong>Why three days later?</strong> Sales enters orders in one batch on Fridays.</li><li><strong>Why in one batch?</strong> The form needs 14 fields, and entering one order takes 20 minutes.</li></ul><p>The team began with careless copying and arrived at a form that is too long. That is a cause it can do something about.</p><h3>3. Test every answer</h3><p>A chain of whys can sound convincing and still be wrong. After each answer, ask two things. <strong>How do we know?</strong> Look at the file, the time stamp or the actual form. If the answer is “I think”, mark it and check it before the next step. <strong>If we removed this, would the problem stop?</strong> If the answer is no, there is a second cause beside it. Draw a branch and follow both.</p><p>Reading the chain backwards also helps. Put “therefore” between the steps: the form takes 20 minutes, therefore Sales enters orders in a batch, therefore numbers arrive late. If a “therefore” sounds strange, a step is missing.</p><h3>4. Avoid the two false endings</h3><p>The first false ending is a person: “because a colleague forgot”. People forget everywhere. Ask one more: “Why was it possible to forget without anyone noticing?” Now you are back in the process. The second false ending is something outside your control: “because the market is slow” or “because head office is like that”. Go back one step and ask what your team can change even if that stays as it is.</p><p>Five is a guide, not a rule. Sometimes three questions are enough, and sometimes you need seven. Stop when you reach a cause that the people in the room, or their manager, can act on.</p><h3>5. Change one thing and look again</h3><p>Choose one change, as small as possible, and write it with an owner and a date: “From 1 February, Sales enters only the order number and the customer name on the day of signing, and the other fields by Friday. Owner: the sales coordinator.” Then count again after a month, in the same way as in step one. If nine errors became one, keep the change and write it into the process. If nothing moved, the chain was wrong somewhere. Go back to the step you were least sure of. That is a normal result, not a wasted month.</p>",
+      "actionHtml": "<h3>For team leads</h3><ol><li>Choose one error that happened at least three times in the last two months.</li><li>Count it, write the sentence and invite the people who do the work.</li><li>Keep the session to 45 minutes and finish with one change.</li></ol><h3>For HR and L&amp;D</h3><ol><li>Try the method on a problem of your own, such as onboarding forms that come back incomplete.</li><li>Share the finished chain with other teams as a sample, with names removed.</li></ol>",
+      "faqHtml": "<h3>Do I have to ask exactly five times?</h3><p>No. Continue until you reach a cause that you can change, and stop there.</p><h3>What is the difference between a cause and a symptom?</h3><p>If you remove a symptom, the problem comes back. If you remove a cause, it stops or becomes rare. Counting before and after shows which one you had.</p><h3>When is the method not suitable?</h3><p>When there are many causes at once, or when safety or possible misconduct is involved. Those cases need a fuller investigation by the people responsible for it.</p>",
+      "audience": [
+        "Team Lead",
+        "Operations Manager",
+        "L&D Manager"
+      ],
+      "tags": [
+        "Five Whys",
+        "Root cause",
+        "Problem-solving",
+        "Process improvement"
+      ],
+      "seoTitle": "Five Whys Example: Finding the Cause Without Blame",
+      "seoDescription": "How to use the Five Whys on a repeated office error: a full worked example, two false endings to avoid and how to check the result.",
+      "publishAt": "2026-12-24T17:00:00+08:00",
+      "language": "en",
+      "countries": [],
+      "sources": [],
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/five-whys-without-blame-office-errors.jpg"
+    },
+    {
+      "slug": "one-to-one-meeting-agenda-25-minutes",
+      "category": "Managers",
+      "articleType": "guide",
+      "title": "One-to-One Meetings in 25 Minutes: An Agenda That Is Not a Status Report",
+      "dek": "A one-to-one that only repeats the task list wastes the best half hour a manager has with a team member. This guide sets out a 25-minute agenda, questions that get real answers and a simple shared note.",
+      "summaryHtml": "<ul><li>Move status updates out of the meeting and into a short note sent before it.</li><li>Run the 25 minutes in three blocks: their topics, your topics, next steps.</li><li>Ask questions that a person cannot answer with “fine”.</li><li>Keep one shared page per person so that promises are not lost.</li></ul>",
+      "analysisHtml": "<h3>1. Take the status report out</h3><p>If you spend the meeting asking “where are we with this?”, you are using a conversation to do the work of a list. Ask for a short note the day before, in three lines:</p><ul><li><strong>Done:</strong> supplier contract sent on Monday.</li><li><strong>Pending:</strong> two quotations, expected on Thursday.</li><li><strong>Next:</strong> comparison table by Friday noon.</li></ul><p>Read it before you sit down. If something in it worries you, that becomes one of your topics. The rest needs no discussion. A person who has nothing to add to the note can write it in three minutes.</p><h3>2. Follow a fixed order</h3><p>Use the same order every time, so nobody has to guess what is coming.</p><ul><li><strong>Minutes 0 to 12, their topics.</strong> They speak first. Anything goes: a blocked task, a colleague, a question about the future.</li><li><strong>Minutes 12 to 20, your topics.</strong> One piece of feedback, one piece of context from above, one question.</li><li><strong>Minutes 20 to 25, next steps.</strong> Who does what, by when.</li></ul><p>Putting their topics first matters. If you start, yours will fill the time, and the thing they wanted to raise will come out as you both stand up, or not at all.</p><h3>3. Ask questions that cannot be answered with “fine”</h3><p>“Is everything OK?” invites “yes”. Ask about something specific, and ask for a comparison or a choice:</p><ul><li>“Which task took longer this week than it should have? Why?”</li><li>“If you could stop doing one thing this month, what would it be?”</li><li>“What do you need from me that you have not got?”</li><li>“What did you learn this month that the rest of the team should know?”</li></ul><p>Pick two for each meeting. For someone who is quiet, or not comfortable in the meeting language, send the two questions the day before. You will get better answers, and it is a courtesy, not a favour. Then allow silence. Many managers fill a pause after two seconds and answer their own question.</p><h3>4. Keep one shared page</h3><p>Open one document per person that both of you can edit. Each meeting gets a date and at most five lines: topics, decisions, next steps with a name and a day. Example: “12 March. Decided: you take over the monthly supplier review. Next: I introduce you to the finance contact by Friday. You draft the checklist by the 20th.”</p><p>Start the next meeting by looking at the last entry. If you promised something and did not do it, say so first. Nothing teaches a team to keep commitments faster than a manager who tracks their own. Keep sensitive matters, such as health or a complaint, out of the shared page and ask HR where they should be recorded.</p><h3>5. Protect the slot</h3><p>Set a fixed time every week or every two weeks. If you must move it, move it to a new time in the same message; do not cancel. A cancelled one-to-one tells the person that everything else is more important. If you lead more than eight people, every two weeks is realistic. If you cannot manage even that, the question to raise with your own manager is the size of the team.</p>",
+      "actionHtml": "<h3>For team leads</h3><ol><li>Send each person a two-line message explaining the new format and the three-line note.</li><li>Put 25-minute slots in the calendar for the next six weeks.</li><li>Prepare two questions for the first meeting and send them the day before.</li></ol><h3>For HR</h3><ol><li>Offer the agenda and the shared page as a template, not as a rule.</li><li>Ask three managers to test it for a month, then ask their teams what changed.</li></ol>",
+      "faqHtml": "<h3>How long should a one-to-one meeting be?</h3><p>For most teams, 25 to 30 minutes every one or two weeks is enough, provided that status updates are sent in writing. New joiners often need more time in their first months.</p><h3>What if there is nothing to talk about?</h3><p>Use one of the prepared questions. If the meeting is really empty, end it after ten minutes, but keep the next one in the calendar.</p><h3>Can one-to-ones replace the yearly appraisal?</h3><p>No. They make it easier, because nothing in the appraisal should be a surprise. The formal process of your company still applies.</p>",
+      "audience": [
+        "Team Lead",
+        "Department Manager",
+        "HR Business Partner"
+      ],
+      "tags": [
+        "One-to-one meetings",
+        "Agenda",
+        "Team communication",
+        "Templates"
+      ],
+      "seoTitle": "One-to-One Meeting Agenda: 25 Minutes, Three Blocks",
+      "seoDescription": "A 25-minute one-to-one meeting agenda for team leads, with questions that get real answers and a simple shared note template.",
+      "publishAt": "2026-12-24T16:30:00+08:00",
+      "language": "en",
+      "countries": [],
+      "sources": [],
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/one-to-one-meeting-agenda-25-minutes.png"
+    },
+    {
+      "slug": "philippines-2027-holidays-proclamation-1427-pay-rules",
+      "title": "Philippines 2027 Holidays: 18 Dated Holidays Under Proclamation No. 1427, and How Each Type Is Paid",
+      "category": "Labour Law",
+      "countries": [
+        "Philippines"
+      ],
+      "articleType": "explainer",
+      "dek": "Proclamation No. 1427 lists the regular holidays and special days for 2027, and the labour department has issued pay rules for them. The difference between the two types decides whether an absent employee is paid and how much a shift costs.",
+      "summaryHtml": "<ul><li>Proclamation No. 1427, signed on 8 September 2026, lists ten regular holidays with dates and eight special non-working days for 2027.</li><li>The dates of Eidul Fitr and Eidul Adha, also regular holidays, will be proclaimed later.</li><li>Work on a regular holiday is paid at 200% of the daily wage for the first eight hours; on a special non-working day at 130%, according to a GMA News report on Labor Advisory No. 17, Series of 2026.</li><li>25 February 2027 is a special working day and counts as an ordinary day for pay.</li></ul>",
+      "analysisHtml": "<h3>The type of day matters more than the number</h3><p>For an office that closes on every holiday, the two types feel the same. In payroll they are opposites. On a regular holiday, an employee who does not work still receives 100% of the daily wage, provided that they worked or were on paid leave on the day before. On a special non-working day, the principle is no work, no pay, unless a company policy, a practice or a collective agreement is more generous. An employer that labels both simply as “holiday” in its system will overpay on some days and underpay on others.</p><h3>Six of the 18 dates fall on a Saturday</h3><p>By our count, three regular holidays (1 May, 12 June and 25 December) and three special days (6 February, 27 March and 21 August) are Saturdays. A company with a Monday-to-Friday week will notice little. A shop, hospital, hotel or service centre with Saturday shifts will feel each of them. If the holiday is also the employee's rest day, the rate for work goes up again: the report gives an extra 30% on top of the regular holiday rate, and 150% instead of 130% for special days.</p><h3>Two clusters to plan for</h3><p>Maundy Thursday and Good Friday, 25 and 26 March, are regular holidays, and Black Saturday on the 27th is a special day. A three-day operation there mixes two pay rates. The second cluster is at the end of the year: 24 and 31 December are special days, 25 and 30 December regular ones. All Saints' Day and All Souls' Day, on Monday 1 and Tuesday 2 November, make a long weekend for offices and two days at 130% for those who stay open.</p><h3>What may still change</h3><p>The two Islamic holidays will add regular holidays once the dates are announced, sometimes at short notice. Local holidays for a city or province are declared separately and are not in this list. We read the proclamation on the Lawphil legal database. The pay rules are taken from press reports, because the text of the labour department's advisory was not available to us at the time of writing.</p>",
+      "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Enter the 18 dates with the right type, and keep two open entries for Eidul Fitr and Eidul Adha.</li><li>Test one example of each case: not worked, worked, worked on a rest day and overtime.</li></ol><h3>For HR Managers</h3><ol><li>Check the collective agreement and company policy for better terms on special days before you apply the minimum.</li><li>Publish the calendar early, with a note on which days are paid when not worked.</li><li>Agree on Saturday staffing for 6 February and 27 March first; they are the earliest two.</li></ol>",
+      "faqHtml": "<h3>How many holidays are there in the Philippines in 2027?</h3><p>Proclamation No. 1427 gives dates for ten regular holidays and eight special non-working days. Eidul Fitr and Eidul Adha will be added when their dates are proclaimed.</p><h3>What is the pay for work on a regular holiday?</h3><p>200% of the basic daily wage for the first eight hours, and more for overtime or when the day is also a rest day.</p><h3>Is 25 February 2027 a holiday?</h3><p>It is a special working day. For wages it is treated as an ordinary working day.</p>",
+      "dataFigure": "18 dates",
+      "dataLabel": "holidays with a fixed date in 2027",
+      "dataSource": "Proclamation No. 1427, 8 September 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Special days",
+            "value": 8,
+            "display": "8"
+          },
+          {
+            "label": "Regular",
+            "value": 10,
+            "display": "10"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Lawphil",
+          "title": "Proclamation No. 1427, 8 September 2026",
+          "url": "https://lawphil.net/executive/proc/proc2026/proc_1427_2026.html",
+          "date": "8 September 2026"
+        },
+        {
+          "name": "GMA News",
+          "title": "DOLE releases 2027 holiday pay rules",
+          "url": "https://www.gmanetwork.com/news/money/economy/1004230/dole-releases-2027-holiday-pay-rules/story/",
+          "date": "30 September 2026"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "DOLE reminds employers to comply with December holiday pay rules",
+          "url": "https://tribune.net.ph/2026/12/04/dole-reminds-employers-to-comply-with-december-holiday-pay-rules",
+          "date": "4 December 2026"
+        }
+      ],
+      "audience": [
+        "Payroll Lead",
+        "HR Manager",
+        "Operations Manager"
+      ],
+      "tags": [
+        "Holidays 2027",
+        "Holiday pay",
+        "Proclamation No. 1427",
+        "DOLE",
+        "Payroll"
+      ],
+      "seoTitle": "Philippines 2027 Holidays and Holiday Pay Rules",
+      "seoDescription": "All dated Philippine holidays for 2027 under Proclamation No. 1427, the pay rate for each type of day and the Saturdays that need planning.",
+      "publishAt": "2026-12-24T16:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-2027-holidays-proclamation-1427-pay-rules.png"
+    },
+    {
+      "slug": "thailand-employee-welfare-fund-0-25-percent-january-2027",
+      "title": "Thailand's Employee Welfare Fund Starts 1 January 2027: 0.25% Each From Employer and Employee",
+      "category": "Labour Law",
+      "countries": [
+        "Thailand"
+      ],
+      "articleType": "analysis",
+      "dek": "From 1 January 2027, Thai employers with ten or more employees start paying into the Employee Welfare Fund for staff who are not in a provident fund. The amounts are small. The work lies in finding out who is covered.",
+      "summaryHtml": "<ul><li>A ministerial regulation in the Royal Gazette of 13 November 2026 sets the rate at 0.25% of wages from the employee and 0.25% from the employer, from 1 January 2027 to 31 December 2031.</li><li>From 1 January 2032 the rate is 0.5% each.</li><li>The start was moved from 1 October 2026. The Cabinet cited floods in late September and economic uncertainty.</li><li>The first payment, for January wages, is due by 15 February 2027, according to law firm Louis &amp; Partners.</li></ul>",
+      "analysisHtml": "<h3>A small amount with a long list behind it</h3><p>For a monthly wage of THB20,000 the deduction is THB50, with the same amount from the employer. For comparison, social security contributions reach THB875 a month on each side at the wage ceiling of THB17,500. The fund will not change a budget. What takes time is the list of people. Louis &amp; Partners describes the base as actual wages without a ceiling, so a copy of the social security set-up in the payroll system would give wrong results for higher salaries.</p><h3>The exemption is personal, not corporate</h3><p>Many companies assume that having a provident fund takes them out of the scheme. Published guidance reads the rule person by person. Payroll provider hrzoft cites an example from the labour protection department: in a company of ten where eight are members of a provident fund, the other two must join the welfare fund. Staff on probation, daily-paid workers and fixed-term employees are the ones most likely to be missing from a provident fund, and foreign employees count as well. When someone joins the provident fund after probation, their status changes, so the list has to be updated every month.</p><h3>Old settings are the likely source of mistakes</h3><p>An earlier regulation had the first rate period begin on 1 October 2026 and end on 30 September 2031. Companies that prepared in good time may still have those dates in their systems. The new regulation replaces both. It is worth checking that nothing was deducted from October to December 2026, and that the step to 0.5% is set for 1 January 2032.</p><h3>Late payment costs more than the contribution</h3><p>According to Louis &amp; Partners, a late payment carries a surcharge of 5% a month on the amount owed, and failing to file the employee list can lead to a fine of up to THB10,000, imprisonment of up to six months, or both. The fund itself pays support in cases such as the end of employment or death. Another delay is possible in theory, since the date has moved before, but we found no sign of one, and employers should plan for January.</p>",
+      "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Count employees across all branches, including daily-paid, fixed-term and foreign staff.</li><li>Split the list into provident fund members and others, and mark people on probation.</li><li>Set 0.25% for each side from January 2027, show it as its own line on the payslip and put 15 February 2027 in the calendar.</li></ol><h3>For HR Managers</h3><ol><li>Explain the new deduction before the January payslip, in the languages your staff read.</li><li>Confirm with your adviser which allowances count as wages under the Labour Protection Act.</li></ol>",
+      "faqHtml": "<h3>Who must pay into Thailand's Employee Welfare Fund?</h3><p>Employers with ten or more employees, together with those employees who are not covered by a provident fund or a comparable benefit that meets the rules.</p><h3>What is the contribution rate in 2027?</h3><p>0.25% of wages from the employee and 0.25% from the employer. It rises to 0.5% each on 1 January 2032.</p><h3>Does it replace social security?</h3><p>No. It is a separate fund under the Labour Protection Act, and social security contributions continue.</p>",
+      "dataFigure": "0.25%",
+      "dataLabel": "of wages, each from employer and employee",
+      "dataSource": "Royal Gazette of Thailand, 13 November 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "2027–2031",
+            "value": 0.25,
+            "display": "0.25%"
+          },
+          {
+            "label": "From 2032",
+            "value": 0.5,
+            "display": "0.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Royal Gazette of Thailand",
+          "title": "Ministerial Regulation on contribution rates for the Employee Welfare Fund, B.E. 2569 (in Thai)",
+          "url": "https://ratchakitcha.soc.go.th/documents/135735.pdf",
+          "date": "13 November 2026"
+        },
+        {
+          "name": "Louis & Partners Thailand",
+          "title": "Employee Welfare Fund Contributions Start 1 January 2027 at 0.25% Each for Employers and Employees",
+          "url": "https://www.louisconsultants.com/en/insights/mol-employee-welfare-fund-contribution-rates-1-january-2027/",
+          "date": "18 November 2026"
+        },
+        {
+          "name": "Thairath",
+          "title": "Cabinet postpones Employee Welfare Fund collection by three months to 1 January 2027 (in Thai)",
+          "url": "https://www.thairath.co.th/news/politic/2966197",
+          "date": "14 October 2026"
+        },
+        {
+          "name": "hrzoft",
+          "title": "Royal Gazette: Employee Welfare Fund collection starts 1 January 2027 (in Thai)",
+          "url": "https://www.hrzoft.com/th/article/detail/hrzoft-Employee-WelfareFund",
+          "date": "23 December 2026"
+        },
+        {
+          "name": "HR Forte",
+          "title": "Thailand 2027 Payroll Updates: What Employers Must Deduct from January",
+          "url": "https://www.hrforte.com/taxtok-hrforte/thailand-2027-payroll-updates-what-employers-must-deduct-from-january",
+          "date": "Checked 24 December 2026"
+        }
+      ],
+      "audience": [
+        "Payroll Lead",
+        "HR Manager",
+        "CFO"
+      ],
+      "tags": [
+        "Employee Welfare Fund",
+        "Payroll",
+        "Provident fund",
+        "Deadline",
+        "Labour Protection Act"
+      ],
+      "seoTitle": "Thailand Employee Welfare Fund 2027: 0.25% Rate",
+      "seoDescription": "Thailand's Employee Welfare Fund starts on 1 January 2027 at 0.25% each. Who is covered, who is exempt and what payroll must do by 15 February.",
+      "publishAt": "2026-12-24T15:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-employee-welfare-fund-0-25-percent-january-2027.png"
+    },
+    {
+      "slug": "indonesia-law-27-2026-employment-protection-employer-guide",
+      "title": "Indonesia's Law No. 27 of 2026: What Changed on Contracts, Outsourcing and Termination for Employers",
+      "category": "Labour Law",
+      "countries": [
+        "Indonesia"
+      ],
+      "articleType": "explainer",
+      "dek": "Indonesia's new employment law has been in force since 28 October 2026 and replaces the 2003 Manpower Law. Only some rules come with time to adapt, so employers should know which apply already and which wait for further regulations.",
+      "summaryHtml": "<ul><li>Law No. 27 of 2026 was promulgated and took effect on 28 October 2026, after the House of Representatives approved the bill on 6 October. It has 313 articles in 23 chapters.</li><li>Fixed-term contracts may run for two years, with two extensions of up to one year each, according to two law firms that have published readings of the text.</li><li>Outsourcing is limited to support services such as cleaning, catering for workers, security and worker transport, with special rules for mining and oil.</li><li>Companies have until 28 October 2027 to adjust outsourcing; the government has the same period to issue implementing regulations.</li></ul>",
+      "analysisHtml": "<h3>In force already, with one real grace period</h3><p>The most common misunderstanding is that everything waits until October 2027. The one-year period covers outsourcing arrangements, and agreements signed before the law stay valid until they expire. For the rest, both One Asia Lawyers and ABNR write that there is no general grace period. ABNR adds that the law has no transitional rule for fixed-term contracts already running, so that the new law appears to apply to them at once. That is a law firm's reading, not a ruling, and it is a question to put to counsel. Older government regulations, including GR 35 of 2021, continue only where they do not conflict with the law.</p><h3>Contracts: from five years to four</h3><p>Under the earlier regulation a fixed-term contract could last up to five years including extensions. The new maximum is four. The employer must announce an extension in writing at least seven days before the contract ends and register the contract within three working days of signing. Short deadlines like these are missed in ordinary months, not in unusual ones. A company with several hundred contracts will need a system that warns it in time, and a named person who acts on the warning.</p><h3>Termination: the procedure is now the main risk</h3><p>The law requires steps to prevent a termination, followed by talks between the two sides within 30 working days. Without an agreement, the employer needs a final decision of the industrial relations court, and a termination without either is void. Efficiency is no longer listed as a ground. The tables for severance and service pay are unchanged, but several multipliers went up: One Asia Lawyers gives the examples of closure after continuous losses, from 0.5 to 1 time, and retirement, from 1.75 to 2 times. The cost of ending a contract therefore depends more on time and on documents than before.</p><h3>What is still open</h3><p>Employers other than micro and small businesses must provide a severance reserve fund. The rate and the managing body are left to a government regulation. Until it is issued, nobody can calculate the cost, and any figure in circulation is a guess. This article relies on the two law firms' analyses and on press reports about the law's publication; we did not work from the Indonesian text, which the government has published on the legal database of the Ministry of State Secretariat. Check that text before acting. English translations of the title differ: both “Employment Protection” and “Manpower Protection” are in use.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>Ask counsel which fixed-term contracts that began before 28 October 2026 are affected, and in what way.</li><li>Put planned terminations on hold until the new steps and the required documents are clear.</li><li>Prepare changes to the company regulation or collective agreement on probation pay, long leave and collective leave.</li></ol><h3>For HR Operations</h3><ol><li>List all fixed-term contracts with start date, extensions and end date, and set reminders for the seven-day notice and the three-day registration.</li><li>List every outsourced job and mark those linked to production. Start with agreements that expire before October 2027.</li></ol><h3>For CFOs</h3><ol><li>Note the severance reserve fund as an open item in the 2027 budget, without a figure until the regulation appears.</li></ol>",
+      "faqHtml": "<h3>When did Law No. 27 of 2026 take effect?</h3><p>On 28 October 2026, the day it was promulgated.</p><h3>How long can a fixed-term contract last in Indonesia now?</h3><p>Two years, with up to two extensions of at most one year each, so four years in total, according to law firms that reviewed the text.</p><h3>Which work can be outsourced?</h3><p>Support services: cleaning, food for workers, security and transport for workers. Mining and oil companies have a separate arrangement.</p>",
+      "dataFigure": "28 Oct 2027",
+      "dataLabel": "deadline for companies to adjust outsourcing",
+      "dataSource": "Law No. 27 of 2026, as reported by One Asia Lawyers and ABNR",
+      "sources": [
+        {
+          "name": "ANTARA",
+          "title": "Indonesia publishes Employment Protection Law for public reference",
+          "url": "https://en.antaranews.com/news/441251/indonesia-publishes-employment-protection-law-for-public-reference",
+          "date": "9 November 2026"
+        },
+        {
+          "name": "Kompas",
+          "title": "The 2026 Employment Protection Law Document Has Finally Been Published",
+          "url": "https://www.kompas.id/artikel/2026-employment-protection-law-document-finally-released",
+          "date": "6 November 2026"
+        },
+        {
+          "name": "One Asia Lawyers",
+          "title": "Indonesia Enacts Law No. 27 of 2026 on Manpower Protection, Replacing the 2003 Manpower Law",
+          "url": "https://oneasia.legal/en/7603",
+          "date": "17 November 2026"
+        },
+        {
+          "name": "ABNR",
+          "title": "Protection First: Indonesia's New Labor Law and What It Means for Employers",
+          "url": "https://www.abnrlaw.com/news/protection-first-indonesias-new-labor-law-and-what-it-means-for-employers",
+          "date": "13 November 2026"
+        }
+      ],
+      "audience": [
+        "HR Director",
+        "HR Operations Manager",
+        "Legal Counsel",
+        "CFO"
+      ],
+      "tags": [
+        "Law No. 27 of 2026",
+        "PKWT",
+        "Outsourcing",
+        "Severance",
+        "Deadline"
+      ],
+      "seoTitle": "Indonesia Law No. 27 of 2026: A Guide for Employers",
+      "seoDescription": "Indonesia's Law No. 27 of 2026 is in force. What changed on fixed-term contracts, outsourcing and termination, and what must be done by October 2027.",
+      "publishAt": "2026-12-24T15:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/indonesia-law-27-2026-employment-protection-employer-guide.jpg"
+    },
+    {
+      "slug": "5s-shared-folders-office-teams",
+      "category": "Japanese Work Methods",
+      "articleType": "guide",
+      "title": "5S for Shared Folders: A Two-Hour Clean-Up Routine for Office Teams",
+      "dek": "5S is known as a way to keep a workshop in order, but the same five steps work on a shared drive that nobody can search. This guide takes an office team through one folder in two hours and keeps it clean afterwards.",
+      "summaryHtml": "<ul><li>Apply the five steps, sort, set in order, shine, standardise and sustain, to one shared folder.</li><li>Agree on a file name rule that a new colleague can follow on day one.</li><li>Move old files to an archive instead of arguing about deleting them.</li><li>Keep the result with a ten-minute check once a month.</li></ul>",
+      "analysisHtml": "<h3>1. Sort: decide what belongs here (40 minutes)</h3><p>Choose one folder that at least three people use every week. Do not start with the whole drive. Together, go through the first level and give every item one of three marks: <strong>use</strong> (opened in the last three months), <strong>keep</strong> (needed for the record) or <strong>unknown</strong>.</p><p>Create a folder called “_Archive” with the current year and move “keep” files into it. Put “unknown” files in “_To check” with a date one month ahead. If nobody has asked for them by that date, they go to the archive too. Deleting is the slowest discussion a team can have, so avoid it. Before anything is deleted for good, check how long your company must keep documents such as payroll, contracts and tax records.</p><h3>2. Set in order: one place, one name (30 minutes)</h3><p>A good structure has few levels and names that say what is inside. Try at most three levels and at most ten folders on each. Number the folders if the order matters: “01 Contracts”, “02 Invoices”, “03 Reports”.</p><p>Then agree on a file name rule. A simple one is date, subject, version: “2027-01-15 Supplier review v2”. Writing the date with the year first keeps files in order automatically. Forbid three words: “final”, “new” and “latest”. Everybody has seen “Report final new v3 latest”, and nobody knows which one it is. Test the rule with a colleague from another team: ask them to find last month's report. If it takes more than 30 seconds, change the structure, not the colleague.</p><h3>3. Shine: clean what is left (20 minutes)</h3><p>In a workshop, this step means cleaning the area and noticing faults as you do it. In a folder, it means opening what remains and repairing it. Remove duplicates, fix broken links, rename files that break the rule, and check who has access. The last point is often the most valuable: people who changed teams a year ago may still be able to open salary data. If you find that, tell the owner of the data the same day.</p><h3>4. Standardise: write the rule on one page (20 minutes)</h3><p>Put a short file at the top of the folder called “00 Read me first”. It needs five lines:</p><ul><li>What this folder is for, and what does not belong here.</li><li>The file name rule, with one example.</li><li>Where old files go, and when.</li><li>Who looks after the folder this quarter.</li><li>Whom to ask for access.</li></ul><p>If the page needs a second page, the rule is too complicated.</p><h3>5. Sustain: ten minutes a month (10 minutes to plan)</h3><p>The first four steps are a project. The fifth is a habit, and it is where most clean-ups fail. Put a ten-minute check in the calendar on the first working day of each month. The person in charge looks at three things: files on the wrong level, names that break the rule, and the “_To check” folder. They fix what they can and mention one pattern in the next team meeting, without naming anyone: “We had six files called final this month.” Change the person in charge every quarter, so that everyone has done it once.</p>",
+      "actionHtml": "<h3>For team leads</h3><ol><li>Choose one folder and book two hours with the people who use it.</li><li>Time how long it takes to find three common files, before and after.</li><li>Name the first person in charge before the session ends.</li></ol><h3>For HR and administration</h3><ol><li>Give teams the rule for how long records must be kept, on one page.</li><li>Use the same routine on the folder with onboarding documents, which every new colleague sees.</li></ol>",
+      "faqHtml": "<h3>What does 5S stand for?</h3><p>The five Japanese words seiri, seiton, seiso, seiketsu and shitsuke. In English they are usually given as sort, set in order, shine, standardise and sustain.</p><h3>Is 5S only for factories?</h3><p>No. The steps deal with finding things, seeing problems and keeping a rule, and those needs exist in offices, warehouses, clinics and shops.</p><h3>What if colleagues do not follow the file name rule?</h3><p>Look at the rule first. If several people break it in the same way, it is probably hard to use. Simplify it and explain it again.</p>",
+      "audience": [
+        "Team Lead",
+        "Office Manager",
+        "L&D Manager"
+      ],
+      "tags": [
+        "5S",
+        "File management",
+        "Office productivity",
+        "Checklist"
+      ],
+      "seoTitle": "5S for Shared Folders: A Two-Hour Office Clean-Up",
+      "seoDescription": "How an office team can apply the five steps of 5S to a shared folder in two hours, with a file name rule and a monthly ten-minute check.",
+      "publishAt": "2026-12-24T14:30:00+08:00",
+      "language": "en",
+      "countries": [],
+      "sources": [],
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/5s-shared-folders-office-teams.jpg"
+    },
+    {
+      "slug": "feedback-conversation-script-new-team-leads",
+      "category": "Managers",
+      "articleType": "guide",
+      "title": "Your First Feedback Conversation: A Ten-Minute Script for New Team Leads",
+      "dek": "Most new team leads wait too long to give feedback, then say too much at once. This guide gives you a four-part script, sample sentences and a short preparation sheet for one ten-minute conversation.",
+      "summaryHtml": "<ul><li>Prepare one point, not a list, with a date, a fact and an effect.</li><li>Open the conversation in a way that does not sound like a warning.</li><li>Use a four-part script: fact, effect, question, next step.</li><li>Close with one agreed action and a date to look at it again.</li></ul>",
+      "analysisHtml": "<h3>1. Prepare one point on half a page</h3><p>Feedback fails most often before it starts, because the team lead brings a feeling instead of a fact. “You need to be more careful” gives the other person nothing to work with. Before you speak, fill in four lines:</p><ul><li><strong>When and where:</strong> Tuesday's stock report.</li><li><strong>What I saw:</strong> two totals did not match the source file.</li><li><strong>What it caused:</strong> the sales team used the wrong figure in a client call.</li><li><strong>What I want next time:</strong> totals checked against the source before the report goes out.</li></ul><p>If you cannot fill in the second line with something a camera could have recorded, you are not ready. Wait until you have seen it yourself or have the document in front of you. If you have five points, choose the one that matters most this month and leave the others.</p><h3>2. Open without an alarm</h3><p>“Can we talk?” sent on a chat at six in the evening makes people worry all night. Say what the talk is about, how long it takes and when. Example: “I would like ten minutes tomorrow morning about Tuesday's stock report. One thing to fix, and I also want to hear how the process looks from your side.”</p><p>Choose a private place, or a call with nobody else on it. In many teams, correcting a person in front of colleagues ends the conversation before it begins: they will agree with everything and tell you nothing. Praise can be public. Correction should be private.</p><h3>3. Use the four-part script</h3><p>Say the four parts in this order and keep each to one or two sentences.</p><ul><li><strong>Fact:</strong> “In Tuesday's report, the totals for two product lines did not match the source file.”</li><li><strong>Effect:</strong> “The sales team quoted the wrong figure to a client and had to call back.”</li><li><strong>Question:</strong> “What happened on your side?”</li><li><strong>Next step:</strong> “What could we change so that the totals are checked before the report goes out?”</li></ul><p>Then stop talking. Count to five in your head if you have to. The question is the most useful part, because you may learn that the source file is updated after the report is due, which is a problem only you can solve. Words such as “always”, “never” and “careless” turn a fact into a judgement about the person. Take them out.</p><h3>4. Agree on one action and write it down</h3><p>End with one action, one owner and one date. Say it aloud, and ask the other person to say it in their own words: “So that we both leave with the same thing, how would you put it?” Then send two lines in chat. Example: “Thanks for today. From this week you compare the totals with the source file before sending, and I will ask for the file by noon. Let us look at it again on the 15th.”</p><p>Notice that the example gives the team lead a task too. When the cause is partly in the process, a shared action is more honest, and it is easier to accept.</p><h3>5. Follow up, and say when it worked</h3><p>On the date you agreed, look at the result. If it improved, say so with the same precision you used before: “The last three reports matched the source file. The check works.” People repeat what is noticed. If it did not improve, repeat the script with the new fact and ask what is in the way. If nothing changes after two or three rounds, or if the subject is conduct rather than work, stop and speak to HR before you go further, because a formal process may apply.</p>",
+      "actionHtml": "<h3>For team leads</h3><ol><li>Choose one person and one point this week, and fill in the four lines.</li><li>Give one piece of positive feedback with the same script first. It is good practice, and it makes the next talk feel normal.</li><li>Book the follow-up date before you leave the room.</li></ol><h3>For HR</h3><ol><li>Put the four lines on a one-page form and share it with new team leads.</li><li>Tell them clearly which subjects must come to HR first, such as harassment, safety or possible discipline.</li></ol>",
+      "faqHtml": "<h3>How often should a team lead give feedback?</h3><p>As close to the event as possible, and in small amounts. A short talk within a day or two is easier for both sides than a long one at the end of the quarter.</p><h3>What if the person becomes upset?</h3><p>Pause, and offer to continue later that day or the next. Do not withdraw the fact, and do not add new points. Example: “I can see this is hard to hear. Let us stop here and finish tomorrow at ten.”</p><h3>Should feedback be given in writing?</h3><p>Say it first, then confirm the agreed action in two lines. Long written criticism is easy to misread, above all when both sides use a second language.</p>",
+      "audience": [
+        "Team Lead",
+        "New Manager",
+        "HR Business Partner"
+      ],
+      "tags": [
+        "Feedback",
+        "New managers",
+        "Team communication",
+        "Templates"
+      ],
+      "seoTitle": "How to Give Feedback: A Script for New Team Leads",
+      "seoDescription": "A four-part feedback script for new team leads, with sample sentences, a half-page preparation sheet and advice on following up.",
+      "publishAt": "2026-12-24T14:00:00+08:00",
+      "language": "en",
+      "countries": [],
+      "sources": [],
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/feedback-conversation-script-new-team-leads.jpg"
+    },
+    {
+      "slug": "vietnam-minimum-wage-2027-decree-399-up-to-9-19-percent",
+      "title": "Vietnam Raises Regional Minimum Wages by 7.3% to 9.2% From 1 January 2027 Under Decree 399",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Vietnam"
+      ],
+      "articleType": "analysis",
+      "dek": "Decree No. 399/2026/ND-CP lifts monthly and hourly minimum wages in all four regions of Vietnam on 1 January 2027. The largest percentage rise is in the region with the lowest wages, which matters for companies that moved production there.",
+      "summaryHtml": "<ul><li>The new monthly minimums are VND5.7 million in Region I, VND5.08 million in Region II, VND4.45 million in Region III and VND4.04 million in Region IV.</li><li>That is VND310,000 to VND390,000 more than under Decree No. 293/2025/ND-CP, which the new decree replaces.</li><li>Hourly minimums rise to between VND19,400 and VND27,400.</li><li>The decree covers people who work under a labour contract and the employers defined in the Labour Code.</li></ul>",
+      "analysisHtml": "<h3>The cheapest region rises fastest</h3><p>In money, Region I gains the most, VND390,000 a month. In per cent, the order is reversed. Law firm BFSC calculates 7.34% for Region I, 7.40% for Region II, 7.49% for Region III and 9.19% for Region IV. The gap between the highest and the lowest region therefore narrows a little: Region IV was at about 70% of Region I and will be at about 71%. A site chosen only for its low minimum wage keeps most of its advantage, but the direction is clear.</p><h3>The place of work decides, and places have changed</h3><p>The rate follows the location of each unit or branch, not of the head office. A company with an office in Region I and a factory in Region III applies two rates. After the mergers of provinces and communes, a familiar address may belong to a new unit. The government's summary contains a transitional rule for this: where a new area was formed from areas with different minimums, the highest applies until there are new rules. The same goes for an industrial park that stretches over several areas. The list in the decree's appendix is the place to check, not last year's table.</p><h3>Who is affected above the minimum</h3><p>Most office staff earn more than these amounts, and the decree does not require a general pay rise. It has other effects. Weekly, daily and piece-rate pay must be converted and must not come out below the minimum. BFSC points out that adjusting to the new rates must not lead to the removal of overtime pay, night-work pay or other benefits. The ceiling for unemployment insurance also moves, because it is 20 times the regional minimum: payroll provider HR Forte puts it at VND114 million in Region I. Employees with high salaries will see a slightly larger deduction even though their pay has not changed.</p><h3>The pressure comes from the step above</h3><p>When the lowest grade goes up by 7% to 9% and the next grade stays, the difference between a new worker and an experienced one shrinks. This is likely to come up in talks before the Lunar New Year holiday, when many workers think about changing jobs. The decree says nothing about how to handle it. Agreed terms that are better than the minimum, such as at least 7% more for trained work, continue unless both sides agree otherwise.</p>",
+      "actionHtml": "<h3>For Payroll Leads</h3><ol><li>List every worksite with its current address and confirm its region in the appendix to the decree.</li><li>Convert daily, weekly and piece-rate pay into monthly or hourly amounts and compare them with the new minimum.</li><li>Update the unemployment insurance ceiling at the same time.</li></ol><h3>For C&amp;B Leads and CFOs</h3><ol><li>Look at the difference between the first two or three pay grades after the change, and decide before the January payroll whether to adjust them.</li></ol><h3>For HR Managers</h3><ol><li>Review contracts, collective agreements and internal rules that mention the old amounts.</li></ol>",
+      "faqHtml": "<h3>What is the minimum wage in Vietnam in 2027?</h3><p>From 1 January 2027: VND5,700,000 a month in Region I, VND5,080,000 in Region II, VND4,450,000 in Region III and VND4,040,000 in Region IV.</p><h3>Which decree sets the 2027 minimum wage?</h3><p>Decree No. 399/2026/ND-CP, which replaces Decree No. 293/2025/ND-CP.</p><h3>Which region applies to a company with several sites?</h3><p>Each branch or unit uses the minimum of the area where it operates.</p>",
+      "dataFigure": "9.19%",
+      "dataLabel": "largest monthly rise, in Region IV",
+      "dataSource": "Decree No. 399/2026/ND-CP; calculation by BFSC",
+      "chart": {
+        "bars": [
+          {
+            "label": "Region I",
+            "value": 7.34,
+            "display": "7.34%"
+          },
+          {
+            "label": "Region II",
+            "value": 7.4,
+            "display": "7.40%"
+          },
+          {
+            "label": "Region III",
+            "value": 7.49,
+            "display": "7.49%"
+          },
+          {
+            "label": "Region IV",
+            "value": 9.19,
+            "display": "9.19%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Government Electronic Newspaper, Vietnam",
+          "title": "Decree No. 399/2026/ND-CP on minimum wages (in Vietnamese)",
+          "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-399-2026-nd-cp-quy-dinh-muc-luong-toi-thieu-tu-01-01-2027-11926110315241276.htm",
+          "date": "12 November 2026"
+        },
+        {
+          "name": "BFSC",
+          "title": "Legal update: new regional minimum wage rates from 1 January 2027",
+          "url": "https://bfsc-law.com/decree-399-2026-regional-minimum-wages/",
+          "date": "Checked 24 December 2026"
+        },
+        {
+          "name": "HR Forte",
+          "title": "Vietnam 2027 Payroll Guide: Minimum Wages, Holidays, and OADI Rate",
+          "url": "https://www.hrforte.com/taxtok-hrforte/vietnam-payroll-2027-regional-minimum-wages-the-oadi-cut-and-13-paid-holidays",
+          "date": "15 December 2026"
+        }
+      ],
+      "audience": [
+        "Payroll Lead",
+        "C&B Lead",
+        "CFO",
+        "HR Manager"
+      ],
+      "tags": [
+        "Minimum wage",
+        "Decree 399",
+        "Payroll",
+        "Deadline",
+        "Region IV"
+      ],
+      "seoTitle": "Vietnam Minimum Wage 2027: Decree 399 Rates by Region",
+      "seoDescription": "Vietnam's regional minimum wages rise by 7.3% to 9.2% on 1 January 2027 under Decree 399. New rates, how regions apply and what payroll must check.",
+      "publishAt": "2026-12-24T13:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-minimum-wage-2027-decree-399-up-to-9-19-percent.png"
+    },
+    {
+      "slug": "singapore-employment-pass-minimum-salary-6000-january-2027",
+      "title": "Singapore Employment Pass: Minimum Salary Rises to S$6,000 for New Applications From 1 January 2027",
+      "category": "Hiring & Retention",
+      "countries": [
+        "Singapore"
+      ],
+      "articleType": "explainer",
+      "dek": "Two separate salary tests for Singapore's Employment Pass change on 1 January 2027, and they reach renewals on different dates. Employers planning offers or renewals need to check both.",
+      "summaryHtml": "<ul><li>The minimum qualifying salary for a new Employment Pass (EP) goes from S$5,600 to S$6,000 a month on 1 January 2027, and from S$6,200 to S$6,600 in financial services.</li><li>The minimum rises with age, up to S$11,500 at 45 and above, or S$12,700 in financial services.</li><li>For renewals, the new minimum applies to passes that expire from 1 January 2028.</li><li>The minimum for a new S Pass goes from S$3,300 to S$3,600, and from S$3,800 to S$4,000 in financial services.</li></ul>",
+      "analysisHtml": "<h3>Two tests, two timetables</h3><p>An EP candidate must first earn at least the qualifying salary. After that, unless exempt, the application needs 40 points under COMPASS, the points system. One COMPASS criterion, C1, also looks at salary, but compares it with local professional pay in the employer's sector. The two are often confused because both change on 1 January 2027 for new applications. They separate at renewal. Law firm Pinsent Masons reports that the 2027 C1 benchmarks apply to passes expiring from 1 July 2027, while the ministry's page puts the new qualifying salary at passes expiring from 1 January 2028. A pass that ends in September 2027 is therefore measured by the old minimum and the new C1 benchmark.</p><h3>Age makes the difference larger than S$400</h3><p>The headline figure is for candidates aged 23 or below. The scale climbs in even steps, so the gap between old and new grows with age: S$400 at the bottom and S$800 at 45 and above, where the minimum goes from S$10,700 to S$11,500. In financial services the top step rises by S$900. An experienced hire can fall below the line even when a junior one is safely above it. The employer also has to look at the candidate's age when the application is made, not only at the salary band of the job.</p><h3>What the change does not say</h3><p>The figures are minimums for eligibility. Meeting them does not guarantee a pass, and the ministry states that a candidate below the qualifying salary is not eligible whatever the COMPASS score. The rule that the job must first be advertised under the Fair Consideration Framework also stays in place for new applications. The March 2026 factsheet adds a longer view for S Pass holders: the minimum is expected to reach around S$4,000 to S$4,500 by around 2030. That is an expectation, not yet a rate.</p><h3>The effect inside the company</h3><p>Raising one foreign employee's pay to keep a pass can open a gap with local colleagues in the same job. Payroll sees one number, but the team sees two. It is likely that some employers will review whole salary bands, while others will hire at a different level or look for local candidates. Either choice takes longer than the application itself, which is a reason to plan by pass expiry date and not by calendar year.</p>",
+      "actionHtml": "<h3>For HR Managers</h3><ol><li>List all EP and S Pass holders with expiry date, age and fixed monthly salary, and mark those that expire from 1 July 2027 and from 1 January 2028.</li><li>Check open offers. The date of application, not the date of the offer, decides which minimum applies.</li><li>Use the ministry's Self-Assessment Tool before applying.</li></ol><h3>For CFOs and C&amp;B Leads</h3><ol><li>Estimate the cost of meeting the new minimum for each renewal, and the cost of adjusting pay for colleagues in the same role.</li></ol>",
+      "faqHtml": "<h3>What is the minimum salary for an Employment Pass in 2027?</h3><p>S$6,000 a month for new applications from 1 January 2027, and S$6,600 in financial services. The minimum is higher for older candidates.</p><h3>Does the new EP salary apply to renewals?</h3><p>It applies to renewals of passes that expire from 1 January 2028.</p><h3>Is the qualifying salary the same as COMPASS C1?</h3><p>No. The qualifying salary is a minimum to be eligible. C1 gives points for salary compared with local pay in the sector.</p>",
+      "dataFigure": "S$6,000",
+      "dataLabel": "minimum monthly salary for a new Employment Pass",
+      "dataSource": "Ministry of Manpower, page checked 24 December 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026",
+            "value": 5600,
+            "display": "S$5,600"
+          },
+          {
+            "label": "2027",
+            "value": 6000,
+            "display": "S$6,000"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Ministry of Manpower, Singapore",
+          "title": "Eligibility for Employment Pass",
+          "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+          "date": "Checked 24 December 2026"
+        },
+        {
+          "name": "Ministry of Manpower, Singapore",
+          "title": "Factsheet: Foreign Workforce Policy Announcements at COS 2026",
+          "url": "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2026/factsheet-on-foreign-workforce-policies-03032026.pdf",
+          "date": "3 March 2026"
+        },
+        {
+          "name": "Pinsent Masons",
+          "title": "Singapore revises salary benchmarks for 2027 Employment Pass applications",
+          "url": "https://www.pinsentmasons.com/out-law/news/singapore-revises-salary-benchmarks-for-2027-employment-pass-applications",
+          "date": "2 September 2026"
+        }
+      ],
+      "audience": [
+        "HR Manager",
+        "Talent Lead",
+        "C&B Lead"
+      ],
+      "tags": [
+        "Employment Pass",
+        "S Pass",
+        "COMPASS",
+        "Deadline",
+        "Ministry of Manpower"
+      ],
+      "seoTitle": "Singapore Employment Pass Salary 2027: S$6,000 Minimum",
+      "seoDescription": "Singapore's Employment Pass minimum rises to S$6,000 on 1 January 2027. Who is covered, when renewals change and how it differs from COMPASS C1.",
+      "publishAt": "2026-12-24T13:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/singapore-employment-pass-minimum-salary-6000-january-2027.png"
+    }
+  ]
+}

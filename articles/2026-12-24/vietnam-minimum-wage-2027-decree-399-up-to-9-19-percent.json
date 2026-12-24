@@ -1,0 +1,79 @@
+{
+  "slug": "vietnam-minimum-wage-2027-decree-399-up-to-9-19-percent",
+  "title": "Vietnam Raises Regional Minimum Wages by 7.3% to 9.2% From 1 January 2027 Under Decree 399",
+  "category": "Pay & Benefits",
+  "countries": [
+    "Vietnam"
+  ],
+  "articleType": "analysis",
+  "dek": "Decree No. 399/2026/ND-CP lifts monthly and hourly minimum wages in all four regions of Vietnam on 1 January 2027. The largest percentage rise is in the region with the lowest wages, which matters for companies that moved production there.",
+  "summaryHtml": "<ul><li>The new monthly minimums are VND5.7 million in Region I, VND5.08 million in Region II, VND4.45 million in Region III and VND4.04 million in Region IV.</li><li>That is VND310,000 to VND390,000 more than under Decree No. 293/2025/ND-CP, which the new decree replaces.</li><li>Hourly minimums rise to between VND19,400 and VND27,400.</li><li>The decree covers people who work under a labour contract and the employers defined in the Labour Code.</li></ul>",
+  "analysisHtml": "<h3>The cheapest region rises fastest</h3><p>In money, Region I gains the most, VND390,000 a month. In per cent, the order is reversed. Law firm BFSC calculates 7.34% for Region I, 7.40% for Region II, 7.49% for Region III and 9.19% for Region IV. The gap between the highest and the lowest region therefore narrows a little: Region IV was at about 70% of Region I and will be at about 71%. A site chosen only for its low minimum wage keeps most of its advantage, but the direction is clear.</p><h3>The place of work decides, and places have changed</h3><p>The rate follows the location of each unit or branch, not of the head office. A company with an office in Region I and a factory in Region III applies two rates. After the mergers of provinces and communes, a familiar address may belong to a new unit. The government's summary contains a transitional rule for this: where a new area was formed from areas with different minimums, the highest applies until there are new rules. The same goes for an industrial park that stretches over several areas. The list in the decree's appendix is the place to check, not last year's table.</p><h3>Who is affected above the minimum</h3><p>Most office staff earn more than these amounts, and the decree does not require a general pay rise. It has other effects. Weekly, daily and piece-rate pay must be converted and must not come out below the minimum. BFSC points out that adjusting to the new rates must not lead to the removal of overtime pay, night-work pay or other benefits. The ceiling for unemployment insurance also moves, because it is 20 times the regional minimum: payroll provider HR Forte puts it at VND114 million in Region I. Employees with high salaries will see a slightly larger deduction even though their pay has not changed.</p><h3>The pressure comes from the step above</h3><p>When the lowest grade goes up by 7% to 9% and the next grade stays, the difference between a new worker and an experienced one shrinks. This is likely to come up in talks before the Lunar New Year holiday, when many workers think about changing jobs. The decree says nothing about how to handle it. Agreed terms that are better than the minimum, such as at least 7% more for trained work, continue unless both sides agree otherwise.</p>",
+  "actionHtml": "<h3>For Payroll Leads</h3><ol><li>List every worksite with its current address and confirm its region in the appendix to the decree.</li><li>Convert daily, weekly and piece-rate pay into monthly or hourly amounts and compare them with the new minimum.</li><li>Update the unemployment insurance ceiling at the same time.</li></ol><h3>For C&amp;B Leads and CFOs</h3><ol><li>Look at the difference between the first two or three pay grades after the change, and decide before the January payroll whether to adjust them.</li></ol><h3>For HR Managers</h3><ol><li>Review contracts, collective agreements and internal rules that mention the old amounts.</li></ol>",
+  "faqHtml": "<h3>What is the minimum wage in Vietnam in 2027?</h3><p>From 1 January 2027: VND5,700,000 a month in Region I, VND5,080,000 in Region II, VND4,450,000 in Region III and VND4,040,000 in Region IV.</p><h3>Which decree sets the 2027 minimum wage?</h3><p>Decree No. 399/2026/ND-CP, which replaces Decree No. 293/2025/ND-CP.</p><h3>Which region applies to a company with several sites?</h3><p>Each branch or unit uses the minimum of the area where it operates.</p>",
+  "dataFigure": "9.19%",
+  "dataLabel": "largest monthly rise, in Region IV",
+  "dataSource": "Decree No. 399/2026/ND-CP; calculation by BFSC",
+  "chart": {
+    "bars": [
+      {
+        "label": "Region I",
+        "value": 7.34,
+        "display": "7.34%"
+      },
+      {
+        "label": "Region II",
+        "value": 7.4,
+        "display": "7.40%"
+      },
+      {
+        "label": "Region III",
+        "value": 7.49,
+        "display": "7.49%"
+      },
+      {
+        "label": "Region IV",
+        "value": 9.19,
+        "display": "9.19%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Government Electronic Newspaper, Vietnam",
+      "title": "Decree No. 399/2026/ND-CP on minimum wages (in Vietnamese)",
+      "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-399-2026-nd-cp-quy-dinh-muc-luong-toi-thieu-tu-01-01-2027-11926110315241276.htm",
+      "date": "12 November 2026"
+    },
+    {
+      "name": "BFSC",
+      "title": "Legal update: new regional minimum wage rates from 1 January 2027",
+      "url": "https://bfsc-law.com/decree-399-2026-regional-minimum-wages/",
+      "date": "Checked 24 December 2026"
+    },
+    {
+      "name": "HR Forte",
+      "title": "Vietnam 2027 Payroll Guide: Minimum Wages, Holidays, and OADI Rate",
+      "url": "https://www.hrforte.com/taxtok-hrforte/vietnam-payroll-2027-regional-minimum-wages-the-oadi-cut-and-13-paid-holidays",
+      "date": "15 December 2026"
+    }
+  ],
+  "audience": [
+    "Payroll Lead",
+    "C&B Lead",
+    "CFO",
+    "HR Manager"
+  ],
+  "tags": [
+    "Minimum wage",
+    "Decree 399",
+    "Payroll",
+    "Deadline",
+    "Region IV"
+  ],
+  "seoTitle": "Vietnam Minimum Wage 2027: Decree 399 Rates by Region",
+  "seoDescription": "Vietnam's regional minimum wages rise by 7.3% to 9.2% on 1 January 2027 under Decree 399. New rates, how regions apply and what payroll must check.",
+  "publishAt": "2026-12-24T13:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-minimum-wage-2027-decree-399-up-to-9-19-percent.png"
+}

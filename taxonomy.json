@@ -1,0 +1,50 @@
+{
+  "note": "VRIAcademy Review categories: two axes, decided by Yuiichiro on 2026-12-24 (no hubs). An article's `category` is exactly one topic name; `countries` holds zero or more country names. `lead` says what the topic mostly carries: news or guides. After a change, run scripts/build_config.py and replace velo/public/reviewConfig.js in Wix.",
+  "topics": [
+    {
+      "name": "Labour Law", "slug": "labour-law",
+      "desc": "Rules, deadlines and government circulars",
+      "audience": "HR Manager, HR Director", "lead": "news",
+      "scope": "employment and labour legislation, ministry circulars and advisories, statutory deadlines, working hours, leave and public holidays, termination and severance rules, work permits and passes for foreign staff, industrial relations, rules for gig and platform work"
+    },
+    {
+      "name": "Pay & Benefits", "slug": "pay-benefits",
+      "desc": "Minimum wages, payroll and social security",
+      "audience": "Payroll Lead, C&B Manager, CFO", "lead": "news",
+      "scope": "minimum wages, statutory bonuses such as 13th-month pay and THR, social security and provident fund contribution rates, tax withheld from salaries, salary surveys and pay budgets, benefits, payroll software"
+    },
+    {
+      "name": "Hiring & Retention", "slug": "hiring-retention",
+      "desc": "Recruiting, onboarding and keeping people",
+      "audience": "Talent Lead, HR Business Partner", "lead": "news",
+      "scope": "labour-market data, hiring and layoffs, retirement and re-employment age, turnover and engagement, onboarding, employer branding, recruitment software"
+    },
+    {
+      "name": "Managers", "slug": "managers",
+      "desc": "Delegation, feedback and team communication",
+      "audience": "Team Lead, HR Business Partner", "lead": "guide",
+      "scope": "delegation, giving instructions, feedback, one-to-one meetings, running meetings, handling conduct and performance problems, managing hybrid and remote teams"
+    },
+    {
+      "name": "Training", "slug": "training",
+      "desc": "Training plans, budgets and skills data",
+      "audience": "L&D Manager, Training Lead", "lead": "guide",
+      "scope": "skills reports and surveys, government skills programmes, training plans and budgets, measuring training results, learning platforms"
+    },
+    {
+      "name": "Japanese Work Methods", "slug": "japanese-work-methods",
+      "desc": "Ho-Ren-So, PDCA and other Japanese work routines",
+      "audience": "Team Lead, L&D Manager", "lead": "guide",
+      "scope": "Ho-Ren-So, PDCA, kaizen, 5S, conclusion-first reporting, nemawashi, problem-solving routines, and how teams in Southeast Asia apply them"
+    }
+  ],
+  "countries": [
+    {"name": "Indonesia", "slug": "indonesia"},
+    {"name": "Malaysia", "slug": "malaysia"},
+    {"name": "Philippines", "slug": "philippines"},
+    {"name": "Singapore", "slug": "singapore"},
+    {"name": "Thailand", "slug": "thailand"},
+    {"name": "Vietnam", "slug": "vietnam"}
+  ],
+  "reservedSlugs": ["events", "press"]
+}

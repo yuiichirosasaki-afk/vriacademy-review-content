@@ -1,0 +1,47 @@
+{
+  "slug": "singapore-skillsfuture-enterprise-credit-enhanced-10000",
+  "title": "Singapore's New S$10,000 SkillsFuture Enterprise Credit: What Changed for Employers on 1 December 2026",
+  "category": "Training",
+  "countries": [
+    "Singapore"
+  ],
+  "articleType": "explainer",
+  "dek": "Singapore has replaced its training credit for companies with a new version. The amount is the same, S$10,000. What differs is the moment at which the money helps, and unused credit from the old scheme has expired.",
+  "summaryHtml": "<ul><li>Since 1 December 2026, eligible employers can use S$10,000 of SkillsFuture Enterprise Credit (Enhanced) for supported training and workforce transformation programmes, the Ministry of Manpower said on 21 December.</li><li>The credit sits in an online wallet and offsets costs at enrolment, before the course starts, according to a memorandum to training providers of 17 April 2026.</li><li>The previous credit, which covered up to 90% of out-of-pocket costs, expired on 30 November 2026 together with all unused amounts.</li><li>The ministry says it is reviewing the support it gives to employers.</li></ul>",
+  "analysisHtml": "<h3>Same amount, different cash flow</h3><p>Under the old credit, S$10,000 could offset up to 90% of what a company still had to pay after other support. The new credit is applied at the start, so the company does not have to pay the full fee first. For a large employer this is a detail. For a small company that sends five people to a course in the same month, paying first and being reimbursed later can be the reason for sending nobody. If the change works as intended, the difference should show in the number of small companies that train at all, and not in the budgets of those that already did.</p><h3>What the credit does not solve</h3><p>Money is one obstacle to training, and time is another. A company with eight employees has to replace the hours of the person who is away, and no credit does that automatically. Nor does a credit answer the question of what to train. When support is easy to use, there is a risk that a team begins with the list of supported courses and looks for a need afterwards. It works better in the other direction: first the task that goes wrong, then the skill, then the course, and only then the funding.</p><h3>Why it matters now</h3><p>The launch comes at a time when the ministry's labour market report shows more firms adopting AI, 26.6% in the third quarter of 2026 against 21.1% in the first. Among adopters, 23.5% have redesigned jobs and 17.4% have moved workers to other roles. Both changes usually need training for people who already work there. The credit is therefore part of a larger question for employers: whether to look for new skills outside or to build them inside.</p><h3>What we could not confirm</h3><p>The two official texts behind this article speak of “eligible” companies without setting out the conditions, and this article does not list them. Descriptions on commercial websites differ on details, such as how much may go to which type of programme. Whether a company or a course qualifies is a matter for the official portal, not for a news article or a course provider.</p>",
+  "actionHtml": "<h3>For L&amp;D Managers</h3><ol><li>Check the 2027 training plan for any budget line that still counts on the old credit.</li><li>Write down the need and the expected result for each planned course before you look at funding.</li></ol><h3>For HR Directors and CFOs</h3><ol><li>Confirm your company's status on the official portal, and record the date and the answer.</li><li>Plan working time for training as well as fees; the hours are often the larger cost.</li></ol>",
+  "faqHtml": "<h3>What is the SkillsFuture Enterprise Credit (Enhanced)?</h3><p>A S$10,000 credit for eligible employers in Singapore, available since 1 December 2026, that reduces what they pay for supported training and workforce transformation programmes.</p><h3>Can companies still use the old credit?</h3><p>No. According to the official memorandum, unused amounts expired when the new credit started.</p><h3>Does the new credit cover every course?</h3><p>No. The ministry refers to supported programmes. The official portal shows which ones are supported.</p>",
+  "dataFigure": "S$10,000",
+  "dataLabel": "new training credit for each eligible employer",
+  "dataSource": "Ministry of Manpower, 21 December 2026",
+  "sources": [
+    {
+      "name": "Ministry of Manpower, Singapore",
+      "title": "Labour Market Report – Third Quarter 2026",
+      "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026",
+      "date": "21 December 2026"
+    },
+    {
+      "name": "SkillsFuture Singapore (TPGateway)",
+      "title": "Information Memorandum EED/2026/1: Launch of the Redesigned SkillsFuture Enterprise Credit",
+      "url": "https://www.tpgateway.gov.sg/resources/announcements-and-circulars/ssg-information-memorandum-eed-2026-1---launch-of-the-redesigned-skillsfuture-enterprise-credit-(sfec)-and-expiry-of-the-current-skillsfuture-enterprise-credit-(sfec)",
+      "date": "17 April 2026"
+    }
+  ],
+  "audience": [
+    "L&D Manager",
+    "HR Director",
+    "CFO"
+  ],
+  "tags": [
+    "SkillsFuture",
+    "Training budget",
+    "Ministry of Manpower",
+    "Workforce transformation"
+  ],
+  "seoTitle": "Singapore SkillsFuture Enterprise Credit: What Changed",
+  "seoDescription": "Singapore's S$10,000 SkillsFuture Enterprise Credit was replaced on 1 December 2026. What is new, what expired and what employers should check.",
+  "publishAt": "2026-12-24T19:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/singapore-skillsfuture-enterprise-credit-enhanced-10000.png"
+}

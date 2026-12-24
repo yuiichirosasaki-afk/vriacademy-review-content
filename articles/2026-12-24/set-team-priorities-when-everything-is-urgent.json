@@ -1,0 +1,29 @@
+{
+  "slug": "set-team-priorities-when-everything-is-urgent",
+  "category": "Managers",
+  "articleType": "guide",
+  "title": "When Everything Is Urgent: A 30-Minute Method for Setting Team Priorities",
+  "dek": "A team with ten urgent tasks has no priorities, only pressure. This guide shows team leads how to sort the week in half an hour, explain the order to the team and answer the next urgent request with a choice instead of a yes.",
+  "summaryHtml": "<ul><li>Collect every open task in one visible list before you judge any of them.</li><li>Sort by consequence and date, not by who asked loudest.</li><li>Limit the week to three priorities and name what will wait.</li><li>Use a sentence that offers a choice when a new urgent task arrives.</li></ul>",
+  "analysisHtml": "<h3>1. Put everything on one list</h3><p>Give the team ten minutes to write down every open task, one line each: what it is, who asked for it, when it is due and how many hours it needs. Include the small things, because ten small things are a day's work. Do not discuss yet. In most teams the first surprise is the length of the list, and the second is that two people are doing the same task.</p><p>Example of a useful line: “Update the price list for the Penang office, asked by Sales, due Friday, three hours.” Example of a line that needs work: “Website.”</p><h3>2. Ask two questions about each task</h3><p>“Urgent” is a feeling. Replace it with two questions that have answers:</p><ul><li><strong>What happens if this is not done this week?</strong> A fine, a stopped delivery and a slightly annoyed colleague are different answers.</li><li><strong>Is the date real?</strong> A date set by law, a customer contract or a payroll run is real. A date that somebody chose because it sounded good can move.</li></ul><p>Mark a task A if the consequence is serious and the date is real. Mark it B if only one of the two is true. Everything else is C. If you have more than three As, go back to the first question and be stricter. Ask the person who requested the task if you do not know. It takes one message: “What would happen on your side if this came on Wednesday instead of Monday?”</p><h3>3. Choose three, and name what waits</h3><p>Pick at most three priorities for the week and check the hours. If the three need 60 hours and the team has 45 free, you have two priorities. Then write a second, shorter list with the title “Not this week”. This list does more than the first one. It tells people that the task was seen and postponed on purpose, so nobody works on it quietly at night.</p><p>Example: “This week: payroll changes, client audit, onboarding of two new staff. Not this week: office move survey, new report format.”</p><h3>4. Explain the order in one minute</h3><p>People accept an order that they understand. Give the reason with each priority: “The payroll changes come first because the date is fixed and a mistake reaches every employee.” Then ask: “What does this order make difficult for you?” You will hear about a dependency you missed. Write the final list where everyone can see it, and do not keep a different version in your head.</p><h3>5. Handle the next urgent request</h3><p>By Wednesday something new will arrive, often from someone senior. Do not say yes, and do not say no. Show the list and offer a choice: “We can do this by Friday. To make room, the client audit would move to next week. Which do you prefer?” Now the person with the authority makes the trade-off, with the facts in view. If they answer “both”, ask which one may be late if only one can be finished. Record the answer in the list, so that the team knows the change was a decision and not a panic.</p><p>On Friday, take five minutes to compare the plan with what happened. If more than half of the week went to work that was not on the list, plan fewer hours next time. That is not a failure. It is your real capacity.</p>",
+  "actionHtml": "<h3>For team leads</h3><ol><li>Hold the 30-minute session on Monday, or on the first working day of the week.</li><li>Publish both lists: this week and not this week.</li><li>Use the choice sentence once, even if it feels uncomfortable.</li></ol><h3>For department heads</h3><ol><li>When you ask for something urgent, give the real date and the consequence.</li><li>Ask the team lead to show you the list before you add to it.</li></ol>",
+  "faqHtml": "<h3>How many priorities should a team have?</h3><p>Three for a week is a practical limit for a small team. With more, people choose for themselves, and they choose differently.</p><h3>What if my manager says everything is a priority?</h3><p>Ask about order instead of importance: “If we can finish only one by Friday, which one?” An order can be given even when everything matters.</p><h3>Should I use a tool?</h3><p>A shared sheet or a board is enough. The method works because the list is visible and short, not because of the software.</p>",
+  "audience": [
+    "Team Lead",
+    "Department Manager",
+    "HR Business Partner"
+  ],
+  "tags": [
+    "Priorities",
+    "Workload",
+    "Planning",
+    "Team communication"
+  ],
+  "seoTitle": "How to Set Team Priorities When Everything Is Urgent",
+  "seoDescription": "A 30-minute method for team leads: list every task, ask two questions, choose three priorities and handle the next urgent request.",
+  "publishAt": "2026-12-24T19:00:00+08:00",
+  "language": "en",
+  "countries": [],
+  "sources": [],
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/set-team-priorities-when-everything-is-urgent.png"
+}

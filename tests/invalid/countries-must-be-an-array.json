@@ -1,0 +1,56 @@
+{
+  "slug": "countries-must-be-an-array",
+  "title": "Sampleland Sets a Sample Rate of 4.5% From 1 January 2030",
+  "category": "Pay & Benefits",
+  "countries": "Malaysia",
+  "articleType": "analysis",
+  "dek": "A sample lead paragraph for the validator. It is not a real article.",
+  "summaryHtml": "<ul><li>First sample fact.</li><li>Second sample fact.</li><li>Third sample fact.</li></ul>",
+  "analysisHtml": "<h3>Sample heading 1</h3><p>This sample sentence exists only to give the validator enough words to count in a test file. This sample sentence exists only to give the validator enough words to count in a test file. This sample sentence exists only to give the validator enough words to count in a test file. This sample sentence exists only to give the validator enough words to count in a test file. This sample sentence exists only to give the validator enough words to count in a test file.</p><h3>Sample heading 2</h3><p>This sample sentence exists only to give the validator enough words to count in a test file. This sample sentence exists only to give the validator enough words to count in a test file. This sample sentence exists only to give the validator enough words to count in a test file. This sample sentence exists only to give the validator enough words to count in a test file. This sample sentence exists only to give the validator enough words to count in a test file.</p><h3>Sample heading 3</h3><p>This sample sentence exists only to give the validator enough words to count in a test file. This sample sentence exists only to give the validator enough words to count in a test file. This sample sentence exists only to give the validator enough words to count in a test file. This sample sentence exists only to give the validator enough words to count in a test file. This sample sentence exists only to give the validator enough words to count in a test file.</p>",
+  "actionHtml": "<h3>For HR Directors</h3><ol><li>Read the sample.</li><li>Check the sample.</li></ol>",
+  "faqHtml": "<h3>Is this real?</h3><p>No, it is a test file.</p><h3>Is it published?</h3><p>No.</p>",
+  "dataFigure": "4.5%",
+  "dataLabel": "sample rate from 1 January 2030",
+  "dataSource": "Sample Office, 1 December 2029",
+  "chart": {
+    "bars": [
+      {
+        "label": "2029",
+        "value": 4,
+        "display": "4%"
+      },
+      {
+        "label": "2030",
+        "value": 4.5,
+        "display": "4.5%"
+      }
+    ]
+  },
+  "audience": [
+    "HR Director",
+    "Payroll Lead"
+  ],
+  "tags": [
+    "Sample",
+    "Test",
+    "Rate"
+  ],
+  "sources": [
+    {
+      "name": "Sample Office",
+      "title": "Sample notice",
+      "url": "https://example.org/a",
+      "date": "2029-12-01"
+    },
+    {
+      "name": "Sample News",
+      "title": "Sample report",
+      "url": "https://example.org/b",
+      "date": "2029-12-02"
+    }
+  ],
+  "seoTitle": "Sampleland Sample Rate 2030",
+  "seoDescription": "A sample description for the validator.",
+  "publishAt": "2029-12-03T07:00:00+08:00",
+  "language": "en"
+}

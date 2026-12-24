@@ -1,0 +1,256 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VRIAcademy Review — event entry (one edition)",
+  "description": "See EVENTS.md. scripts/validate_events.py enforces the rules.",
+  "type": "object",
+  "required": [
+    "slug",
+    "seriesId",
+    "name",
+    "isOwnEvent",
+    "type",
+    "country",
+    "city",
+    "venue",
+    "organizer",
+    "startDate",
+    "endDate",
+    "dateStatus",
+    "tags",
+    "relevance",
+    "exhibitors",
+    "visitors",
+    "admission",
+    "lastEdition",
+    "officialUrl",
+    "sources",
+    "verifiedAt",
+    "summaryHtml",
+    "faqHtml",
+    "seoTitle",
+    "seoDescription"
+  ],
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-20[0-9]{2}$",
+      "maxLength": 80
+    },
+    "seriesId": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "isOwnEvent": {
+      "type": "boolean"
+    },
+    "type": {
+      "enum": [
+        "conference",
+        "live-training"
+      ]
+    },
+    "country": {
+      "enum": [
+        "Indonesia",
+        "Malaysia",
+        "Philippines",
+        "Singapore",
+        "Thailand",
+        "Vietnam",
+        "Online"
+      ]
+    },
+    "city": {
+      "type": "string"
+    },
+    "venue": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "organizer": {
+      "type": "string"
+    },
+    "startDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "endDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "dateStatus": {
+      "enum": [
+        "confirmed",
+        "tba",
+        "cancelled"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20
+      },
+      "minItems": 1,
+      "maxItems": 3
+    },
+    "relevance": {
+      "enum": [
+        "A",
+        "B"
+      ]
+    },
+    "exhibitors": {
+      "$ref": "#/$defs/figure"
+    },
+    "visitors": {
+      "$ref": "#/$defs/figure"
+    },
+    "admission": {
+      "enum": [
+        "free",
+        "paid",
+        "mixed",
+        "unknown"
+      ]
+    },
+    "lastEdition": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "startDate": {
+          "type": "string"
+        },
+        "endDate": {
+          "type": "string"
+        },
+        "venue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "officialUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "title",
+          "url"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "verifiedAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "summaryHtml": {
+      "type": "string"
+    },
+    "faqHtml": {
+      "type": "string"
+    },
+    "seoTitle": {
+      "type": "string",
+      "maxLength": 60
+    },
+    "seoDescription": {
+      "type": "string",
+      "maxLength": 155
+    }
+  },
+  "$defs": {
+    "figure": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "value",
+        "edition",
+        "sourceUrl"
+      ],
+      "properties": {
+        "value": {
+          "type": "integer"
+        },
+        "edition": {
+          "type": "string"
+        },
+        "sourceUrl": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "isOwnEvent": {
+        "const": true
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "type": {
+        "const": "live-training"
+      },
+      "country": {
+        "const": "Online"
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "type": {
+        "const": "conference"
+      },
+      "country": {
+        "enum": [
+          "Indonesia",
+          "Malaysia",
+          "Philippines",
+          "Singapore",
+          "Thailand",
+          "Vietnam"
+        ]
+      }
+    }
+  }
+}

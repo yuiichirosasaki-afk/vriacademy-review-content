@@ -1,0 +1,29 @@
+{
+  "slug": "five-whys-without-blame-office-errors",
+  "category": "Japanese Work Methods",
+  "articleType": "guide",
+  "title": "The Five Whys Without Blame: Finding the Cause of a Repeated Office Error",
+  "dek": "Asking “why” five times is simple to explain and easy to do badly. This guide shows a team how to follow a repeated office error down to a cause it can change, without ending at “someone was careless”.",
+  "summaryHtml": "<ul><li>Write the problem as a fact with a number before you ask the first why.</li><li>Check each answer against evidence, so the chain does not become a story.</li><li>Recognise the two false endings: a person, and something you cannot change.</li><li>Finish with one change to the process and a date to see if it worked.</li></ul>",
+  "analysisHtml": "<h3>1. Write the problem in one sentence</h3><p>Start with a sentence that anyone could check. “Our invoices are a mess” cannot be checked. “In November, nine of 120 invoices went out with the wrong purchase order number” can. Include what, when and how many. If you do not have the number, spend a day counting before you hold a meeting. The count also gives you something to compare with later.</p><p>Invite the people who do the work, not only the people who manage it. Three to five is enough. Say at the start: “We are looking for the point where the process lets the error through. We are not looking for a name.” Then keep that promise.</p><h3>2. Ask why, one step at a time</h3><p>Each answer becomes the subject of the next question. Here is an example of a full chain:</p><ul><li><strong>Why did the invoices carry the wrong number?</strong> The number was copied from an old order.</li><li><strong>Why was it copied from an old order?</strong> The new number was not in the system when the invoice was prepared.</li><li><strong>Why was it not in the system?</strong> Sales enters it after the customer signs, sometimes three days later.</li><li><strong>Why three days later?</strong> Sales enters orders in one batch on Fridays.</li><li><strong>Why in one batch?</strong> The form needs 14 fields, and entering one order takes 20 minutes.</li></ul><p>The team began with careless copying and arrived at a form that is too long. That is a cause it can do something about.</p><h3>3. Test every answer</h3><p>A chain of whys can sound convincing and still be wrong. After each answer, ask two things. <strong>How do we know?</strong> Look at the file, the time stamp or the actual form. If the answer is “I think”, mark it and check it before the next step. <strong>If we removed this, would the problem stop?</strong> If the answer is no, there is a second cause beside it. Draw a branch and follow both.</p><p>Reading the chain backwards also helps. Put “therefore” between the steps: the form takes 20 minutes, therefore Sales enters orders in a batch, therefore numbers arrive late. If a “therefore” sounds strange, a step is missing.</p><h3>4. Avoid the two false endings</h3><p>The first false ending is a person: “because a colleague forgot”. People forget everywhere. Ask one more: “Why was it possible to forget without anyone noticing?” Now you are back in the process. The second false ending is something outside your control: “because the market is slow” or “because head office is like that”. Go back one step and ask what your team can change even if that stays as it is.</p><p>Five is a guide, not a rule. Sometimes three questions are enough, and sometimes you need seven. Stop when you reach a cause that the people in the room, or their manager, can act on.</p><h3>5. Change one thing and look again</h3><p>Choose one change, as small as possible, and write it with an owner and a date: “From 1 February, Sales enters only the order number and the customer name on the day of signing, and the other fields by Friday. Owner: the sales coordinator.” Then count again after a month, in the same way as in step one. If nine errors became one, keep the change and write it into the process. If nothing moved, the chain was wrong somewhere. Go back to the step you were least sure of. That is a normal result, not a wasted month.</p>",
+  "actionHtml": "<h3>For team leads</h3><ol><li>Choose one error that happened at least three times in the last two months.</li><li>Count it, write the sentence and invite the people who do the work.</li><li>Keep the session to 45 minutes and finish with one change.</li></ol><h3>For HR and L&amp;D</h3><ol><li>Try the method on a problem of your own, such as onboarding forms that come back incomplete.</li><li>Share the finished chain with other teams as a sample, with names removed.</li></ol>",
+  "faqHtml": "<h3>Do I have to ask exactly five times?</h3><p>No. Continue until you reach a cause that you can change, and stop there.</p><h3>What is the difference between a cause and a symptom?</h3><p>If you remove a symptom, the problem comes back. If you remove a cause, it stops or becomes rare. Counting before and after shows which one you had.</p><h3>When is the method not suitable?</h3><p>When there are many causes at once, or when safety or possible misconduct is involved. Those cases need a fuller investigation by the people responsible for it.</p>",
+  "audience": [
+    "Team Lead",
+    "Operations Manager",
+    "L&D Manager"
+  ],
+  "tags": [
+    "Five Whys",
+    "Root cause",
+    "Problem-solving",
+    "Process improvement"
+  ],
+  "seoTitle": "Five Whys Example: Finding the Cause Without Blame",
+  "seoDescription": "How to use the Five Whys on a repeated office error: a full worked example, two false endings to avoid and how to check the result.",
+  "publishAt": "2026-12-24T17:00:00+08:00",
+  "language": "en",
+  "countries": [],
+  "sources": [],
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/five-whys-without-blame-office-errors.jpg"
+}

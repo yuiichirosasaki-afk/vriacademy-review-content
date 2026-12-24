@@ -1,0 +1,29 @@
+{
+  "slug": "5s-shared-folders-office-teams",
+  "category": "Japanese Work Methods",
+  "articleType": "guide",
+  "title": "5S for Shared Folders: A Two-Hour Clean-Up Routine for Office Teams",
+  "dek": "5S is known as a way to keep a workshop in order, but the same five steps work on a shared drive that nobody can search. This guide takes an office team through one folder in two hours and keeps it clean afterwards.",
+  "summaryHtml": "<ul><li>Apply the five steps, sort, set in order, shine, standardise and sustain, to one shared folder.</li><li>Agree on a file name rule that a new colleague can follow on day one.</li><li>Move old files to an archive instead of arguing about deleting them.</li><li>Keep the result with a ten-minute check once a month.</li></ul>",
+  "analysisHtml": "<h3>1. Sort: decide what belongs here (40 minutes)</h3><p>Choose one folder that at least three people use every week. Do not start with the whole drive. Together, go through the first level and give every item one of three marks: <strong>use</strong> (opened in the last three months), <strong>keep</strong> (needed for the record) or <strong>unknown</strong>.</p><p>Create a folder called “_Archive” with the current year and move “keep” files into it. Put “unknown” files in “_To check” with a date one month ahead. If nobody has asked for them by that date, they go to the archive too. Deleting is the slowest discussion a team can have, so avoid it. Before anything is deleted for good, check how long your company must keep documents such as payroll, contracts and tax records.</p><h3>2. Set in order: one place, one name (30 minutes)</h3><p>A good structure has few levels and names that say what is inside. Try at most three levels and at most ten folders on each. Number the folders if the order matters: “01 Contracts”, “02 Invoices”, “03 Reports”.</p><p>Then agree on a file name rule. A simple one is date, subject, version: “2027-01-15 Supplier review v2”. Writing the date with the year first keeps files in order automatically. Forbid three words: “final”, “new” and “latest”. Everybody has seen “Report final new v3 latest”, and nobody knows which one it is. Test the rule with a colleague from another team: ask them to find last month's report. If it takes more than 30 seconds, change the structure, not the colleague.</p><h3>3. Shine: clean what is left (20 minutes)</h3><p>In a workshop, this step means cleaning the area and noticing faults as you do it. In a folder, it means opening what remains and repairing it. Remove duplicates, fix broken links, rename files that break the rule, and check who has access. The last point is often the most valuable: people who changed teams a year ago may still be able to open salary data. If you find that, tell the owner of the data the same day.</p><h3>4. Standardise: write the rule on one page (20 minutes)</h3><p>Put a short file at the top of the folder called “00 Read me first”. It needs five lines:</p><ul><li>What this folder is for, and what does not belong here.</li><li>The file name rule, with one example.</li><li>Where old files go, and when.</li><li>Who looks after the folder this quarter.</li><li>Whom to ask for access.</li></ul><p>If the page needs a second page, the rule is too complicated.</p><h3>5. Sustain: ten minutes a month (10 minutes to plan)</h3><p>The first four steps are a project. The fifth is a habit, and it is where most clean-ups fail. Put a ten-minute check in the calendar on the first working day of each month. The person in charge looks at three things: files on the wrong level, names that break the rule, and the “_To check” folder. They fix what they can and mention one pattern in the next team meeting, without naming anyone: “We had six files called final this month.” Change the person in charge every quarter, so that everyone has done it once.</p>",
+  "actionHtml": "<h3>For team leads</h3><ol><li>Choose one folder and book two hours with the people who use it.</li><li>Time how long it takes to find three common files, before and after.</li><li>Name the first person in charge before the session ends.</li></ol><h3>For HR and administration</h3><ol><li>Give teams the rule for how long records must be kept, on one page.</li><li>Use the same routine on the folder with onboarding documents, which every new colleague sees.</li></ol>",
+  "faqHtml": "<h3>What does 5S stand for?</h3><p>The five Japanese words seiri, seiton, seiso, seiketsu and shitsuke. In English they are usually given as sort, set in order, shine, standardise and sustain.</p><h3>Is 5S only for factories?</h3><p>No. The steps deal with finding things, seeing problems and keeping a rule, and those needs exist in offices, warehouses, clinics and shops.</p><h3>What if colleagues do not follow the file name rule?</h3><p>Look at the rule first. If several people break it in the same way, it is probably hard to use. Simplify it and explain it again.</p>",
+  "audience": [
+    "Team Lead",
+    "Office Manager",
+    "L&D Manager"
+  ],
+  "tags": [
+    "5S",
+    "File management",
+    "Office productivity",
+    "Checklist"
+  ],
+  "seoTitle": "5S for Shared Folders: A Two-Hour Office Clean-Up",
+  "seoDescription": "How an office team can apply the five steps of 5S to a shared folder in two hours, with a file name rule and a monthly ten-minute check.",
+  "publishAt": "2026-12-24T14:30:00+08:00",
+  "language": "en",
+  "countries": [],
+  "sources": [],
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/5s-shared-folders-office-teams.jpg"
+}

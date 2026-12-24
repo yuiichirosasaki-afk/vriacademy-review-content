@@ -1,0 +1,68 @@
+{
+  "slug": "philippines-2027-holidays-proclamation-1427-pay-rules",
+  "title": "Philippines 2027 Holidays: 18 Dated Holidays Under Proclamation No. 1427, and How Each Type Is Paid",
+  "category": "Labour Law",
+  "countries": [
+    "Philippines"
+  ],
+  "articleType": "explainer",
+  "dek": "Proclamation No. 1427 lists the regular holidays and special days for 2027, and the labour department has issued pay rules for them. The difference between the two types decides whether an absent employee is paid and how much a shift costs.",
+  "summaryHtml": "<ul><li>Proclamation No. 1427, signed on 8 September 2026, lists ten regular holidays with dates and eight special non-working days for 2027.</li><li>The dates of Eidul Fitr and Eidul Adha, also regular holidays, will be proclaimed later.</li><li>Work on a regular holiday is paid at 200% of the daily wage for the first eight hours; on a special non-working day at 130%, according to a GMA News report on Labor Advisory No. 17, Series of 2026.</li><li>25 February 2027 is a special working day and counts as an ordinary day for pay.</li></ul>",
+  "analysisHtml": "<h3>The type of day matters more than the number</h3><p>For an office that closes on every holiday, the two types feel the same. In payroll they are opposites. On a regular holiday, an employee who does not work still receives 100% of the daily wage, provided that they worked or were on paid leave on the day before. On a special non-working day, the principle is no work, no pay, unless a company policy, a practice or a collective agreement is more generous. An employer that labels both simply as “holiday” in its system will overpay on some days and underpay on others.</p><h3>Six of the 18 dates fall on a Saturday</h3><p>By our count, three regular holidays (1 May, 12 June and 25 December) and three special days (6 February, 27 March and 21 August) are Saturdays. A company with a Monday-to-Friday week will notice little. A shop, hospital, hotel or service centre with Saturday shifts will feel each of them. If the holiday is also the employee's rest day, the rate for work goes up again: the report gives an extra 30% on top of the regular holiday rate, and 150% instead of 130% for special days.</p><h3>Two clusters to plan for</h3><p>Maundy Thursday and Good Friday, 25 and 26 March, are regular holidays, and Black Saturday on the 27th is a special day. A three-day operation there mixes two pay rates. The second cluster is at the end of the year: 24 and 31 December are special days, 25 and 30 December regular ones. All Saints' Day and All Souls' Day, on Monday 1 and Tuesday 2 November, make a long weekend for offices and two days at 130% for those who stay open.</p><h3>What may still change</h3><p>The two Islamic holidays will add regular holidays once the dates are announced, sometimes at short notice. Local holidays for a city or province are declared separately and are not in this list. We read the proclamation on the Lawphil legal database. The pay rules are taken from press reports, because the text of the labour department's advisory was not available to us at the time of writing.</p>",
+  "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Enter the 18 dates with the right type, and keep two open entries for Eidul Fitr and Eidul Adha.</li><li>Test one example of each case: not worked, worked, worked on a rest day and overtime.</li></ol><h3>For HR Managers</h3><ol><li>Check the collective agreement and company policy for better terms on special days before you apply the minimum.</li><li>Publish the calendar early, with a note on which days are paid when not worked.</li><li>Agree on Saturday staffing for 6 February and 27 March first; they are the earliest two.</li></ol>",
+  "faqHtml": "<h3>How many holidays are there in the Philippines in 2027?</h3><p>Proclamation No. 1427 gives dates for ten regular holidays and eight special non-working days. Eidul Fitr and Eidul Adha will be added when their dates are proclaimed.</p><h3>What is the pay for work on a regular holiday?</h3><p>200% of the basic daily wage for the first eight hours, and more for overtime or when the day is also a rest day.</p><h3>Is 25 February 2027 a holiday?</h3><p>It is a special working day. For wages it is treated as an ordinary working day.</p>",
+  "dataFigure": "18 dates",
+  "dataLabel": "holidays with a fixed date in 2027",
+  "dataSource": "Proclamation No. 1427, 8 September 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Special days",
+        "value": 8,
+        "display": "8"
+      },
+      {
+        "label": "Regular",
+        "value": 10,
+        "display": "10"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Lawphil",
+      "title": "Proclamation No. 1427, 8 September 2026",
+      "url": "https://lawphil.net/executive/proc/proc2026/proc_1427_2026.html",
+      "date": "8 September 2026"
+    },
+    {
+      "name": "GMA News",
+      "title": "DOLE releases 2027 holiday pay rules",
+      "url": "https://www.gmanetwork.com/news/money/economy/1004230/dole-releases-2027-holiday-pay-rules/story/",
+      "date": "30 September 2026"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "DOLE reminds employers to comply with December holiday pay rules",
+      "url": "https://tribune.net.ph/2026/12/04/dole-reminds-employers-to-comply-with-december-holiday-pay-rules",
+      "date": "4 December 2026"
+    }
+  ],
+  "audience": [
+    "Payroll Lead",
+    "HR Manager",
+    "Operations Manager"
+  ],
+  "tags": [
+    "Holidays 2027",
+    "Holiday pay",
+    "Proclamation No. 1427",
+    "DOLE",
+    "Payroll"
+  ],
+  "seoTitle": "Philippines 2027 Holidays and Holiday Pay Rules",
+  "seoDescription": "All dated Philippine holidays for 2027 under Proclamation No. 1427, the pay rate for each type of day and the Saturdays that need planning.",
+  "publishAt": "2026-12-24T16:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-2027-holidays-proclamation-1427-pay-rules.png"
+}

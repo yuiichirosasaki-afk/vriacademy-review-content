@@ -1,0 +1,59 @@
+{
+  "slug": "philippines-13th-month-pay-report-15-january-2027",
+  "title": "Philippines: After the 24 December 13th-Month Pay Deadline, Employers Must Report by 15 January 2027",
+  "category": "Pay & Benefits",
+  "countries": [
+    "Philippines"
+  ],
+  "articleType": "news",
+  "dek": "Paying the 13th-month pay is only the first of two duties. Employers in the Philippines must also file a compliance report with the labour department by 15 January 2027, and regional offices are already handling complaints about missing payments.",
+  "summaryHtml": "<ul><li>Covered private employers must release 13th-month pay on or before 24 December 2026 under Labor Advisory No. 21, Series of 2026, and Presidential Decree No. 851.</li><li>Compliance reports are due by 15 January 2027 through the online portal of the Department of Labor and Employment (DOLE).</li><li>The minimum is one-twelfth of the basic salary earned in the calendar year, for rank-and-file employees who worked at least one month.</li><li>DOLE's Central Visayas office had received 71 requests for assistance over non-payment by 17 December; 58 were still pending.</li></ul>",
+  "analysisHtml": "<h3>The report is a separate duty</h3><p>A company that pays on time can still miss the second deadline, because the report falls in the first weeks of January, together with year-end closing and tax forms. It is also a different kind of work. Payroll knows the amounts, HR knows who left during the year, and the report needs both. In Central Visayas, regional director Emmanuel Ferrer told the Daily Tribune that neither exemption nor postponement of the payment is allowed. We found no information on an extension for the report.</p><h3>Leavers are the group most often forgotten</h3><p>Employees who resigned or were dismissed during 2026 are entitled to a share based on what they earned. The labour department's own example, quoted by GMA News, is an employee who left in September after earning PHP177,236.28 in basic salary and is owed PHP14,769.69. The final pay of these people was often settled months ago. It is worth checking whether the 13th-month share was included, since a complaint from a former employee arrives without warning.</p><h3>What counts as basic salary</h3><p>The calculation leaves out allowances, overtime, premium pay, night-shift differential, holiday pay and the cash value of unused leave, unless a company policy, practice or collective agreement includes them. That exception cuts both ways. If a company has included an allowance for years, leaving it out in 2026 may be challenged as the withdrawal of a benefit. For employees with a fixed wage and commission, the department's example uses the fixed wage alone.</p><h3>What the reports do not tell us</h3><p>The number of complaints comes from one region and says nothing about the country as a whole. Nor does it show how many were late payments and how many were disputes about the amount. The text of the advisory could not be opened at the time of writing, so the rules here follow reports by GMA News, the Inquirer, The Freeman and the Daily Tribune, which agree on the two dates.</p>",
+  "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Compare the list of people paid with the list of everyone employed for at least one month in 2026, leavers included.</li><li>Keep the calculation for each person: basic salary earned, divided by twelve, and the date of payment.</li><li>File the report before the second week of January is over, and save the confirmation.</li></ol><h3>For HR Managers</h3><ol><li>Check who in the company has access to the reporting portal; the person may be on leave in early January.</li><li>Tell employees whom to ask about their amount. Many questions can be settled before they become a complaint.</li></ol>",
+  "faqHtml": "<h3>When is the 13th-month pay report due?</h3><p>15 January 2027, through DOLE's online portal.</p><h3>Is an employee who resigned entitled to 13th-month pay?</h3><p>Yes, in proportion to the basic salary earned during the year, if they worked at least one month.</p><h3>Who is covered?</h3><p>Rank-and-file employees in the private sector, whatever their position, employment status or way of being paid, according to the advisory as reported.</p>",
+  "dataFigure": "15 Jan 2027",
+  "dataLabel": "deadline for the 13th-month pay report",
+  "dataSource": "DOLE Central Visayas, reported 18 December 2026",
+  "sources": [
+    {
+      "name": "Daily Tribune",
+      "title": "DoLE-7 reminds release of 13th-month pay",
+      "url": "https://tribune.net.ph/2026/12/18/dole-7-reminds-release-of-13th-month-pay",
+      "date": "18 December 2026"
+    },
+    {
+      "name": "The Freeman",
+      "title": "Employers told: Release 13th-month before Christmas Day",
+      "url": "https://www.philstar.com/the-freeman/cebu-news/2026/12/21/2578233/employers-told-release-13th-month-christmas-day",
+      "date": "21 December 2026"
+    },
+    {
+      "name": "GMA News",
+      "title": "DOLE to employers: Release 13th month pay by Christmas Eve 2026",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1008943/dole-to-employers-release-13th-month-pay-by-istmas-eve-2026/story/",
+      "date": "10 November 2026"
+    },
+    {
+      "name": "Inquirer",
+      "title": "DOLE issues 13th-month pay guidelines to employers",
+      "url": "https://newsinfo.inquirer.net/2339128/dole-issues-13th-month-pay-guidelines-to-employers",
+      "date": "10 November 2026"
+    }
+  ],
+  "audience": [
+    "Payroll Lead",
+    "HR Manager",
+    "CFO"
+  ],
+  "tags": [
+    "13th-month pay",
+    "DOLE",
+    "Deadline",
+    "Compliance report"
+  ],
+  "seoTitle": "Philippines 13th-Month Pay Report: Due 15 January 2027",
+  "seoDescription": "Philippine employers must report 13th-month pay to DOLE by 15 January 2027. Who is covered, how leavers are counted and what to check before filing.",
+  "publishAt": "2026-12-24T17:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-13th-month-pay-report-15-january-2027.png"
+}
