@@ -1,6 +1,6 @@
 # Daily indexing requests (Google Search Console)
 
-Runs once a day as a scheduled task on Yuiichiro's Mac, at Yuiichiro's request of 24 December 2026: every new article gets an indexing request.
+Yuiichiro asked on 24 December 2026 that every new article gets an indexing request. Meant to run once a day as a scheduled task on Yuiichiro's Mac; see `ops/SCHEDULES.md` for whether it is set up.
 
 Goal: every Review URL on https://www.vriacademy.com gets into Google's index. Google limits
 "Request indexing" to roughly 10–20 URLs a day per property, and the daily article run adds up to
