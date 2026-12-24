@@ -8,7 +8,7 @@ The build specification and the design mock are kept outside this repository. Re
 - [x] 2. Seed content: 18 articles, 10 events, local only (24 December 2026)
 - [x] 2b. Yuiichiro saw the 18 titles and said yes to a public repository without the specification and the mock (24 December 2026)
 - [x] 3. Wix build, saved as a draft and not published: 2 collections, 4 pages, code files, `jobs.config`, one line in `masterPage.js` (24 December 2026)
-- [ ] 4. Launch (needs a yes to publish)
+- [x] 4. Launch: published 24 December 2026, about 14:26 JST, with Yuiichiro's yes
 - [ ] 5. Hand-over: schedule prompts, final report. `ops/INDEXING.md` is written and not run
 - [ ] 6. Press releases, only with an RSS URL (D7)
 
@@ -52,6 +52,10 @@ D1 to D11 are followed as written in the build file. Yuiichiro was told on 24 De
 - Checked in the Wix preview: all four pages on desktop and in the mobile view, no errors in the console of the pages where it was opened. Not checked there, because the preview does not take a query string: `/review?topic=` and `/review?country=`.
 - To check after publishing, besides the list in the build file: the fonts of the article text (the editor preview shows a substitute font), the topic and country lists, and that `/review/events` opens the calendar and not an event page.
 - The seed articles have `publishAt` times from 13:00 to 21:30 SGT on 24 December 2026, so the import brings them in one by one.
+
+**After publishing (24 December 2026)**
+- Checked: `/review`, a topic, a country, both together, `/review/events`, an article, an event, and `/ja/review`: status 200, own title and description, canonical link to the English URL, no hreflang. Headline and analysis are in the HTML without scripts. The article fonts are right. `/`, `/pricing`, `/ja`, `/blog` and `/ja/pricing` have the same text and head data as before.
+- Found: the front page and the topic and country lists carried the Course and FAQPage data of the main site. `reviewIndex.js` now sets a `CollectionPage`. It has to be put into both list pages in Wix and published again, which needs a yes.
 
 ## Refused by the site (not worked around)
 

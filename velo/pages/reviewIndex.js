@@ -50,6 +50,11 @@ $w.onReady(async function () {
     ]);
     data = { view: isList ? 'list' : 'front', topic: topic ? topic.slug : '', country: country ? country.slug : '', heading: view.heading, intro: view.intro, articles: articles.map(slimArticle), releases: releases.map(slimPress) };
     noindex = !!view.noindex || (isList && !articles.length);
+    // Set our own data here: without it these pages carry the Course and FAQPage data of the main site.
+    structured = {
+      '@context': 'https://schema.org', '@type': 'CollectionPage', name: view.title, description: view.description, url: SITE + view.path, inLanguage: 'en',
+      mainEntity: { '@type': 'ItemList', itemListElement: articles.map((a, i) => ({ '@type': 'ListItem', position: i + 1, name: a.title, url: SITE + '/review/' + a.slug })) },
+    };
   }
 
   $w('#reviewMain').setAttribute('part', 'front');
