@@ -44,7 +44,7 @@ async function upsertArticles(list) {
 
     const sources = a.sources || [];
     const sourcesHtml = sources.length ? '<ol>' + sources.map((s) =>
-      `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.name)}</a> — ${esc(s.title)}${s.date ? ', ' + esc(s.date) : ''}</li>`
+      `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.name)}</a> — ${esc(s.title)}${s.date ? ', ' + esc(s.date).replace(/^Checked/, 'checked') : ''}</li>`
     ).join('') + '</ol>' : '';
 
     const item = {

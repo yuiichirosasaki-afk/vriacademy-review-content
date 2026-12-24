@@ -19,6 +19,13 @@ function toDate(s) {
   return s ? new Date(s + 'T00:00:00+08:00') : null;
 }
 
+// '2026-12-24' → '24 December 2026'
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+function longDate(s) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
+  return m ? `${Number(m[3])} ${MONTHS[Number(m[2]) - 1]} ${m[1]}` : s;
+}
+
 export async function importEvents() {
   const res = await fetch(EVENTS_URL + '?t=' + Date.now(), { method: 'get' });
   if (!res.ok) throw new Error('events.json HTTP ' + res.status);
@@ -35,7 +42,7 @@ async function upsertEvents(list) {
   let inserted = 0, updated = 0;
   for (const e of list) {
     const sourcesHtml = '<ol>' + (e.sources || []).map((s) =>
-      `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.name)}</a> — ${esc(s.title)}${s.date ? ', ' + esc(s.date) : ''}</li>`
+      `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow">${esc(s.name)}</a> — ${esc(s.title)}${s.date ? ', ' + esc(longDate(s.date)) : ''}</li>`
     ).join('') + '</ol>';
 
     const item = {
