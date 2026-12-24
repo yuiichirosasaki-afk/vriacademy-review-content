@@ -1,12 +1,12 @@
 # Scheduled runs
 
-Not set up yet. Yuiichiro decides who sets them up and when. Each run works in a clone of this repository.
+The index requests run every day on Yuiichiro's Mac (set up on 24 December 2026). The other two are not set up yet: Yuiichiro decides who sets them up and when. Each run works in a clone of this repository.
 
 | Run | When | Prompt |
 |---|---|---|
 | Articles | Monday to Friday, about 04:00 SGT | Read CLAUDE.md and do the daily run. |
 | Events | The 1st of each month | Read EVENTS.md and do the monthly run. |
-| Index requests (optional) | Once a day | Read ops/INDEXING.md and do the run. |
+| Index requests | Every day, about 15:30 SGT, after the last article of the day | Read ops/INDEXING.md and do the run. |
 
 The articles run and the events run need push access to this repository. The articles run also needs the Canva connector and a network setting that allows `export-download.canva.com`; without them the articles are published with the navy card instead of an illustration.
 
