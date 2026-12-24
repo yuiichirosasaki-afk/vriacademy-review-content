@@ -166,7 +166,7 @@ review-ui .rv-band-l li>b{flex:1;background:#1B2A66;border-radius:4px;padding:6p
 review-ui .rv-band-l li:last-child>b{background:#fff;color:${NAVY};font-weight:700}
 review-ui .rv-band-r{flex:2 1 460px;min-width:0;padding:26px 30px}
 review-ui .rv-aud{font-size:12px;font-weight:600;padding:4px 9px;border:1px solid #C9D3E3;border-radius:3px;color:${NAVY}}
-review-ui .rv-rel-img{flex:none;width:156px;border-radius:3px}
+review-ui .rv-rel-img{flex:none;align-self:flex-start;width:156px;border-radius:3px}
 review-ui .rv-foot a{display:block;color:${MUTED}}
 review-ui .rv-foot a:hover{color:${ACCENT}}
 review-ui .ev-hide{display:none!important}

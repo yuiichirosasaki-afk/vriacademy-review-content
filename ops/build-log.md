@@ -56,6 +56,8 @@ D1 to D11 are followed as written in the build file. Yuiichiro was told on 24 De
 **After publishing (24 December 2026)**
 - Checked: `/review`, a topic, a country, both together, `/review/events`, an article, an event, and `/ja/review`: status 200, own title and description, canonical link to the English URL, no hreflang. Headline and analysis are in the HTML without scripts. The article fonts are right. `/`, `/pricing`, `/ja`, `/blog` and `/ja/pricing` have the same text and head data as before.
 - Found: the front page and the topic and country lists carried the Course and FAQPage data of the main site. `reviewIndex.js` now sets a `CollectionPage`. It was put into both list pages and published again the same day, with Yuiichiro's yes; the pages now carry only their own data, and the main pages are unchanged.
+- The hourly import works: the articles due at 13:30 and 14:00 SGT were on the site without a manual run. The guide and an event were checked in a phone view as well.
+- Found on phones: the pictures in "Related" are stretched to the height of the headline and cut off. Fixed in `review-ui.js` (`align-self`); to be put into Wix with the next publish.
 
 ## Refused by the site (not worked around)
 
