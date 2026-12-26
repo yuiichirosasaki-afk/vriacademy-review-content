@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:58:26+08:00",
+  "generatedAt": "2026-12-26T16:01:22+08:00",
   "site": "VRIAcademy Review",
   "articles": [
     {
@@ -413,7 +413,7 @@
       "seoDescription": "Explain payslip changes before people see them: a five-minute script for managers, a one-page note and answers to difficult pay questions.",
       "publishAt": "2026-12-25T14:30:00+08:00",
       "language": "en",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/how-to-explain-a-pay-change-script-january-payslip.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/how-to-explain-a-pay-change-script-january-payslip.jpg"
     },
     {
       "slug": "kanban-board-hr-team-limit-work-in-progress",
@@ -442,7 +442,7 @@
       "seoDescription": "Set up a kanban board for a small HR or office team in one hour: four columns, a work-in-progress limit and a ten-minute board meeting.",
       "publishAt": "2026-12-25T13:00:00+08:00",
       "language": "en",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/kanban-board-hr-team-limit-work-in-progress.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/kanban-board-hr-team-limit-work-in-progress.jpg"
     },
     {
       "slug": "learning-goals-you-can-check-five-line-training-brief",
@@ -471,7 +471,7 @@
       "seoDescription": "How to turn a training topic into a goal you can observe at work: better verbs, a five-line brief, and a test for whether training is the answer.",
       "publishAt": "2026-12-25T11:30:00+08:00",
       "language": "en",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/learning-goals-you-can-check-five-line-training-brief.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/learning-goals-you-can-check-five-line-training-brief.jpg"
     },
     {
       "slug": "indonesia-layoffs-80801-workers-january-november-2026",
@@ -492,29 +492,29 @@
       "chart": {
         "bars": [
           {
-            "label": "Jun 2026",
-            "value": 10635,
-            "display": "10,635"
+            "label": "Jakarta",
+            "value": 6226,
+            "display": "6,226"
           },
           {
-            "label": "Jul 2026",
-            "value": 9070,
-            "display": "9,070"
+            "label": "East Java",
+            "value": 7054,
+            "display": "7,054"
           },
           {
-            "label": "Aug 2026",
-            "value": 10322,
-            "display": "10,322"
+            "label": "Central Java",
+            "value": 7760,
+            "display": "7,760"
           },
           {
-            "label": "Sep 2026",
-            "value": 6331,
-            "display": "6,331"
+            "label": "Banten",
+            "value": 10197,
+            "display": "10,197"
           },
           {
-            "label": "Oct 2026",
-            "value": 4499,
-            "display": "4,499"
+            "label": "West Java",
+            "value": 16764,
+            "display": "16,764"
           }
         ]
       },
@@ -627,7 +627,7 @@
       "seoDescription": "Philippine employers must report minimum wage compliance online within 15 days of a wage order. Who files, what to report and the next dates.",
       "publishAt": "2026-12-25T08:30:00+08:00",
       "language": "en",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-dole-minimum-wage-compliance-report-15-days.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-dole-minimum-wage-compliance-report-15-days.jpg"
     },
     {
       "slug": "thailand-labour-ministry-2027-plan-10-days-annual-leave",
@@ -701,7 +701,7 @@
       "seoDescription": "Thailand's labour ministry proposes 10 days of annual leave, family-care leave and higher severance. What is planned, and what is not yet law.",
       "publishAt": "2026-12-25T07:00:00+08:00",
       "language": "en",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-labour-ministry-2027-plan-10-days-annual-leave.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-labour-ministry-2027-plan-10-days-annual-leave.jpg"
     },
     {
       "slug": "singapore-ai-reduced-hiring-19-9-percent-3q-2026",

@@ -65,3 +65,4 @@ D1 to D11 are followed as written in the build file. Yuiichiro was told on 24 De
 ## Refused by the site (not worked around)
 
 hrdcorp.gov.my circular, dole.gov.ph PDF, pia.gov.ph, hr.asia, tempo.co, bisnis.com, businessmirror.com.ph, peraturan.bpk.go.id, espos.id, aktualita, bangkokbiznews.
+- 26 December 2026: at Yuiichiro's request the articles for 25 December were written one day later and carry the date 25 December (6 articles). The run for 26 December, a Saturday, was started by hand.

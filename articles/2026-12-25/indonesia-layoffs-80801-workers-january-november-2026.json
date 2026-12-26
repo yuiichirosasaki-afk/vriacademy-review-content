@@ -17,29 +17,29 @@
   "chart": {
     "bars": [
       {
-        "label": "Jun 2026",
-        "value": 10635,
-        "display": "10,635"
+        "label": "Jakarta",
+        "value": 6226,
+        "display": "6,226"
       },
       {
-        "label": "Jul 2026",
-        "value": 9070,
-        "display": "9,070"
+        "label": "East Java",
+        "value": 7054,
+        "display": "7,054"
       },
       {
-        "label": "Aug 2026",
-        "value": 10322,
-        "display": "10,322"
+        "label": "Central Java",
+        "value": 7760,
+        "display": "7,760"
       },
       {
-        "label": "Sep 2026",
-        "value": 6331,
-        "display": "6,331"
+        "label": "Banten",
+        "value": 10197,
+        "display": "10,197"
       },
       {
-        "label": "Oct 2026",
-        "value": 4499,
-        "display": "4,499"
+        "label": "West Java",
+        "value": 16764,
+        "display": "16,764"
       }
     ]
   },
