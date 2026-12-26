@@ -1,0 +1,55 @@
+{
+  "slug": "malaysia-vacancy-reporting-myfuturejobs-section-45f-2-january-2027",
+  "title": "Malaysia: Employers Must Report Vacancies on MYFutureJobs From 2 January 2027, With Five Exemptions",
+  "category": "Labour Law",
+  "countries": [
+    "Malaysia"
+  ],
+  "articleType": "analysis",
+  "dek": "From 2 January 2027, Section 45F of Act 800 requires many Malaysian employers to report a vacancy to PERKESO before they hire. Manufacturers with fewer than 75 employees and other employers with fewer than 30 are exempt, but not when they recruit foreign workers.",
+  "summaryHtml": "<ul><li>Section 45F of the Employment Insurance System and Employment Services Act 2017 (Act 800) takes effect on 2 January 2027. Vacancies are reported by advertising them, free of charge, on the MYFutureJobs portal.</li><li>PERKESO's FAQ says a vacancy should be reported at least 14 working days before the hire is made.</li><li>On 18 December 2026 Human Resources Minister R. Ramanan listed five exempt categories, based on company size, occupation group, domestic work and contracts of up to three months.</li><li>Any vacancy meant for a foreign worker must be reported, whatever the size of the employer.</li><li>The minister described penalties as a last resort, after guidance and advice.</li></ul>",
+  "analysisHtml": "<h3>Two tests decide whether a post is covered</h3><p>The FAQ applies the rule in two steps. The first is size: 75 employees or more in manufacturing, 30 or more elsewhere. The count includes everyone under a contract of service, so local, foreign and contract staff all add up. A services company with 24 permanent and 8 contract employees would therefore pass the threshold. The second step is the job. Posts in groups 1 to 4 of the national occupation standard, MASCO, must be reported: managers, professionals, technicians and associate professionals, and clerical staff. Groups 5 to 9, from sales staff to machine operators, are generally outside the rule.</p><h3>An exception inside the exemption</h3><p>The minister's statement, as reported by Bernama, exempts groups 5 to 9 without qualification. The FAQ adds a condition that is easy to miss: a post in those groups must still be reported if it requires a diploma, a degree, a Malaysian Skills Certificate at Level 3 or an equivalent qualification. A maintenance or machine-operator job that asks for such a certificate may thus fall back into the rule. The wording of the job advertisement matters as much as the job title.</p><h3>Urgent hiring is not exempt, and internal moves are</h3><p>The FAQ gives no exemption for urgent replacements. The vacancy must still be reported before the hire, even if fewer than 14 working days remain. Promotions, internal transfers and secondments of existing staff do not need a report. When an internal search fails and the company turns to outside candidates, the report comes before the offer letter. Employee referrals of outside candidates count as external hiring. Employers stay free to use other channels and to choose any candidate.</p><h3>What is still unclear</h3><p>The FAQ refers to the fine in Section 45F(4) without giving the amount. The Rakyat Post reports maximum fines of RM1,000 for a first offence, RM3,000 for a second and RM5,000 after that, and names the amending law as Act A1796. We could not open the text of the Act or PERKESO's own website at the time of writing. The FAQ also does not say how the rule treats recruitment that began in 2026 and ends in an offer after 2 January. Employers with open searches have good reason to ask PERKESO.</p>",
+  "actionHtml": "<h3>For HR Directors</h3><ol><li>Count employees under a contract of service, including foreign and contract staff, and record the date and result. Companies near 30 or 75 should repeat the count as they grow.</li><li>Decide who owns reporting when an outside provider recruits. According to the FAQ, the duty to comply stays with the legal employer.</li></ol><h3>For Talent Leads</h3><ol><li>Check that the MYFutureJobs employer account works. Companies in a group with different employer codes need separate accounts.</li><li>Add a reporting step before the offer letter, and plan for 14 working days in the hiring calendar.</li><li>Mark each open post with its MASCO group and required qualification.</li><li>Set a reminder to update the filled status. The FAQ refers to seven working days after the post is filled.</li><li>Renew advertisements for long searches, because each one runs for no more than 30 days.</li></ol>",
+  "faqHtml": "<h3>Which employers are exempt from vacancy reporting in Malaysia?</h3><p>Manufacturers with fewer than 75 employees and other employers with fewer than 30 are exempt. Domestic workers, contracts of up to three months and most posts in MASCO groups 5 to 9 are also exempt. None of this applies when the vacancy is for a foreign worker.</p><h3>Must an employer hire a candidate from MYFutureJobs?</h3><p>No. The FAQ says the hiring decision stays with the employer, who may also advertise elsewhere.</p><h3>Do internal promotions have to be reported?</h3><p>No. Promotions, internal transfers and secondments of existing employees are not covered.</p>",
+  "dataFigure": "2 Jan 2027",
+  "dataLabel": "Start of mandatory vacancy reporting in Malaysia",
+  "dataSource": "PERKESO, Section 45F FAQ, December 2026",
+  "sources": [
+    {
+      "name": "PERKESO / MYFutureJobs",
+      "title": "Frequently Asked Questions on Section 45F, Act 800 (in Malay)",
+      "url": "https://myfuturejobs.gov.my/wp-content/uploads/2026/12/FAQ-SEKSYEN-45F-AKTA-800.pdf",
+      "date": "December 2026"
+    },
+    {
+      "name": "The Star (Bernama)",
+      "title": "Five categories exempted from reporting vacancies to PERKESO, says Ramanan",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/18/five-categories-exempted-from-reporting-vacancies-to-perkeso-says-ramanan",
+      "date": "18 December 2026"
+    },
+    {
+      "name": "The Rakyat Post",
+      "title": "Employers Must Notify Perkeso Before Hiring From January 2027",
+      "url": "https://www.therakyatpost.com/news/2026/11/24/employers-must-notify-perkeso-before-hiring-from-january-2027/",
+      "date": "24 November 2026"
+    }
+  ],
+  "audience": [
+    "HR Director",
+    "HR Manager",
+    "Talent Lead"
+  ],
+  "tags": [
+    "Section 45F",
+    "MYFutureJobs",
+    "PERKESO",
+    "Vacancies",
+    "Foreign workers",
+    "Deadline"
+  ],
+  "seoTitle": "Malaysia Vacancy Reporting: Section 45F From 2 Jan 2027",
+  "seoDescription": "Malaysia's Section 45F makes employers report vacancies on MYFutureJobs from 2 January 2027. Who is exempt, the 14-day step and what HR should prepare.",
+  "publishAt": "2026-12-26T17:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/malaysia-vacancy-reporting-myfuturejobs-section-45f-2-january-2027.jpg"
+}

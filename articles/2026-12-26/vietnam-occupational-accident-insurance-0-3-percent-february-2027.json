@@ -1,0 +1,68 @@
+{
+  "slug": "vietnam-occupational-accident-insurance-0-3-percent-february-2027",
+  "title": "Vietnam Cuts the Employer Accident Insurance Rate to 0.3% From 1 February to 31 December 2027",
+  "category": "Pay & Benefits",
+  "countries": [
+    "Vietnam"
+  ],
+  "articleType": "analysis",
+  "dek": "Decree No. 424/2026/ND-CP lowers what employers in Vietnam pay into the occupational accident and disease insurance fund, from 0.5% to 0.3% of the salary fund. The lower rate starts in February, not January, and ends with the year.",
+  "summaryHtml": "<ul><li>The Government issued Decree No. 424/2026/ND-CP on 27 November 2026. It takes effect on 1 February 2027.</li><li>Employers pay 0.3% of the salary fund used for social insurance until 31 December 2027, and 0.5% from 1 January 2028.</li><li>New enterprises formed from cooperatives or converted from household businesses, with 1 to 10 insured employees, pay 0% for 12 months.</li><li>Domestic workers are outside these contributions.</li><li>The decree replaces Decree No. 58/2020/ND-CP.</li></ul>",
+  "analysisHtml": "<h3>A small saving with two dates attached</h3><p>On a monthly salary fund of VND1 billion, the contribution falls from VND5 million to VND3 million. Over the eleven months from February to December, that is VND22 million. Forvis Mazars puts the total employer social insurance rate at 17.3% for the period, down from 17.5%. No company will change its plans for that. The risk lies in the settings: January 2027 is still at the old rate, and January 2028 goes back to it.</p><h3>January and February bring separate changes</h3><p>Regional minimum wages rise on 1 January 2027 under Decree No. 399/2026/ND-CP, and the salary cap for unemployment insurance rises with them. The accident insurance rate changes one month later. A payroll team that enters all 2027 changes at once would underpay accident insurance in January. Two dated updates, each tested, are safer than one.</p><h3>The lower rate no longer needs an application</h3><p>Under the 2020 decree, an employer could apply for a rate below the normal one. The new decree gives 0.3% to employers in general for 2027, so no request is needed. It also settles what happens to older cases. Applications that were received but not decided before 1 February 2027 will not be processed further. Employers that already hold a decision granting 0.3% keep it until the period in that decision ends, even if this falls after the general rate has returned to 0.5%. A company in this group should keep the decision on file and note its end date.</p><h3>Small firms should watch the eleventh employee</h3><p>The 0% rate applies to enterprises formed or converted between 1 February 2027 and 31 December 2030. It ends early if the firm grows: from the month in which it has more than 10 employees under compulsory social insurance, the general rate applies. Time at 0% still counts towards accident and disease benefits, so employees do not lose cover. The decree does not extend this rate to every start-up, only to the two forms of conversion it names.</p>",
+  "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Keep the current rate for January 2027. Set 0.3% from 1 February and 0.5% from 1 January 2028, both with an end date or a reminder.</li><li>Compare the February contribution notice with your own calculation.</li><li>If you pay every three or six months, as some farming, forestry, fishery and salt businesses may, split the period at 1 February.</li></ol><h3>For CFOs</h3><ol><li>Budget 2028 at 0.5%. The reduction is temporary under the decree.</li></ol><h3>For HR Managers</h3><ol><li>Look for any earlier decision or pending application for the reduced rate, and tell payroll which case applies.</li><li>Tell employees who ask that this is an employer contribution. The decree does not change the rate deducted from their pay.</li></ol>",
+  "faqHtml": "<h3>What is the occupational accident insurance rate in Vietnam in 2027?</h3><p>Under Decree No. 424/2026/ND-CP it is 0.3% of the salary fund used for social insurance from 1 February to 31 December 2027. It returns to 0.5% on 1 January 2028.</p><h3>Do employers have to apply for the 0.3% rate?</h3><p>The decree sets it as the general rate for the period and does not ask for an application.</p><h3>Who pays 0%?</h3><p>Enterprises newly formed from cooperatives or converted from household businesses, with 1 to 10 insured employees, for 12 months.</p>",
+  "dataFigure": "0.3%",
+  "dataLabel": "Employer accident insurance rate, February to December 2027",
+  "dataSource": "Government of Vietnam, Decree 424, 27 November 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "To Jan 2027",
+        "value": 0.5,
+        "display": "0.5%"
+      },
+      {
+        "label": "Feb–Dec 2027",
+        "value": 0.3,
+        "display": "0.3%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Government of Vietnam",
+      "title": "Decree No. 424/2026/ND-CP on contributions to the occupational accident and disease insurance fund (in Vietnamese)",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/424_2026_ndcp_27112026-signed.signed.pdf",
+      "date": "27 November 2026"
+    },
+    {
+      "name": "LuatVietnam",
+      "title": "Government issues Decree No. 424/2026/ND-CP prescribing occupational accident and disease insurance premium rates from 2027",
+      "url": "https://luatvietnam.vn/legal-updates/government-issues-decree-no-424-2026-nd-cp-prescribing-occupational-accident-and-disease-insurance-premium-rates-from-2027-892-116432-article.html",
+      "date": "1 December 2026"
+    },
+    {
+      "name": "Forvis Mazars",
+      "title": "Payroll Alert: Key regulatory updates for payroll processing in 2027",
+      "url": "https://www.forvismazars.com/vn/en/insights/vietnam-updates/newsletters-alerts/vietnam-tax-legal-updates/key-updates-for-payroll-processing-in-2027",
+      "date": "3 December 2026"
+    }
+  ],
+  "audience": [
+    "Payroll Lead",
+    "C&B Manager",
+    "CFO"
+  ],
+  "tags": [
+    "Decree 424",
+    "Social insurance",
+    "Occupational accident insurance",
+    "Payroll",
+    "Deadline"
+  ],
+  "seoTitle": "Vietnam Accident Insurance Rate 2027: 0.3% (Decree 424)",
+  "seoDescription": "Vietnam's Decree 424 cuts the employer accident insurance rate to 0.3% from 1 February to 31 December 2027. Who is covered and what payroll must set.",
+  "publishAt": "2026-12-26T21:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-occupational-accident-insurance-0-3-percent-february-2027.jpg"
+}

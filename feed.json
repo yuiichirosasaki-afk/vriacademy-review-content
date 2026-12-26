@@ -1,7 +1,391 @@
 {
-  "generatedAt": "2026-12-24T12:33:16+08:00",
+  "generatedAt": "2026-12-26T15:56:26+08:00",
   "site": "VRIAcademy Review",
   "articles": [
+    {
+      "slug": "handover-note-before-leave-one-page-template",
+      "title": "Handover Before Annual Leave: A One-Page Note That Keeps the Team's Work Moving",
+      "category": "Managers",
+      "countries": [],
+      "articleType": "guide",
+      "dek": "When someone goes on leave, work usually stops for a simple reason: nobody knows what was promised, to whom, or where the file is. This guide gives team leads a one-page handover note, a 15-minute meeting and a clear rule for contact during leave.",
+      "summaryHtml": "<ul><li>Decide what waits, what moves and what someone else must finish before anyone writes a note.</li><li>Use a one-page format with five columns, so the person covering can act without asking.</li><li>Check the note in a 15-minute conversation in which the person covering does most of the talking.</li><li>Agree in advance what counts as a reason to contact someone on leave.</li></ul>",
+      "analysisHtml": "<h3>1. Sort the work before writing anything</h3><p>A long handover note is often a sign that nobody made a choice. One week before the leave starts, sit down with the team member and put every open task into one of three groups:</p><ul><li><strong>Waits:</strong> nothing goes wrong if it stands still until the return date. Tell the people concerned now.</li><li><strong>Finishes first:</strong> it can be closed before the leave starts. Put it in the calendar for this week.</li><li><strong>Moves:</strong> it has a date during the leave, or another person depends on it. Only these tasks go into the note.</li></ul><p>Example: a monthly report due on the 5th moves. A new template for the same report waits. A supplier's question that needs a two-line reply is finished first. If more than five or six tasks are left in the third group, reduce the list together. Nobody can take on a full second job for a week.</p><h3>2. Write one line per task, in five columns</h3><p>The test of a good note is that the person covering can take the next step without asking a question. Use these columns:</p><ul><li><strong>Task:</strong> March training room booking.</li><li><strong>Where it stands:</strong> two venues have replied; the third is due to reply on Tuesday.</li><li><strong>Next step and date:</strong> choose a venue by Thursday noon and send the confirmation.</li><li><strong>Who decides:</strong> the person covering, up to the agreed budget; above it, the team lead.</li><li><strong>Where to find it:</strong> shared folder, “Training 2027”, file “Venue comparison”.</li></ul><p>The fourth column is the one people forget. Without it, the person covering either waits for permission or makes a decision that is later reversed. Write a name and a limit, not “check with the team”.</p><p>Compare two entries. “Venue: ongoing, please follow up” gives the reader nothing to do. “Venue: choose by Thursday noon, you decide within the budget, comparison in the shared folder” can be acted on at once.</p><h3>3. Hold a 15-minute meeting and let the other person explain</h3><p>Do not read the note aloud. Send it the day before, then ask the person covering to go through it in their own words: “Tell me what you will do first, and what would make you stop and ask.” Gaps show up quickly this way. If they cannot say where a file is or who decides, correct the note on the spot.</p><p>Use the last five minutes to test access. Can they open the folder, the shared mailbox and the system? Is there an approval that only the absent person can give? It is far easier to arrange a stand-in approver before the leave than during it. Passwords are never part of a handover. Ask the system owner for proper access.</p><h3>4. Agree on the rule for contact during leave</h3><p>“Call me if anything happens” sounds helpful and leaves everyone unsure. Write a rule with a filter. For example:</p><ul><li>First, look in the note and the shared folder.</li><li>Second, ask the team lead.</li><li>Only the team lead contacts the person on leave, and only if waiting until the return date would cause serious harm to a customer, a payment or someone's safety.</li></ul><p>Leave rules differ between countries and contracts, so check your company's policy before you agree on any contact at all.</p><p>The absence message should send people to someone who can help: “I am away until Monday 11 January. For the training room booking, please write to the shared team address. Other messages will be answered from 12 January.” The extra day gives the person returning time to read.</p><h3>5. Plan the return as well</h3><p>The person covering adds one line under each task: what was done, what was decided and what is still open. On the first morning, the two spend ten minutes on these lines before the inbox is opened. Then ask one question about the process: “What did you need that was not in the note?” Add the answer to the template. After three or four rounds, the note will fit your team better than any sample.</p>",
+      "actionHtml": "<h3>For team leads</h3><ol><li>Look at the leave calendar for the next six weeks and mark every week in which a key person is away.</li><li>Choose the next person to go on leave and sort their open tasks into the three groups together.</li><li>Write your own handover note first. A lead who does it makes it normal for everyone.</li></ol><h3>For HR Business Partners</h3><ol><li>Put the five-column template in the shared folder, next to the leave request form.</li><li>Ask each department who can approve payments and leave when the usual approver is away.</li></ol>",
+      "faqHtml": "<h3>What should a handover note include?</h3><p>For each task that has to move during the leave: its current state, the next step with a date, who decides, and where to find the files. Tasks that can wait should not be in it.</p><h3>How early should a handover start?</h3><p>For a leave of one or two weeks, start about one week before. This leaves time to finish small tasks and arrange system access.</p><h3>Who should write the handover note?</h3><p>The person going on leave writes it, the person covering checks it by explaining it back, and the team lead confirms who may decide what.</p>",
+      "sources": [],
+      "audience": [
+        "Team Lead",
+        "HR Business Partner"
+      ],
+      "tags": [
+        "Handover",
+        "Annual leave",
+        "Templates",
+        "Team communication",
+        "Delegation"
+      ],
+      "seoTitle": "Handover Note Before Leave: One-Page Template for Teams",
+      "seoDescription": "A one-page handover note for annual leave: how to sort tasks, five columns to fill in, a 15-minute check and a clear rule for contact during leave.",
+      "publishAt": "2026-12-26T22:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/handover-note-before-leave-one-page-template.jpg"
+    },
+    {
+      "slug": "vietnam-occupational-accident-insurance-0-3-percent-february-2027",
+      "title": "Vietnam Cuts the Employer Accident Insurance Rate to 0.3% From 1 February to 31 December 2027",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Vietnam"
+      ],
+      "articleType": "analysis",
+      "dek": "Decree No. 424/2026/ND-CP lowers what employers in Vietnam pay into the occupational accident and disease insurance fund, from 0.5% to 0.3% of the salary fund. The lower rate starts in February, not January, and ends with the year.",
+      "summaryHtml": "<ul><li>The Government issued Decree No. 424/2026/ND-CP on 27 November 2026. It takes effect on 1 February 2027.</li><li>Employers pay 0.3% of the salary fund used for social insurance until 31 December 2027, and 0.5% from 1 January 2028.</li><li>New enterprises formed from cooperatives or converted from household businesses, with 1 to 10 insured employees, pay 0% for 12 months.</li><li>Domestic workers are outside these contributions.</li><li>The decree replaces Decree No. 58/2020/ND-CP.</li></ul>",
+      "analysisHtml": "<h3>A small saving with two dates attached</h3><p>On a monthly salary fund of VND1 billion, the contribution falls from VND5 million to VND3 million. Over the eleven months from February to December, that is VND22 million. Forvis Mazars puts the total employer social insurance rate at 17.3% for the period, down from 17.5%. No company will change its plans for that. The risk lies in the settings: January 2027 is still at the old rate, and January 2028 goes back to it.</p><h3>January and February bring separate changes</h3><p>Regional minimum wages rise on 1 January 2027 under Decree No. 399/2026/ND-CP, and the salary cap for unemployment insurance rises with them. The accident insurance rate changes one month later. A payroll team that enters all 2027 changes at once would underpay accident insurance in January. Two dated updates, each tested, are safer than one.</p><h3>The lower rate no longer needs an application</h3><p>Under the 2020 decree, an employer could apply for a rate below the normal one. The new decree gives 0.3% to employers in general for 2027, so no request is needed. It also settles what happens to older cases. Applications that were received but not decided before 1 February 2027 will not be processed further. Employers that already hold a decision granting 0.3% keep it until the period in that decision ends, even if this falls after the general rate has returned to 0.5%. A company in this group should keep the decision on file and note its end date.</p><h3>Small firms should watch the eleventh employee</h3><p>The 0% rate applies to enterprises formed or converted between 1 February 2027 and 31 December 2030. It ends early if the firm grows: from the month in which it has more than 10 employees under compulsory social insurance, the general rate applies. Time at 0% still counts towards accident and disease benefits, so employees do not lose cover. The decree does not extend this rate to every start-up, only to the two forms of conversion it names.</p>",
+      "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Keep the current rate for January 2027. Set 0.3% from 1 February and 0.5% from 1 January 2028, both with an end date or a reminder.</li><li>Compare the February contribution notice with your own calculation.</li><li>If you pay every three or six months, as some farming, forestry, fishery and salt businesses may, split the period at 1 February.</li></ol><h3>For CFOs</h3><ol><li>Budget 2028 at 0.5%. The reduction is temporary under the decree.</li></ol><h3>For HR Managers</h3><ol><li>Look for any earlier decision or pending application for the reduced rate, and tell payroll which case applies.</li><li>Tell employees who ask that this is an employer contribution. The decree does not change the rate deducted from their pay.</li></ol>",
+      "faqHtml": "<h3>What is the occupational accident insurance rate in Vietnam in 2027?</h3><p>Under Decree No. 424/2026/ND-CP it is 0.3% of the salary fund used for social insurance from 1 February to 31 December 2027. It returns to 0.5% on 1 January 2028.</p><h3>Do employers have to apply for the 0.3% rate?</h3><p>The decree sets it as the general rate for the period and does not ask for an application.</p><h3>Who pays 0%?</h3><p>Enterprises newly formed from cooperatives or converted from household businesses, with 1 to 10 insured employees, for 12 months.</p>",
+      "dataFigure": "0.3%",
+      "dataLabel": "Employer accident insurance rate, February to December 2027",
+      "dataSource": "Government of Vietnam, Decree 424, 27 November 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "To Jan 2027",
+            "value": 0.5,
+            "display": "0.5%"
+          },
+          {
+            "label": "Feb–Dec 2027",
+            "value": 0.3,
+            "display": "0.3%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Government of Vietnam",
+          "title": "Decree No. 424/2026/ND-CP on contributions to the occupational accident and disease insurance fund (in Vietnamese)",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/424_2026_ndcp_27112026-signed.signed.pdf",
+          "date": "27 November 2026"
+        },
+        {
+          "name": "LuatVietnam",
+          "title": "Government issues Decree No. 424/2026/ND-CP prescribing occupational accident and disease insurance premium rates from 2027",
+          "url": "https://luatvietnam.vn/legal-updates/government-issues-decree-no-424-2026-nd-cp-prescribing-occupational-accident-and-disease-insurance-premium-rates-from-2027-892-116432-article.html",
+          "date": "1 December 2026"
+        },
+        {
+          "name": "Forvis Mazars",
+          "title": "Payroll Alert: Key regulatory updates for payroll processing in 2027",
+          "url": "https://www.forvismazars.com/vn/en/insights/vietnam-updates/newsletters-alerts/vietnam-tax-legal-updates/key-updates-for-payroll-processing-in-2027",
+          "date": "3 December 2026"
+        }
+      ],
+      "audience": [
+        "Payroll Lead",
+        "C&B Manager",
+        "CFO"
+      ],
+      "tags": [
+        "Decree 424",
+        "Social insurance",
+        "Occupational accident insurance",
+        "Payroll",
+        "Deadline"
+      ],
+      "seoTitle": "Vietnam Accident Insurance Rate 2027: 0.3% (Decree 424)",
+      "seoDescription": "Vietnam's Decree 424 cuts the employer accident insurance rate to 0.3% from 1 February to 31 December 2027. Who is covered and what payroll must set.",
+      "publishAt": "2026-12-26T21:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-occupational-accident-insurance-0-3-percent-february-2027.jpg"
+    },
+    {
+      "slug": "indonesia-maganghub-internship-142486-participants-2026",
+      "title": "Indonesia's MagangHub Internships Reach 142,486 Participants in 2026: What It Asks of Host Companies",
+      "category": "Training",
+      "countries": [
+        "Indonesia"
+      ],
+      "articleType": "analysis",
+      "dek": "Indonesia's national internship programme, MagangHub, placed 142,486 people with 13,654 host organisations in 2026, before a further intake planned for December. The figures suggest that the time of mentors, more than the number of places, decides what a host gets out of it.",
+      "summaryHtml": "<ul><li>Manpower Minister Yassierli gave the total in late November 2026: 46,160 participants in Batch 1, 40,962 in Batch 2 and 55,364 in Batch 3A.</li><li>Hosts are companies and government bodies. They supplied 50,493 mentors.</li><li>Batch 3B had a target of 14,000 participants and a planned start on 14 December 2026.</li><li>Participants receive a certificate, a portfolio, social security cover and an allowance equal to the minimum wage.</li><li>The ministry said in September that it uses AI to help verify hosts and participants, alongside checks by staff.</li></ul>",
+      "analysisHtml": "<h3>About ten interns per host, and three per mentor</h3><p>Divide the totals and the average host has just over ten participants, and each mentor just under three. Averages hide large differences, but they are a useful check for any one company. Three trainees are manageable for a mentor who has time set aside. They are a heavy load for a supervisor who has been given the title and no hours. Before asking for more places, a host can ask how many hours a week its mentors really have.</p><h3>The third intake was the largest</h3><p>Batch 3A had 55,364 participants, against 40,962 in Batch 2. According to the report by the Antara news agency, some participants found jobs, which left unused places, and Batch 3B was opened to fill them. That is an encouraging sign, though it is not a hiring rate. The sources we read do not say how many participants completed the programme or were hired by their host. A company should measure its own result and not assume one.</p><h3>Hosts are being checked more closely</h3><p>In September the ministry described the patterns its system looks for: linked companies registered under one operator, places that look too many for the size of the host, and unusual concentrations of interns. It also compares a participant's field of study with the placement. Final decisions stay with staff. The message for hosts is that a request for places should match the size of the team and the work on offer, with a learning plan that shows it. When registration for Batch 3 opened on 28 September, companies that had taken part before were given priority.</p><h3>What the announcements leave open</h3><p>The reports do not name the regulation behind the programme, say who pays the allowance or set out a schedule for 2027. The final number for Batch 3B was not available at the time of writing. An internship under the programme is also not the same as a probation period or a fixed-term contract, and companies should confirm the terms with the ministry before they plan staffing around it.</p>",
+      "actionHtml": "<h3>For L&amp;D Managers</h3><ol><li>Write a one-page plan for each placement: three skills to learn, the tasks that teach them, and the piece of work the participant can show at the end.</li><li>Limit the number of participants per mentor and put the mentoring hours in the calendar.</li></ol><h3>For HR Directors</h3><ol><li>Record completion, job offers and acceptances for every intake, so that the decision to take part again rests on your own figures.</li><li>Follow the ministry's channels for the 2027 schedule, and keep company and placement data consistent across group entities.</li></ol><h3>For Team Leads</h3><ol><li>Give the participant one real task in the first week, with a clear finish and a review.</li></ol>",
+      "faqHtml": "<h3>What is MagangHub?</h3><p>It is Indonesia's national internship programme, run by the Ministry of Manpower. Participants are placed with companies and government bodies and work with a mentor.</p><h3>How many people joined MagangHub in 2026?</h3><p>142,486 across Batches 1, 2 and 3A, according to the ministry. Batch 3B, with a target of 14,000, was planned to start on 14 December 2026.</p><h3>Do MagangHub participants receive pay?</h3><p>They receive an allowance described as equal to the minimum wage, and social security cover. The reports we read do not say who pays it.</p>",
+      "dataFigure": "142,486",
+      "dataLabel": "MagangHub participants in 2026, up to Batch 3A",
+      "dataSource": "Indonesia's Ministry of Manpower, November 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Batch 1",
+            "value": 46160,
+            "display": "46,160"
+          },
+          {
+            "label": "Batch 2",
+            "value": 40962,
+            "display": "40,962"
+          },
+          {
+            "label": "Batch 3A",
+            "value": 55364,
+            "display": "55,364"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Investortrust (Antara)",
+          "title": "MagangHub 2026 has 142,000 participants, ministry prepares Batch 3B (in Indonesian)",
+          "url": "https://investortrust.id/national/124000/maganghub-2026-diikuti-142-ribu-peserta-kemnaker-siapkan-batch-3b",
+          "date": "29 November 2026"
+        },
+        {
+          "name": "Ministry of Manpower (Kemnaker)",
+          "title": "Ministry uses AI to verify MagangHub hosts and participants (in Indonesian)",
+          "url": "https://kemnaker.go.id/news/detail/kemnaker-manfaatkan-ai-untuk-verifikasi-mitra-penyelenggara-dan-peserta-maganghub",
+          "date": "29 September 2026"
+        },
+        {
+          "name": "Ministry of Manpower (Kemnaker)",
+          "title": "Registration of MagangHub Batch 3 hosts opens on 28 September (in Indonesian)",
+          "url": "https://kemnaker.go.id/news/detail/pendaftaran-mitra-penyelenggara-maganghub-batch-3-dibuka-28-september",
+          "date": "27 September 2026"
+        },
+        {
+          "name": "Gebrak.id",
+          "title": "MagangHub Batch 3B selection results announced on 11 December 2026 (in Indonesian)",
+          "url": "https://www.gebrak.id/2026/12/hasil-seleksi-maganghub-batch-3b-diumumkan-11-desember-2026.html",
+          "date": "9 December 2026"
+        }
+      ],
+      "audience": [
+        "L&D Manager",
+        "HR Director",
+        "Team Lead"
+      ],
+      "tags": [
+        "MagangHub",
+        "Internships",
+        "Mentoring",
+        "Kemnaker",
+        "Graduates"
+      ],
+      "seoTitle": "Indonesia MagangHub 2026: 142,486 Interns, Host Duties",
+      "seoDescription": "Indonesia's MagangHub reached 142,486 participants in 2026. What the figures say about mentors, how hosts are checked and what HR should prepare.",
+      "publishAt": "2026-12-26T20:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/indonesia-maganghub-internship-142486-participants-2026.jpg"
+    },
+    {
+      "slug": "philippines-unemployment-5-7-percent-october-2026",
+      "title": "Philippines: Unemployment Rises to 5.7% in October 2026 Even as 1.41 Million More People Have Jobs",
+      "category": "Hiring & Retention",
+      "countries": [
+        "Philippines"
+      ],
+      "articleType": "analysis",
+      "dek": "The Philippine jobless rate reached 5.7% in October 2026, up from 5.0% a year earlier. Employment also grew, but the number of people looking for work grew faster. For recruiters, the sector figures say more than the headline.",
+      "summaryHtml": "<ul><li>The Philippine Statistics Authority (PSA) counted 3.02 million unemployed people in October 2026, up from 2.86 million in September and 2.57 million in October 2025.</li><li>The labour force grew by 1.86 million in a year to 53.18 million, and employment by 1.41 million to 50.16 million.</li><li>Underemployment was 12.3%, or 6.15 million workers, compared with 12% a year earlier.</li><li>Accommodation and food services added 678,000 workers over the year. Manufacturing lost 219,000.</li></ul>",
+      "analysisHtml": "<h3>More jobs, and still more people without one</h3><p>The two halves of the headline do not contradict each other. Out of 1.86 million people who joined the labour force in a year, 1.41 million were absorbed into work and about 452,000 were not. The participation rate rose from 63.8% to 64.3%. A rising rate caused by new job seekers is different from one caused by mass job losses. For an employer it means a larger pool of candidates, many of them probably new or returning to the labour market.</p><h3>The month matters as well as the year</h3><p>Compared with September, the picture is weaker: employment slipped from 50.32 million to 50.16 million and the jobless rate rose from 5.4%. Compared with July, when it was 6%, the rate is lower. Monthly figures move with seasons, farm work and holiday hiring, so the comparison with October 2025 is the safer guide.</p><h3>Where candidates are likely to come from</h3><p>Hotels and restaurants, other services (650,000), transport and storage (277,000) and construction (192,000) all grew over the year. Farming and forestry lost 583,000 workers and manufacturing 219,000. Service employers are thus competing with one another for the same people, while former factory workers may be open to work in logistics, maintenance or quality roles. That is our reading. The survey counts jobs by sector and does not follow individuals from one to another.</p><h3>Young applicants face a harder market</h3><p>The employment rate for people aged 15 to 24 fell from 85.8% to 82.6%, and the share who were not in work, school or training rose from 13.4% to 13.6%. Entry-level vacancies are likely to draw more applications in early 2027. That raises the volume of screening, not necessarily the number of good matches. Underemployment points to another group: more than six million people have a job and want more hours or more work.</p><p>We could not open the PSA release itself. The figures here come from two news reports of it that agree with each other. They do not give pay levels or regional rates, which a hiring plan would also need.</p>",
+      "actionHtml": "<h3>For Talent Leads</h3><ol><li>Prepare for higher application volumes in entry-level roles: two or three clear screening questions, and a date by which every applicant receives an answer.</li><li>Review requirements such as previous experience in the same industry. Where they are not essential, removing them opens the search to people who are leaving manufacturing.</li><li>For part-time and shift roles, state the weekly hours in the advertisement. Hours matter to underemployed applicants.</li></ol><h3>For HR Directors</h3><ol><li>Do not read a higher jobless rate as lower turnover risk. In hotels, food services and transport, demand for staff grew over the year.</li><li>Check regional data before setting 2027 hiring targets for sites outside Metro Manila.</li></ol>",
+      "faqHtml": "<h3>What was the unemployment rate in the Philippines in October 2026?</h3><p>It was 5.7%, or 3.02 million people, according to the PSA. It was 5.4% in September 2026 and 5.0% in October 2025.</p><h3>Why did unemployment rise if employment grew?</h3><p>Because the labour force grew faster. About 1.86 million more people were in the labour force than a year earlier, and 1.41 million more were in work.</p><h3>Which sectors added the most jobs?</h3><p>Accommodation and food services added the most over the year, with 678,000, followed by other services with 650,000.</p>",
+      "dataFigure": "5.7%",
+      "dataLabel": "Philippine unemployment rate, October 2026",
+      "dataSource": "PSA, reported 9 December 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Oct 2025",
+            "value": 5.0,
+            "display": "5.0%"
+          },
+          {
+            "label": "Jul 2026",
+            "value": 6.0,
+            "display": "6.0%"
+          },
+          {
+            "label": "Sep 2026",
+            "value": 5.4,
+            "display": "5.4%"
+          },
+          {
+            "label": "Oct 2026",
+            "value": 5.7,
+            "display": "5.7%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "GMA News",
+          "title": "Jobless Filipinos rose to 3.02M in October 2026, unemployment rate at 5.7% —PSA",
+          "url": "https://www.gmanetwork.com/news/money/economy/1012075/jobless-filipinos-rose-to-3-02m-in-october-2026-unemployment-rate-at-5-7/story/",
+          "date": "9 December 2026"
+        },
+        {
+          "name": "Context.ph",
+          "title": "Philippine jobless rate rises as more workers seek jobs",
+          "url": "https://context.ph/2026/12/09/philippine-jobless-rate-rises-as-more-workers-seek-jobs/",
+          "date": "9 December 2026"
+        }
+      ],
+      "audience": [
+        "Talent Lead",
+        "HR Director",
+        "HR Business Partner"
+      ],
+      "tags": [
+        "Unemployment",
+        "Labour force",
+        "Recruitment",
+        "PSA",
+        "Underemployment"
+      ],
+      "seoTitle": "Philippines Unemployment Rate October 2026: 5.7%",
+      "seoDescription": "Philippines unemployment rose to 5.7% in October 2026 while jobs grew by 1.41 million. Sector shifts, youth figures and what they mean for hiring.",
+      "publishAt": "2026-12-26T19:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-unemployment-5-7-percent-october-2026.jpg"
+    },
+    {
+      "slug": "singapore-cpf-contribution-rates-senior-workers-1-january-2027",
+      "title": "Singapore: CPF Rates for Workers Aged Above 55 to 65 Rise by Up to 1.5 Points on 1 January 2027",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Singapore"
+      ],
+      "articleType": "explainer",
+      "dek": "CPF contribution rates for employees aged above 55 to 65 go up for wages earned from 1 January 2027. Employers pay 0.5 percentage points more in both age bands, while employees aged above 55 to 60 will see the larger change in take-home pay.",
+      "summaryHtml": "<ul><li>For employees aged above 55 to 60, the total CPF rate goes from 34% to 35.5% of wages. For those above 60 to 65, it goes from 25% to 26%.</li><li>The employer share becomes 16.5% and 13% respectively. The employee share becomes 19% and 13%.</li><li>These full rates apply to monthly wages above S$750. Lower phased-in rates for wages above S$500 to S$750 rise in proportion.</li><li>Rates for employees aged 55 and below and above 65 do not change.</li><li>A CPF Transition Offset covers half of the increase in the employer rate for Singaporean and Permanent Resident workers in these bands.</li></ul>",
+      "analysisHtml": "<h3>The employee feels it more than the employer</h3><p>The employer increase is the same in both bands, 0.5 percentage points. The employee increase is not: one point for those above 55 to 60, and half a point for those above 60 to 65. Take a monthly wage of S$5,000, before the rounding rules. For an employee aged 58, the company pays about S$25 more and take-home pay falls by about S$50. For an employee aged 62, each side pays about S$25 more. The cost to the company is modest. The question HR is more likely to hear is why the January salary is lower.</p><h3>Where the money goes</h3><p>The CPF Board says the increase goes to the member's Retirement Account, up to the Full Retirement Sum. If that sum has already been set aside, it goes to the Ordinary Account. The employee therefore has less cash each month but more in CPF savings. A payslip note that explains only the deduction tells half of the story.</p><h3>The offset is half, and it is temporary support</h3><p>Half of a 0.5-point increase is 0.25 points of wages, or about S$12.50 a month in the S$5,000 example. The CPF Board calls it transitory. Advisory firm Vistra says it is paid automatically, without an application; the CPF Board page we read does not describe how or when it is paid. A cautious budget uses the full rate and treats the offset as separate income.</p><h3>One step in a longer change</h3><p>The CPF Board says the 2027 increase brings the band above 60 to 65 to its target rate. It does not say the same of the band above 55 to 60, so a further step there is possible, though we found no announced rate for a later year. The change also follows another for the same group of workers: according to Vistra, the retirement age rose to 64 and the re-employment age to 69 on 1 July 2026. Companies with many employees in their late fifties are likely to gain from planning the two together, since more people will be staying on at the new rates.</p>",
+      "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Confirm with the software provider that the 2027 rate tables are installed, and test one employee in each band, including one who earns between S$500 and S$750.</li><li>List employees who reach 55, 60 or 65 in the coming months, and check in the CPF Board's tables when each new rate starts to apply.</li><li>Check how wages earned in December but paid in January are handled. The CPF Board ties the new rates to wages earned from 1 January 2027.</li></ol><h3>For C&amp;B Managers and CFOs</h3><ol><li>Work out the yearly cost from the wages of staff in the two bands at 0.5 points, without the offset.</li></ol><h3>For HR Managers</h3><ol><li>Write to affected employees before the January payslip. State the old and new employee rates and say which CPF account receives the increase.</li></ol>",
+      "faqHtml": "<h3>What are the CPF contribution rates for senior workers in 2027?</h3><p>For monthly wages above S$750, the total is 35.5% for employees aged above 55 to 60 and 26% for those above 60 to 65. For those above 65 to 70 it stays at 16.5%, and above 70 at 12.5%.</p><h3>Do CPF rates change for employees aged 55 and below?</h3><p>No. The total stays at 37%: 17% from the employer and 20% from the employee.</p><h3>Do employers get support for the higher rates?</h3><p>Yes. The CPF Transition Offset equals half of the increase in the employer rate for Singaporean and Permanent Resident workers aged above 55 to 65.</p>",
+      "dataFigure": "35.5%",
+      "dataLabel": "Total CPF rate for ages above 55 to 60 from 1 January 2027",
+      "dataSource": "CPF Board, updated June 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026",
+            "value": 34,
+            "display": "34%"
+          },
+          {
+            "label": "2027",
+            "value": 35.5,
+            "display": "35.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CPF Board",
+          "title": "CPF Contribution Changes from 1 January 2027",
+          "url": "https://www.cpf.gov.sg/conrate2023",
+          "date": "Updated 9 June 2026"
+        },
+        {
+          "name": "CPF Board",
+          "title": "Will employers receive support for the increase in CPF contribution rates from 1 January 2027?",
+          "url": "https://www.cpf.gov.sg/service/article/will-employers-receive-support-for-the-increase-in-cpf-contribution-rates-from-1-january-2027",
+          "date": "Updated 4 March 2026"
+        },
+        {
+          "name": "CPF Board",
+          "title": "New CPF contribution rates for senior workers",
+          "url": "https://www.cpf.gov.sg/member/infohub/educational-resources/new-cpf-contribution-rates-for-senior-workers",
+          "date": "13 February 2026"
+        },
+        {
+          "name": "CPF Board",
+          "title": "What are the changes to the CPF contribution rates for senior workers that will take effect from 1 January 2027?",
+          "url": "https://www.cpf.gov.sg/service/article/what-are-the-changes-to-the-cpf-contribution-rates-for-senior-workers-that-will-take-effect-from-1-january-2027",
+          "date": "Updated 16 June 2026"
+        },
+        {
+          "name": "Vistra",
+          "title": "Singapore CPF Contribution Rates 2027: What Employers Need to Prepare For",
+          "url": "https://www.vistra.com/insights/singapore-cpf-contribution-rates-2027-what-employers-need-prepare",
+          "date": "13 September 2026"
+        }
+      ],
+      "audience": [
+        "Payroll Lead",
+        "C&B Manager",
+        "CFO",
+        "HR Manager"
+      ],
+      "tags": [
+        "CPF",
+        "Senior workers",
+        "Payroll",
+        "CPF Transition Offset",
+        "Deadline"
+      ],
+      "seoTitle": "Singapore CPF Rates 2027 for Workers Above 55 to 65",
+      "seoDescription": "Singapore CPF rates rise on 1 January 2027 for ages above 55 to 65. New employer and employee shares, the Transition Offset and a payroll checklist.",
+      "publishAt": "2026-12-26T18:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/singapore-cpf-contribution-rates-senior-workers-1-january-2027.jpg"
+    },
+    {
+      "slug": "malaysia-vacancy-reporting-myfuturejobs-section-45f-2-january-2027",
+      "title": "Malaysia: Employers Must Report Vacancies on MYFutureJobs From 2 January 2027, With Five Exemptions",
+      "category": "Labour Law",
+      "countries": [
+        "Malaysia"
+      ],
+      "articleType": "analysis",
+      "dek": "From 2 January 2027, Section 45F of Act 800 requires many Malaysian employers to report a vacancy to PERKESO before they hire. Manufacturers with fewer than 75 employees and other employers with fewer than 30 are exempt, but not when they recruit foreign workers.",
+      "summaryHtml": "<ul><li>Section 45F of the Employment Insurance System and Employment Services Act 2017 (Act 800) takes effect on 2 January 2027. Vacancies are reported by advertising them, free of charge, on the MYFutureJobs portal.</li><li>PERKESO's FAQ says a vacancy should be reported at least 14 working days before the hire is made.</li><li>On 18 December 2026 Human Resources Minister R. Ramanan listed five exempt categories, based on company size, occupation group, domestic work and contracts of up to three months.</li><li>Any vacancy meant for a foreign worker must be reported, whatever the size of the employer.</li><li>The minister described penalties as a last resort, after guidance and advice.</li></ul>",
+      "analysisHtml": "<h3>Two tests decide whether a post is covered</h3><p>The FAQ applies the rule in two steps. The first is size: 75 employees or more in manufacturing, 30 or more elsewhere. The count includes everyone under a contract of service, so local, foreign and contract staff all add up. A services company with 24 permanent and 8 contract employees would therefore pass the threshold. The second step is the job. Posts in groups 1 to 4 of the national occupation standard, MASCO, must be reported: managers, professionals, technicians and associate professionals, and clerical staff. Groups 5 to 9, from sales staff to machine operators, are generally outside the rule.</p><h3>An exception inside the exemption</h3><p>The minister's statement, as reported by Bernama, exempts groups 5 to 9 without qualification. The FAQ adds a condition that is easy to miss: a post in those groups must still be reported if it requires a diploma, a degree, a Malaysian Skills Certificate at Level 3 or an equivalent qualification. A maintenance or machine-operator job that asks for such a certificate may thus fall back into the rule. The wording of the job advertisement matters as much as the job title.</p><h3>Urgent hiring is not exempt, and internal moves are</h3><p>The FAQ gives no exemption for urgent replacements. The vacancy must still be reported before the hire, even if fewer than 14 working days remain. Promotions, internal transfers and secondments of existing staff do not need a report. When an internal search fails and the company turns to outside candidates, the report comes before the offer letter. Employee referrals of outside candidates count as external hiring. Employers stay free to use other channels and to choose any candidate.</p><h3>What is still unclear</h3><p>The FAQ refers to the fine in Section 45F(4) without giving the amount. The Rakyat Post reports maximum fines of RM1,000 for a first offence, RM3,000 for a second and RM5,000 after that, and names the amending law as Act A1796. We could not open the text of the Act or PERKESO's own website at the time of writing. The FAQ also does not say how the rule treats recruitment that began in 2026 and ends in an offer after 2 January. Employers with open searches have good reason to ask PERKESO.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>Count employees under a contract of service, including foreign and contract staff, and record the date and result. Companies near 30 or 75 should repeat the count as they grow.</li><li>Decide who owns reporting when an outside provider recruits. According to the FAQ, the duty to comply stays with the legal employer.</li></ol><h3>For Talent Leads</h3><ol><li>Check that the MYFutureJobs employer account works. Companies in a group with different employer codes need separate accounts.</li><li>Add a reporting step before the offer letter, and plan for 14 working days in the hiring calendar.</li><li>Mark each open post with its MASCO group and required qualification.</li><li>Set a reminder to update the filled status. The FAQ refers to seven working days after the post is filled.</li><li>Renew advertisements for long searches, because each one runs for no more than 30 days.</li></ol>",
+      "faqHtml": "<h3>Which employers are exempt from vacancy reporting in Malaysia?</h3><p>Manufacturers with fewer than 75 employees and other employers with fewer than 30 are exempt. Domestic workers, contracts of up to three months and most posts in MASCO groups 5 to 9 are also exempt. None of this applies when the vacancy is for a foreign worker.</p><h3>Must an employer hire a candidate from MYFutureJobs?</h3><p>No. The FAQ says the hiring decision stays with the employer, who may also advertise elsewhere.</p><h3>Do internal promotions have to be reported?</h3><p>No. Promotions, internal transfers and secondments of existing employees are not covered.</p>",
+      "dataFigure": "2 Jan 2027",
+      "dataLabel": "Start of mandatory vacancy reporting in Malaysia",
+      "dataSource": "PERKESO, Section 45F FAQ, December 2026",
+      "sources": [
+        {
+          "name": "PERKESO / MYFutureJobs",
+          "title": "Frequently Asked Questions on Section 45F, Act 800 (in Malay)",
+          "url": "https://myfuturejobs.gov.my/wp-content/uploads/2026/12/FAQ-SEKSYEN-45F-AKTA-800.pdf",
+          "date": "December 2026"
+        },
+        {
+          "name": "The Star (Bernama)",
+          "title": "Five categories exempted from reporting vacancies to PERKESO, says Ramanan",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/18/five-categories-exempted-from-reporting-vacancies-to-perkeso-says-ramanan",
+          "date": "18 December 2026"
+        },
+        {
+          "name": "The Rakyat Post",
+          "title": "Employers Must Notify Perkeso Before Hiring From January 2027",
+          "url": "https://www.therakyatpost.com/news/2026/11/24/employers-must-notify-perkeso-before-hiring-from-january-2027/",
+          "date": "24 November 2026"
+        }
+      ],
+      "audience": [
+        "HR Director",
+        "HR Manager",
+        "Talent Lead"
+      ],
+      "tags": [
+        "Section 45F",
+        "MYFutureJobs",
+        "PERKESO",
+        "Vacancies",
+        "Foreign workers",
+        "Deadline"
+      ],
+      "seoTitle": "Malaysia Vacancy Reporting: Section 45F From 2 Jan 2027",
+      "seoDescription": "Malaysia's Section 45F makes employers report vacancies on MYFutureJobs from 2 January 2027. Who is exempt, the 14-day step and what HR should prepare.",
+      "publishAt": "2026-12-26T17:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/malaysia-vacancy-reporting-myfuturejobs-section-45f-2-january-2027.jpg"
+    },
     {
       "slug": "singapore-ai-reduced-hiring-19-9-percent-3q-2026",
       "title": "Singapore: 19.9% of AI-Adopting Firms Report Reduced Hiring in 3Q 2026, Up From 8.5% in 1Q",

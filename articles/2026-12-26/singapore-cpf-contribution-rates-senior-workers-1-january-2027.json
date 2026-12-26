@@ -1,0 +1,81 @@
+{
+  "slug": "singapore-cpf-contribution-rates-senior-workers-1-january-2027",
+  "title": "Singapore: CPF Rates for Workers Aged Above 55 to 65 Rise by Up to 1.5 Points on 1 January 2027",
+  "category": "Pay & Benefits",
+  "countries": [
+    "Singapore"
+  ],
+  "articleType": "explainer",
+  "dek": "CPF contribution rates for employees aged above 55 to 65 go up for wages earned from 1 January 2027. Employers pay 0.5 percentage points more in both age bands, while employees aged above 55 to 60 will see the larger change in take-home pay.",
+  "summaryHtml": "<ul><li>For employees aged above 55 to 60, the total CPF rate goes from 34% to 35.5% of wages. For those above 60 to 65, it goes from 25% to 26%.</li><li>The employer share becomes 16.5% and 13% respectively. The employee share becomes 19% and 13%.</li><li>These full rates apply to monthly wages above S$750. Lower phased-in rates for wages above S$500 to S$750 rise in proportion.</li><li>Rates for employees aged 55 and below and above 65 do not change.</li><li>A CPF Transition Offset covers half of the increase in the employer rate for Singaporean and Permanent Resident workers in these bands.</li></ul>",
+  "analysisHtml": "<h3>The employee feels it more than the employer</h3><p>The employer increase is the same in both bands, 0.5 percentage points. The employee increase is not: one point for those above 55 to 60, and half a point for those above 60 to 65. Take a monthly wage of S$5,000, before the rounding rules. For an employee aged 58, the company pays about S$25 more and take-home pay falls by about S$50. For an employee aged 62, each side pays about S$25 more. The cost to the company is modest. The question HR is more likely to hear is why the January salary is lower.</p><h3>Where the money goes</h3><p>The CPF Board says the increase goes to the member's Retirement Account, up to the Full Retirement Sum. If that sum has already been set aside, it goes to the Ordinary Account. The employee therefore has less cash each month but more in CPF savings. A payslip note that explains only the deduction tells half of the story.</p><h3>The offset is half, and it is temporary support</h3><p>Half of a 0.5-point increase is 0.25 points of wages, or about S$12.50 a month in the S$5,000 example. The CPF Board calls it transitory. Advisory firm Vistra says it is paid automatically, without an application; the CPF Board page we read does not describe how or when it is paid. A cautious budget uses the full rate and treats the offset as separate income.</p><h3>One step in a longer change</h3><p>The CPF Board says the 2027 increase brings the band above 60 to 65 to its target rate. It does not say the same of the band above 55 to 60, so a further step there is possible, though we found no announced rate for a later year. The change also follows another for the same group of workers: according to Vistra, the retirement age rose to 64 and the re-employment age to 69 on 1 July 2026. Companies with many employees in their late fifties are likely to gain from planning the two together, since more people will be staying on at the new rates.</p>",
+  "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Confirm with the software provider that the 2027 rate tables are installed, and test one employee in each band, including one who earns between S$500 and S$750.</li><li>List employees who reach 55, 60 or 65 in the coming months, and check in the CPF Board's tables when each new rate starts to apply.</li><li>Check how wages earned in December but paid in January are handled. The CPF Board ties the new rates to wages earned from 1 January 2027.</li></ol><h3>For C&amp;B Managers and CFOs</h3><ol><li>Work out the yearly cost from the wages of staff in the two bands at 0.5 points, without the offset.</li></ol><h3>For HR Managers</h3><ol><li>Write to affected employees before the January payslip. State the old and new employee rates and say which CPF account receives the increase.</li></ol>",
+  "faqHtml": "<h3>What are the CPF contribution rates for senior workers in 2027?</h3><p>For monthly wages above S$750, the total is 35.5% for employees aged above 55 to 60 and 26% for those above 60 to 65. For those above 65 to 70 it stays at 16.5%, and above 70 at 12.5%.</p><h3>Do CPF rates change for employees aged 55 and below?</h3><p>No. The total stays at 37%: 17% from the employer and 20% from the employee.</p><h3>Do employers get support for the higher rates?</h3><p>Yes. The CPF Transition Offset equals half of the increase in the employer rate for Singaporean and Permanent Resident workers aged above 55 to 65.</p>",
+  "dataFigure": "35.5%",
+  "dataLabel": "Total CPF rate for ages above 55 to 60 from 1 January 2027",
+  "dataSource": "CPF Board, updated June 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "2026",
+        "value": 34,
+        "display": "34%"
+      },
+      {
+        "label": "2027",
+        "value": 35.5,
+        "display": "35.5%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CPF Board",
+      "title": "CPF Contribution Changes from 1 January 2027",
+      "url": "https://www.cpf.gov.sg/conrate2023",
+      "date": "Updated 9 June 2026"
+    },
+    {
+      "name": "CPF Board",
+      "title": "Will employers receive support for the increase in CPF contribution rates from 1 January 2027?",
+      "url": "https://www.cpf.gov.sg/service/article/will-employers-receive-support-for-the-increase-in-cpf-contribution-rates-from-1-january-2027",
+      "date": "Updated 4 March 2026"
+    },
+    {
+      "name": "CPF Board",
+      "title": "New CPF contribution rates for senior workers",
+      "url": "https://www.cpf.gov.sg/member/infohub/educational-resources/new-cpf-contribution-rates-for-senior-workers",
+      "date": "13 February 2026"
+    },
+    {
+      "name": "CPF Board",
+      "title": "What are the changes to the CPF contribution rates for senior workers that will take effect from 1 January 2027?",
+      "url": "https://www.cpf.gov.sg/service/article/what-are-the-changes-to-the-cpf-contribution-rates-for-senior-workers-that-will-take-effect-from-1-january-2027",
+      "date": "Updated 16 June 2026"
+    },
+    {
+      "name": "Vistra",
+      "title": "Singapore CPF Contribution Rates 2027: What Employers Need to Prepare For",
+      "url": "https://www.vistra.com/insights/singapore-cpf-contribution-rates-2027-what-employers-need-prepare",
+      "date": "13 September 2026"
+    }
+  ],
+  "audience": [
+    "Payroll Lead",
+    "C&B Manager",
+    "CFO",
+    "HR Manager"
+  ],
+  "tags": [
+    "CPF",
+    "Senior workers",
+    "Payroll",
+    "CPF Transition Offset",
+    "Deadline"
+  ],
+  "seoTitle": "Singapore CPF Rates 2027 for Workers Above 55 to 65",
+  "seoDescription": "Singapore CPF rates rise on 1 January 2027 for ages above 55 to 65. New employer and employee shares, the Transition Offset and a payroll checklist.",
+  "publishAt": "2026-12-26T18:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/singapore-cpf-contribution-rates-senior-workers-1-january-2027.jpg"
+}

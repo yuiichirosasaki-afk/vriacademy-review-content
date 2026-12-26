@@ -1,0 +1,79 @@
+{
+  "slug": "indonesia-maganghub-internship-142486-participants-2026",
+  "title": "Indonesia's MagangHub Internships Reach 142,486 Participants in 2026: What It Asks of Host Companies",
+  "category": "Training",
+  "countries": [
+    "Indonesia"
+  ],
+  "articleType": "analysis",
+  "dek": "Indonesia's national internship programme, MagangHub, placed 142,486 people with 13,654 host organisations in 2026, before a further intake planned for December. The figures suggest that the time of mentors, more than the number of places, decides what a host gets out of it.",
+  "summaryHtml": "<ul><li>Manpower Minister Yassierli gave the total in late November 2026: 46,160 participants in Batch 1, 40,962 in Batch 2 and 55,364 in Batch 3A.</li><li>Hosts are companies and government bodies. They supplied 50,493 mentors.</li><li>Batch 3B had a target of 14,000 participants and a planned start on 14 December 2026.</li><li>Participants receive a certificate, a portfolio, social security cover and an allowance equal to the minimum wage.</li><li>The ministry said in September that it uses AI to help verify hosts and participants, alongside checks by staff.</li></ul>",
+  "analysisHtml": "<h3>About ten interns per host, and three per mentor</h3><p>Divide the totals and the average host has just over ten participants, and each mentor just under three. Averages hide large differences, but they are a useful check for any one company. Three trainees are manageable for a mentor who has time set aside. They are a heavy load for a supervisor who has been given the title and no hours. Before asking for more places, a host can ask how many hours a week its mentors really have.</p><h3>The third intake was the largest</h3><p>Batch 3A had 55,364 participants, against 40,962 in Batch 2. According to the report by the Antara news agency, some participants found jobs, which left unused places, and Batch 3B was opened to fill them. That is an encouraging sign, though it is not a hiring rate. The sources we read do not say how many participants completed the programme or were hired by their host. A company should measure its own result and not assume one.</p><h3>Hosts are being checked more closely</h3><p>In September the ministry described the patterns its system looks for: linked companies registered under one operator, places that look too many for the size of the host, and unusual concentrations of interns. It also compares a participant's field of study with the placement. Final decisions stay with staff. The message for hosts is that a request for places should match the size of the team and the work on offer, with a learning plan that shows it. When registration for Batch 3 opened on 28 September, companies that had taken part before were given priority.</p><h3>What the announcements leave open</h3><p>The reports do not name the regulation behind the programme, say who pays the allowance or set out a schedule for 2027. The final number for Batch 3B was not available at the time of writing. An internship under the programme is also not the same as a probation period or a fixed-term contract, and companies should confirm the terms with the ministry before they plan staffing around it.</p>",
+  "actionHtml": "<h3>For L&amp;D Managers</h3><ol><li>Write a one-page plan for each placement: three skills to learn, the tasks that teach them, and the piece of work the participant can show at the end.</li><li>Limit the number of participants per mentor and put the mentoring hours in the calendar.</li></ol><h3>For HR Directors</h3><ol><li>Record completion, job offers and acceptances for every intake, so that the decision to take part again rests on your own figures.</li><li>Follow the ministry's channels for the 2027 schedule, and keep company and placement data consistent across group entities.</li></ol><h3>For Team Leads</h3><ol><li>Give the participant one real task in the first week, with a clear finish and a review.</li></ol>",
+  "faqHtml": "<h3>What is MagangHub?</h3><p>It is Indonesia's national internship programme, run by the Ministry of Manpower. Participants are placed with companies and government bodies and work with a mentor.</p><h3>How many people joined MagangHub in 2026?</h3><p>142,486 across Batches 1, 2 and 3A, according to the ministry. Batch 3B, with a target of 14,000, was planned to start on 14 December 2026.</p><h3>Do MagangHub participants receive pay?</h3><p>They receive an allowance described as equal to the minimum wage, and social security cover. The reports we read do not say who pays it.</p>",
+  "dataFigure": "142,486",
+  "dataLabel": "MagangHub participants in 2026, up to Batch 3A",
+  "dataSource": "Indonesia's Ministry of Manpower, November 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Batch 1",
+        "value": 46160,
+        "display": "46,160"
+      },
+      {
+        "label": "Batch 2",
+        "value": 40962,
+        "display": "40,962"
+      },
+      {
+        "label": "Batch 3A",
+        "value": 55364,
+        "display": "55,364"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Investortrust (Antara)",
+      "title": "MagangHub 2026 has 142,000 participants, ministry prepares Batch 3B (in Indonesian)",
+      "url": "https://investortrust.id/national/124000/maganghub-2026-diikuti-142-ribu-peserta-kemnaker-siapkan-batch-3b",
+      "date": "29 November 2026"
+    },
+    {
+      "name": "Ministry of Manpower (Kemnaker)",
+      "title": "Ministry uses AI to verify MagangHub hosts and participants (in Indonesian)",
+      "url": "https://kemnaker.go.id/news/detail/kemnaker-manfaatkan-ai-untuk-verifikasi-mitra-penyelenggara-dan-peserta-maganghub",
+      "date": "29 September 2026"
+    },
+    {
+      "name": "Ministry of Manpower (Kemnaker)",
+      "title": "Registration of MagangHub Batch 3 hosts opens on 28 September (in Indonesian)",
+      "url": "https://kemnaker.go.id/news/detail/pendaftaran-mitra-penyelenggara-maganghub-batch-3-dibuka-28-september",
+      "date": "27 September 2026"
+    },
+    {
+      "name": "Gebrak.id",
+      "title": "MagangHub Batch 3B selection results announced on 11 December 2026 (in Indonesian)",
+      "url": "https://www.gebrak.id/2026/12/hasil-seleksi-maganghub-batch-3b-diumumkan-11-desember-2026.html",
+      "date": "9 December 2026"
+    }
+  ],
+  "audience": [
+    "L&D Manager",
+    "HR Director",
+    "Team Lead"
+  ],
+  "tags": [
+    "MagangHub",
+    "Internships",
+    "Mentoring",
+    "Kemnaker",
+    "Graduates"
+  ],
+  "seoTitle": "Indonesia MagangHub 2026: 142,486 Interns, Host Duties",
+  "seoDescription": "Indonesia's MagangHub reached 142,486 participants in 2026. What the figures say about mentors, how hosts are checked and what HR should prepare.",
+  "publishAt": "2026-12-26T20:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/indonesia-maganghub-internship-142486-participants-2026.jpg"
+}

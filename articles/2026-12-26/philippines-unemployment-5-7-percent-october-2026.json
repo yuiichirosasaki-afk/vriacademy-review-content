@@ -1,0 +1,72 @@
+{
+  "slug": "philippines-unemployment-5-7-percent-october-2026",
+  "title": "Philippines: Unemployment Rises to 5.7% in October 2026 Even as 1.41 Million More People Have Jobs",
+  "category": "Hiring & Retention",
+  "countries": [
+    "Philippines"
+  ],
+  "articleType": "analysis",
+  "dek": "The Philippine jobless rate reached 5.7% in October 2026, up from 5.0% a year earlier. Employment also grew, but the number of people looking for work grew faster. For recruiters, the sector figures say more than the headline.",
+  "summaryHtml": "<ul><li>The Philippine Statistics Authority (PSA) counted 3.02 million unemployed people in October 2026, up from 2.86 million in September and 2.57 million in October 2025.</li><li>The labour force grew by 1.86 million in a year to 53.18 million, and employment by 1.41 million to 50.16 million.</li><li>Underemployment was 12.3%, or 6.15 million workers, compared with 12% a year earlier.</li><li>Accommodation and food services added 678,000 workers over the year. Manufacturing lost 219,000.</li></ul>",
+  "analysisHtml": "<h3>More jobs, and still more people without one</h3><p>The two halves of the headline do not contradict each other. Out of 1.86 million people who joined the labour force in a year, 1.41 million were absorbed into work and about 452,000 were not. The participation rate rose from 63.8% to 64.3%. A rising rate caused by new job seekers is different from one caused by mass job losses. For an employer it means a larger pool of candidates, many of them probably new or returning to the labour market.</p><h3>The month matters as well as the year</h3><p>Compared with September, the picture is weaker: employment slipped from 50.32 million to 50.16 million and the jobless rate rose from 5.4%. Compared with July, when it was 6%, the rate is lower. Monthly figures move with seasons, farm work and holiday hiring, so the comparison with October 2025 is the safer guide.</p><h3>Where candidates are likely to come from</h3><p>Hotels and restaurants, other services (650,000), transport and storage (277,000) and construction (192,000) all grew over the year. Farming and forestry lost 583,000 workers and manufacturing 219,000. Service employers are thus competing with one another for the same people, while former factory workers may be open to work in logistics, maintenance or quality roles. That is our reading. The survey counts jobs by sector and does not follow individuals from one to another.</p><h3>Young applicants face a harder market</h3><p>The employment rate for people aged 15 to 24 fell from 85.8% to 82.6%, and the share who were not in work, school or training rose from 13.4% to 13.6%. Entry-level vacancies are likely to draw more applications in early 2027. That raises the volume of screening, not necessarily the number of good matches. Underemployment points to another group: more than six million people have a job and want more hours or more work.</p><p>We could not open the PSA release itself. The figures here come from two news reports of it that agree with each other. They do not give pay levels or regional rates, which a hiring plan would also need.</p>",
+  "actionHtml": "<h3>For Talent Leads</h3><ol><li>Prepare for higher application volumes in entry-level roles: two or three clear screening questions, and a date by which every applicant receives an answer.</li><li>Review requirements such as previous experience in the same industry. Where they are not essential, removing them opens the search to people who are leaving manufacturing.</li><li>For part-time and shift roles, state the weekly hours in the advertisement. Hours matter to underemployed applicants.</li></ol><h3>For HR Directors</h3><ol><li>Do not read a higher jobless rate as lower turnover risk. In hotels, food services and transport, demand for staff grew over the year.</li><li>Check regional data before setting 2027 hiring targets for sites outside Metro Manila.</li></ol>",
+  "faqHtml": "<h3>What was the unemployment rate in the Philippines in October 2026?</h3><p>It was 5.7%, or 3.02 million people, according to the PSA. It was 5.4% in September 2026 and 5.0% in October 2025.</p><h3>Why did unemployment rise if employment grew?</h3><p>Because the labour force grew faster. About 1.86 million more people were in the labour force than a year earlier, and 1.41 million more were in work.</p><h3>Which sectors added the most jobs?</h3><p>Accommodation and food services added the most over the year, with 678,000, followed by other services with 650,000.</p>",
+  "dataFigure": "5.7%",
+  "dataLabel": "Philippine unemployment rate, October 2026",
+  "dataSource": "PSA, reported 9 December 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Oct 2025",
+        "value": 5.0,
+        "display": "5.0%"
+      },
+      {
+        "label": "Jul 2026",
+        "value": 6.0,
+        "display": "6.0%"
+      },
+      {
+        "label": "Sep 2026",
+        "value": 5.4,
+        "display": "5.4%"
+      },
+      {
+        "label": "Oct 2026",
+        "value": 5.7,
+        "display": "5.7%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "GMA News",
+      "title": "Jobless Filipinos rose to 3.02M in October 2026, unemployment rate at 5.7% —PSA",
+      "url": "https://www.gmanetwork.com/news/money/economy/1012075/jobless-filipinos-rose-to-3-02m-in-october-2026-unemployment-rate-at-5-7/story/",
+      "date": "9 December 2026"
+    },
+    {
+      "name": "Context.ph",
+      "title": "Philippine jobless rate rises as more workers seek jobs",
+      "url": "https://context.ph/2026/12/09/philippine-jobless-rate-rises-as-more-workers-seek-jobs/",
+      "date": "9 December 2026"
+    }
+  ],
+  "audience": [
+    "Talent Lead",
+    "HR Director",
+    "HR Business Partner"
+  ],
+  "tags": [
+    "Unemployment",
+    "Labour force",
+    "Recruitment",
+    "PSA",
+    "Underemployment"
+  ],
+  "seoTitle": "Philippines Unemployment Rate October 2026: 5.7%",
+  "seoDescription": "Philippines unemployment rose to 5.7% in October 2026 while jobs grew by 1.41 million. Sector shifts, youth figures and what they mean for hiring.",
+  "publishAt": "2026-12-26T19:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-unemployment-5-7-percent-october-2026.jpg"
+}
