@@ -9,7 +9,7 @@ The build specification and the design mock are kept outside this repository. Re
 - [x] 2b. Yuiichiro saw the 18 titles and said yes to a public repository without the specification and the mock (24 December 2026)
 - [x] 3. Wix build, saved as a draft and not published: 2 collections, 4 pages, code files, `jobs.config`, one line in `masterPage.js` (24 December 2026)
 - [x] 4. Launch: published 24 December 2026, about 14:26 JST, with Yuiichiro's yes
-- [x] 5. Hand-over: schedule prompts in `ops/SCHEDULES.md` (only the index requests are scheduled), final report given on 24 December 2026.
+- [x] 5. Hand-over: schedule prompts in `ops/SCHEDULES.md` (the articles and the index requests are scheduled, the events run is not), final report given on 24 December 2026.
 - [ ] 6. Press releases, only with an RSS URL (D7)
 
 ## Defaults

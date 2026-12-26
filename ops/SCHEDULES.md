@@ -1,6 +1,6 @@
 # Scheduled runs
 
-The index requests are set up since 24 December 2026 as the scheduled task `vriacademy-review-index-requests` on Yuiichiro's Mac (every day, about 16:40 Japan time). The other two are not set up yet: Yuiichiro decides who sets them up and when. Each run works in a clone of this repository.
+The index requests are set up since 24 December 2026 as the scheduled task `vriacademy-review-index-requests` on Yuiichiro's Mac (every day, about 16:40 Japan time). The articles run is set up since 26 December 2026 as `vriacademy-review-daily-articles` on the same Mac (Monday to Friday, about 05:10 Japan time; first run on 28 December 2026). The events run is not set up: Yuiichiro left it out for now. Each run works in a clone of this repository.
 
 | Run | When | Prompt |
 |---|---|---|
