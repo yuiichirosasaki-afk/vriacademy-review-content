@@ -1,0 +1,29 @@
+{
+  "slug": "learning-goals-you-can-check-five-line-training-brief",
+  "title": "Learning Goals You Can Check: A Five-Line Brief to Write Before Any Training",
+  "category": "Training",
+  "countries": [],
+  "articleType": "guide",
+  "sources": [],
+  "dek": "Many training requests name a topic but not a result. This guide shows how to turn a topic into a goal that a manager can observe at work, using a brief of five lines that takes about 20 minutes to write.",
+  "summaryHtml": "<ul><li>Turn a topic such as communication into an action someone can see.</li><li>Write a five-line brief together with the manager who made the request.</li><li>Decide how to check the result before the training starts.</li><li>Recognise requests that training cannot solve.</li></ul>",
+  "analysisHtml": "<h3>1. Start from the last time it went wrong</h3><p>A request often arrives as one line: “My team needs communication training.” Do not start with the topic. Ask the manager for the most recent case: “When did this last cause a problem? What happened, and what should have happened?” The answer is usually narrow. Example: “Two people sent the client different delivery dates, because nobody confirmed the change in writing.” That is already closer to a goal than the word communication.</p><p>Ask for two or three cases, not one. If all of them point to the same missing action, you have found your subject. If they have nothing in common, there may be several small problems, and one course will not cover them.</p><h3>2. Use a verb you can see</h3><p>Words such as understand, know and be aware of describe the inside of a person's head. Nobody can check them. Replace them with something a manager could watch or read:</p><ul><li>Weak: “Understand the importance of reporting.” Better: “Sends a written update by 4 p.m. on the day a deadline changes.”</li><li>Weak: “Improve presentation skills.” Better: “Opens a five-minute update with the decision needed.”</li><li>Weak: “Know the new leave rules.” Better: “Answers the ten most common leave questions without calling head office.”</li></ul><p>A simple test: could two managers look at the same person and agree on whether it was done? If not, the goal is still too vague.</p><h3>3. Write the five lines</h3><p>Keep the brief to five lines, so that people read it:</p><ul><li><strong>Who:</strong> the group and its size. “Eight team leads in customer service.”</li><li><strong>Now:</strong> what happens today. “Problems reach the manager after the client has complained.”</li><li><strong>After:</strong> the action you want to see. “Reports a delay to the manager within one hour, with a proposed next step.”</li><li><strong>Check:</strong> how and when you will look. “Manager reviews all delays in the sixth week after the training.”</li><li><strong>Support:</strong> what the workplace must change. “A shared channel for delays; managers reply the same day.”</li></ul><p>Write it with the requesting manager, not for them. The line about support is the one most often left empty, and it is the one that decides whether people can use what they learned.</p><h3>4. Ask whether training is the answer</h3><p>Look at the brief again and ask: “If we offered these people a reward to do this tomorrow, could they?” If yes, they already have the skill. Something else is in the way: time, a tool, an unclear rule or a manager who reacts badly to bad news. A course will not remove that. Fix the obstacle first, and tell the manager openly why you are not booking a training.</p><h3>5. Use the brief three times</h3><p>Before the training, send it to the trainer, internal or external, and ask which exercise practises line three. During the training, show it to the participants, so that they know what will be expected of them. After it, take out the line about checking and do exactly what it says. A brief that is written once and then filed has no effect.</p>",
+  "actionHtml": "<h3>For L&amp;D and HR managers</h3><ol><li>Take one training request that is waiting and ask the manager for two recent cases.</li><li>Write the five lines together in 20 minutes.</li><li>Remove every understand, know and be aware of.</li></ol><h3>For team leads</h3><ol><li>Before you ask for a training, write down what you would see people do differently afterwards.</li><li>Name one thing you will change yourself to support it.</li></ol>",
+  "faqHtml": "<h3>What is a good example of a learning goal at work?</h3><p>One that names an action, a situation and a standard, for example: “Reports a delay to the manager within one hour, with a proposed next step.”</p><h3>How many goals should one training have?</h3><p>For a half-day session, one to three. With more, there is little time to practise any of them.</p><h3>Do online courses need a brief too?</h3><p>Yes. It is even more useful there, because nobody in the room can adjust the content to the group.</p>",
+  "audience": [
+    "L&D Manager",
+    "HR Manager",
+    "Team Lead"
+  ],
+  "tags": [
+    "Learning goals",
+    "Training brief",
+    "Training plan",
+    "Templates"
+  ],
+  "seoTitle": "Learning Goals You Can Check: A Five-Line Training Brief",
+  "seoDescription": "How to turn a training topic into a goal you can observe at work: better verbs, a five-line brief, and a test for whether training is the answer.",
+  "publishAt": "2026-12-25T11:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/learning-goals-you-can-check-five-line-training-brief.png"
+}

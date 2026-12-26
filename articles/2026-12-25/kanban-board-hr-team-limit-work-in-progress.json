@@ -1,0 +1,29 @@
+{
+  "slug": "kanban-board-hr-team-limit-work-in-progress",
+  "title": "A Kanban Board for a Small HR Team: Finish More by Starting Less",
+  "category": "Japanese Work Methods",
+  "countries": [],
+  "articleType": "guide",
+  "sources": [],
+  "dek": "Kanban makes work visible and limits how much is open at the same time. This guide shows a small HR or office team how to set up a board in one hour, choose a limit and run it with a ten-minute meeting.",
+  "summaryHtml": "<ul><li>Put all open work of the team on one board with four columns.</li><li>Set a limit for tasks in progress and hold to it.</li><li>Run a ten-minute board meeting that starts from the finished side.</li><li>Use old cards to see where work gets stuck.</li></ul>",
+  "analysisHtml": "<h3>1. Understand the idea first</h3><p>Kanban is a Japanese word for a sign or signboard. In factories, a card signals that the next step is ready for more parts, so nothing is made before it is needed. In an office, the material is requests, documents and decisions, and it is invisible. A team of four can have 40 things open without anyone noticing. The board makes them visible, and the limit stops new work from entering before old work leaves.</p><p>The limit is the point. A board without one is only a list with columns.</p><h3>2. Build the board in one hour</h3><p>Use a wall and paper cards, or any shared tool. Four columns are enough:</p><ul><li><strong>Requested:</strong> agreed, but not started.</li><li><strong>In progress:</strong> someone is working on it now.</li><li><strong>Waiting:</strong> stopped until another person answers.</li><li><strong>Done:</strong> finished in the last two weeks.</li></ul><p>Ask everyone to write one card for each open task. A card needs four things: the result, the owner, the date it was started and the date it is needed. Example: “Offer letter for the accounts role, sent. Owner: Ana. Started 11 January. Needed 15 January.” Write the result, not the activity. “Recruitment” can stay on a board for a year; “offer letter sent” can be finished.</p><p>Leave out tasks of less than 15 minutes. If the board is full of small things, nobody will read it.</p><h3>3. Choose a limit</h3><p>Start with two cards per person in the In progress column. A team of four has a limit of eight. Write the number at the top of the column. When it is full, nobody starts a new card. They have two choices: finish one of their own, or help a colleague finish one.</p><p>This feels wrong in the first week, because a free person appears to be waiting. Explain the reason beforehand: “If ten tasks are half finished, nobody has received anything. If five are finished, five people have.” Urgent work can still come in, but then a card must go back to Requested, and the person who asked for the urgent task should see which one.</p><h3>4. Meet at the board for ten minutes</h3><p>Two or three times a week is enough for an office team. Start on the right, next to Done, and move left. The question is not “What are you doing?” but “What does this card need in order to be finished?” Spend most of the time on Waiting. For each card there, name one person who will chase the answer, and by when. Do not solve problems in the meeting. Two people stay behind afterwards and do that.</p><h3>5. Look at the old cards once a month</h3><p>Pick the five cards that took longest and look at where they stood. If most of them were stuck in Waiting for the same approval, no amount of effort by the team will help, and the approval step is what needs to change. Bring the cards to the person who approves: “These five waited eight days on average. Could you approve offers under this level on the same day?” Then change the limit if necessary. If people are often idle, raise it by one. If cards grow old in progress, lower it by one.</p>",
+  "actionHtml": "<h3>For HR team leads</h3><ol><li>Book one hour, and ask each person to write cards for everything that is open.</li><li>Set the limit at two cards per person and keep it for three weeks before you change it.</li><li>Put sensitive cases on the board only as a neutral code, without names or details.</li></ol><h3>For team members</h3><ol><li>Before you start something new, ask whether you can finish something first.</li><li>Move your own cards on the day something changes.</li></ol>",
+  "faqHtml": "<h3>What is a work-in-progress limit?</h3><p>The highest number of tasks a team allows itself to have open at the same time. When it is reached, a task must be finished before the next one starts.</p><h3>Is a kanban board the same as a to-do list?</h3><p>No. A to-do list shows what one person plans to do. A kanban board shows the state of all the team's work and limits how much is open.</p><h3>Can confidential HR work go on a board?</h3><p>Only in a neutral form, such as a case number. Disciplinary, health and pay matters should not be recognisable to people who have no right to see them.</p>",
+  "audience": [
+    "HR Manager",
+    "Team Lead",
+    "Office Manager"
+  ],
+  "tags": [
+    "Kanban",
+    "Work in progress",
+    "Visual management",
+    "Team meetings"
+  ],
+  "seoTitle": "Kanban Board for HR Teams: How to Set a Work Limit",
+  "seoDescription": "Set up a kanban board for a small HR or office team in one hour: four columns, a work-in-progress limit and a ten-minute board meeting.",
+  "publishAt": "2026-12-25T13:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/kanban-board-hr-team-limit-work-in-progress.png"
+}

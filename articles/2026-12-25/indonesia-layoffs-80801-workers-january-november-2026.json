@@ -1,0 +1,89 @@
+{
+  "slug": "indonesia-layoffs-80801-workers-january-november-2026",
+  "title": "Indonesia Records 80,801 Layoffs in January to November 2026, and Recent Months Are Still Incomplete",
+  "category": "Hiring & Retention",
+  "countries": [
+    "Indonesia"
+  ],
+  "articleType": "analysis",
+  "dek": "Ministry of Manpower data show 80,801 workers reported a layoff in the first 11 months of 2026, with West Java the hardest hit. The monthly line falls sharply after August, but the ministry itself marks those months as very provisional.",
+  "summaryHtml": "<ul><li>80,801 workers reported a layoff from January to November 2026, according to Ministry of Manpower (Kemnaker) data reported on 7 December 2026.</li><li>West Java had the most with 16,764, or about 20.75%, followed by Banten (10,197), Central Java (7,760), East Java (7,054) and Jakarta (6,226).</li><li>June was the highest month with 10,635 and August followed with 10,322. October shows 4,499 and November 460.</li><li>Data for January to June are provisional, and data for July to November are very provisional.</li></ul>",
+  "analysisHtml": "<h3>The fall after August may not be a recovery</h3><p>Read quickly, the series says that layoffs dropped by more than half between August and October. The method suggests caution. The count comes from the Job Loss Security programme (JKP) of BPJS Ketenagakerjaan and includes workers who reported a layoff. People report weeks or months after the event, so the latest months are always the emptiest. A figure of 460 for November says more about reporting time than about the labour market. The months to compare are the older ones, and even those are still marked provisional.</p><h3>Five provinces, six in ten layoffs</h3><p>The five provinces at the top add up to 48,001 workers, or 59.4% of the total. They are also home to much of the country's industry and population, so a high number does not by itself mean a high risk. One detail matters for anyone who uses the table to look for candidates: the data are sorted by the worker's home province, not by the location of the employer. A person counted in Central Java may have lost a job in Banten.</p><h3>Who is not in the number</h3><p>The programme's data leave out people who resigned, retired, became totally and permanently disabled or died, IDN Times reports. Workers who are not registered, or who have not reported, are also likely to be missing. The trade union confederation KSPI uses reports from its own network and counted about 88,900 layoffs from 1 January to 7 December 2026, according to an article on Suara's Yoursay page. The two totals cover different periods and use different methods, so the gap between them is not an error in either.</p><h3>What it means for hiring</h3><p>More experienced people are likely to be on the market in the western part of Java than a year-end hiring plan assumes. At the same time, the news affects those who still have a job. Employees who read about layoffs in their own industry tend to ask about their own position, and silence from the company is easily taken as an answer. The reports do not break the ministry's figures down by sector, so claims about which industry is worst hit cannot be checked against them.</p>",
+  "actionHtml": "<h3>For HR Directors</h3><ol><li>Use the January to June figures when you describe the trend to management, and say that they are provisional.</li><li>If restructuring is being discussed, bring in legal advice early: the rules on termination changed with Law No. 27 of 2026.</li></ol><h3>For Talent Leads</h3><ol><li>For open roles in West Java and Banten, contact local labour offices and job fairs, which can reach people who have recently lost a job.</li><li>Do not treat a layoff in a CV as a weakness. Ask what the person did in the role.</li></ol><h3>For Line Managers</h3><ol><li>Agree with HR on what you can say about the company's situation, and answer questions from your team in the same words.</li></ol>",
+  "faqHtml": "<h3>How many workers were laid off in Indonesia in 2026?</h3><p>80,801 reported a layoff from January to November 2026, according to Kemnaker data. The figure is provisional and December is not included.</p><h3>Which province had the most layoffs?</h3><p>West Java, with 16,764 workers, counted by the worker's home province.</p><h3>Why do KSPI and the ministry give different totals?</h3><p>KSPI's figure of about 88,900 runs to 7 December and is based on union reports. The ministry counts workers who reported to the JKP programme up to the end of November.</p>",
+  "dataFigure": "80,801",
+  "dataLabel": "workers reported a layoff, January to November 2026",
+  "dataSource": "Ministry of Manpower data, reported by Kontan, 7 December 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Jun 2026",
+        "value": 10635,
+        "display": "10,635"
+      },
+      {
+        "label": "Jul 2026",
+        "value": 9070,
+        "display": "9,070"
+      },
+      {
+        "label": "Aug 2026",
+        "value": 10322,
+        "display": "10,322"
+      },
+      {
+        "label": "Sep 2026",
+        "value": 6331,
+        "display": "6,331"
+      },
+      {
+        "label": "Oct 2026",
+        "value": 4499,
+        "display": "4,499"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Kemenaker: Jumlah PHK Capai 80.801 Orang di 2026",
+      "url": "https://nasional.kontan.co.id/news/kemenaker-jumlah-phk-capai-80801-orang-di-2026",
+      "date": "7 December 2026"
+    },
+    {
+      "name": "Monitor Indonesia",
+      "title": "80.801 Orang Kena PHK hingga November 2026, Jawa Barat Terbanyak",
+      "url": "https://monitorindonesia.com/ekonomi/read/2026/12/640008/80801-orang-kena-phk-hingga-november-2026-jawa-barat-terbanyak",
+      "date": "7 December 2026"
+    },
+    {
+      "name": "IDN Times",
+      "title": "Kaleidoskop 2026: Dari Subsidi Gaji hingga Badai PHK",
+      "url": "https://www.idntimes.com/business/economy/kaleidoskop-2026-dari-subsidi-gaji-hingga-badai-phk-00-9rgjk-9dbkrb",
+      "date": "24 December 2026"
+    },
+    {
+      "name": "Suara (Yoursay)",
+      "title": "Membaca Dua Angka PHK 2026 Versi Kemnaker dan KSPI",
+      "url": "https://yoursay.suara.com/news/2026/12/23/123613/jawa-barat-dan-banten-paling-terdampak-membaca-dua-angka-phk-2026-versi-kemnaker-dan-kspi",
+      "date": "23 December 2026"
+    }
+  ],
+  "audience": [
+    "HR Director",
+    "Talent Lead",
+    "HR Business Partner"
+  ],
+  "tags": [
+    "Layoffs",
+    "PHK",
+    "Kemnaker",
+    "JKP",
+    "West Java"
+  ],
+  "seoTitle": "Indonesia Layoffs 2026: 80,801 Workers to November",
+  "seoDescription": "Indonesia recorded 80,801 layoffs in January to November 2026. Which provinces lead, why recent months are incomplete, and what HR can use.",
+  "publishAt": "2026-12-25T10:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/indonesia-layoffs-80801-workers-january-november-2026.png"
+}

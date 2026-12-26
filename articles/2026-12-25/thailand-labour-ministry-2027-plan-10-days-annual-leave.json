@@ -1,0 +1,74 @@
+{
+  "slug": "thailand-labour-ministry-2027-plan-10-days-annual-leave",
+  "title": "Thailand Plans 10 Days of Annual Leave and Higher Severance: What the 2027 Labour Proposals Say",
+  "category": "Labour Law",
+  "countries": [
+    "Thailand"
+  ],
+  "articleType": "analysis",
+  "dek": "Thailand's Ministry of Labour set out its 2027 plans on 24 December 2026, including two draft laws on leave and severance. Nothing in the package is in force yet, but it shows employers which policies are likely to need a review.",
+  "summaryHtml": "<ul><li>Labour Minister Julapun Amornvivat presented the plans on 24 December 2026. The ministry is preparing to submit two draft Labour Protection Act bills to the Cabinet.</li><li>The first draft would raise paid annual leave from 6 to 10 days and add 12 days a year of family-care leave at 50% of wages, as well as menstrual leave.</li><li>The second would set severance at 350 days' wages for employees with 15 to under 20 years of service, and 400 days for 20 years or more.</li><li>Separately, the ministry plans to ask employers to pay older workers and students THB55 an hour, up from THB45 and THB40.</li></ul>",
+  "analysisHtml": "<h3>Three kinds of measure, three levels of certainty</h3><p>The announcement mixes items that work very differently. The leave and severance changes need new legislation. The hourly rate of THB55 is planned as a request for cooperation, so an employer that does not follow it would not be breaking a new rule. The minimum wage is a third track: The Standard and Siam Rath report that a new wage committee has been appointed and is expected to meet early in 2027, with no figure announced. A company that puts all three into one budget line as if they were settled would be guessing.</p><h3>How far the leave draft has come</h3><p>The ministry already held a first round of public hearings on a draft with annual, menstrual and family-care leave from 14 September to 14 October 2026, according to The Thaiger. In November it was preparing a second round before going to the Cabinet, and the results of the first had not been published. After the Cabinet, Siam Rath notes, the bills go to Parliament. None of the reports gives a date for any of these steps. Text can change at each one, so the day counts are best read as the ministry's position in December 2026.</p><h3>What the reports do not say</h3><p>The current law gives at least six working days of paid annual leave after one year of continuous service. The reports do not say whether the same one-year condition would apply to the ten days. For menstrual leave, The Standard says the number of days and the pay would follow agreement between employer and employee, which leaves the main cost question open. No report describes how leave above the legal minimum that a company already grants would be counted.</p><h3>Who would feel it most</h3><p>Companies that already give ten days or more would mainly need to check their wording. The likely effect is larger where the legal minimum is the actual policy and shifts must be covered, such as in factories, shops and hotels. Four extra days for 100 employees are 400 working days a year to cover. For severance, the group to look at is employees who will soon pass 15 years of service.</p>",
+  "actionHtml": "<h3>For HR Directors</h3><ol><li>List the company's present annual leave by length of service and mark every group below ten days.</li><li>Count employees with 15 to under 20 years of service, and compare the proposed 350 days with the severance table the company uses now.</li><li>Follow the second round of hearings if the company or its industry association wants to comment.</li></ol><h3>For Payroll and C&amp;B Leads</h3><ol><li>Prepare a cost estimate for ten days of annual leave, and keep it outside the approved budget until a law is passed.</li><li>If the company employs students or older workers by the hour, compare present rates with THB55 and decide who would approve a change.</li></ol>",
+  "faqHtml": "<h3>Is 10 days of annual leave now the law in Thailand?</h3><p>No. As of 24 December 2026 it is a proposal in a draft law that the ministry is preparing to submit to the Cabinet. The present minimum is six working days after one year of service.</p><h3>Is the THB55 hourly rate mandatory?</h3><p>It is described as a request for cooperation from employers for older workers and students, not as a legal minimum.</p><h3>When will the changes take effect?</h3><p>No effective date has been announced for the leave or severance proposals.</p>",
+  "dataFigure": "6 → 10 days",
+  "dataLabel": "proposed rise in minimum paid annual leave in Thailand",
+  "dataSource": "Ministry of Labour plan, reported by The Standard, 24 December 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Current",
+        "value": 6,
+        "display": "6 days"
+      },
+      {
+        "label": "Proposed",
+        "value": 10,
+        "display": "10 days"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Standard",
+      "title": "Julapun unveils 2027 labour rights plan: annual leave to 10 days, menstrual leave (in Thai)",
+      "url": "https://thestandard.co/julapun-labor-rights-plan-2027/",
+      "date": "24 December 2026"
+    },
+    {
+      "name": "Siam Rath",
+      "title": "Julapun opens four plans to upgrade labour, wage committee to discuss pay (in Thai)",
+      "url": "https://siamrath.co.th/quality-of-life/343773",
+      "date": "24 December 2026"
+    },
+    {
+      "name": "The Thaiger",
+      "title": "Thai Labour Ministry outlines improved labour welfare for 2027",
+      "url": "https://thethaiger.com/news/national/thai-labour-ministry-outlines-improved-labour-welfare-for-2027",
+      "date": "24 December 2026"
+    },
+    {
+      "name": "The Thaiger",
+      "title": "Foreign employees in Thailand could gain menstrual, family leave under draft labour law",
+      "url": "https://thethaiger.com/news/national/thailand-draft-labour-law-adds-menstrual-family-leave",
+      "date": "9 November 2026"
+    }
+  ],
+  "audience": [
+    "HR Director",
+    "C&B Lead",
+    "Payroll Lead"
+  ],
+  "tags": [
+    "Annual leave",
+    "Severance",
+    "Draft law",
+    "Ministry of Labour",
+    "Hourly wage"
+  ],
+  "seoTitle": "Thailand 2027 Labour Plan: 10 Days' Annual Leave Proposed",
+  "seoDescription": "Thailand's labour ministry proposes 10 days of annual leave, family-care leave and higher severance. What is planned, and what is not yet law.",
+  "publishAt": "2026-12-25T07:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-labour-ministry-2027-plan-10-days-annual-leave.png"
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:56:26+08:00",
+  "generatedAt": "2026-12-26T15:58:26+08:00",
   "site": "VRIAcademy Review",
   "articles": [
     {
@@ -385,6 +385,323 @@
       "publishAt": "2026-12-26T17:00:00+08:00",
       "language": "en",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/malaysia-vacancy-reporting-myfuturejobs-section-45f-2-january-2027.jpg"
+    },
+    {
+      "slug": "how-to-explain-a-pay-change-script-january-payslip",
+      "title": "How to Explain a Pay Change: A Five-Minute Script for the January Payslip",
+      "category": "Managers",
+      "countries": [],
+      "articleType": "guide",
+      "sources": [],
+      "dek": "New wage rates, contributions and deductions often appear on a payslip before anyone has explained them. This guide gives managers and HR a short script, a one-page note and answers to the questions that are difficult.",
+      "summaryHtml": "<ul><li>Tell people before the payslip arrives, not after.</li><li>Explain one changed line at a time, with an example in money.</li><li>Separate what the law changed from what the company decided.</li><li>Know which questions to pass on to payroll.</li></ul>",
+      "analysisHtml": "<h3>1. Find out what will look different</h3><p>Ask payroll for a sample payslip before and after the change, and put them side by side. Mark every line that moves. Then sort the lines into three groups: changed by law, changed by the company, and changed because of the person's own situation, such as an age band or a new allowance. People accept a change more easily when they know who decided it, and they lose trust quickly if a company decision is presented as a legal one.</p><p>Look at the final amount too. If gross pay goes up and net pay goes down, that is the first thing people will notice, so it must be the first thing you explain.</p><h3>2. Write one page, not five</h3><p>Send a short note at least one week before payday. Four headings are enough:</p><ul><li><strong>What changes:</strong> “From the January payslip, the contribution line rises.”</li><li><strong>Who is affected:</strong> “Employees in group B. Nothing changes for others.”</li><li><strong>An example:</strong> “On a salary of 1,000, the deduction goes from 50 to 55. You receive 5 less.”</li><li><strong>Who to ask:</strong> a name, a channel and the hours.</li></ul><p>Use round numbers in the example and say that it is an example. Do not send the text of a regulation without an explanation. Add the official link at the bottom for those who want to read it.</p><h3>3. Use the five-minute script</h3><p>Managers should say it aloud, even if everybody has received the note. A team meeting works for a change that affects everyone in the same way. For anything that depends on the person, talk one to one. A script:</p><ul><li>“Your January payslip will look different in one line. I would like to show you before it arrives.”</li><li>“This line goes from here to here. The reason is a change in the rules, not a decision about you.”</li><li>“For you, that means about this much less, or more, each month.”</li><li>“What questions do you have? If I do not know the answer, I will tell you by Thursday.”</li></ul><p>Then stop talking. Most people need a moment to compare the number with their own budget.</p><h3>4. Prepare for the difficult questions</h3><p>“Why did my colleague get more?” Do not discuss another person's pay. Say: “I cannot talk about someone else's pay. I can explain how yours is set.” Then do so.</p><p>“The minimum has gone up. Why has my pay not changed?” This one is fair, and it often comes from experienced people whose pay is now close to the new minimum. Do not improvise. Say: “That is a reasonable point. I will take it to HR and come back to you on Friday.” Then really come back, even if the answer is no.</p><p>“Is this legal?” Give the name of the rule and the official link, and pass the question to payroll or HR. A manager should not give a legal opinion.</p><h3>5. Collect the questions</h3><p>In the week after payday, ask every manager for the three questions they heard most. If ten people asked the same thing, the note was unclear on that point. Correct it and send it again to everyone. The list is also useful in the next year, when the next change comes.</p>",
+      "actionHtml": "<h3>For HR and payroll leads</h3><ol><li>Prepare a before-and-after sample payslip and mark each line as law, company or personal.</li><li>Send the one-page note at least a week before payday.</li><li>Give managers the script and one contact in payroll.</li></ol><h3>For team leads</h3><ol><li>Read your own payslip first and explain it to a colleague as practice.</li><li>Note every question you could not answer, with the date you promised to reply.</li></ol>",
+      "faqHtml": "<h3>When should a company tell employees about a payroll change?</h3><p>Before the payslip arrives; one week is a practical minimum. Some changes need written notice or consent, depending on the country and the contract, so check this first.</p><h3>Who should explain it, HR or the manager?</h3><p>Both. HR writes the note and checks the figures. The manager explains it to the team and passes on questions.</p><h3>What if the payslip turns out to be wrong?</h3><p>Say so quickly, give the correct amount and the date of the correction, and tell everyone affected by the same mistake, not only the person who noticed it.</p>",
+      "audience": [
+        "Team Lead",
+        "HR Manager",
+        "Payroll Lead"
+      ],
+      "tags": [
+        "Pay communication",
+        "Payslip",
+        "New managers",
+        "Templates"
+      ],
+      "seoTitle": "How to Explain a Pay Change: Script and One-Page Note",
+      "seoDescription": "Explain payslip changes before people see them: a five-minute script for managers, a one-page note and answers to difficult pay questions.",
+      "publishAt": "2026-12-25T14:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/how-to-explain-a-pay-change-script-january-payslip.png"
+    },
+    {
+      "slug": "kanban-board-hr-team-limit-work-in-progress",
+      "title": "A Kanban Board for a Small HR Team: Finish More by Starting Less",
+      "category": "Japanese Work Methods",
+      "countries": [],
+      "articleType": "guide",
+      "sources": [],
+      "dek": "Kanban makes work visible and limits how much is open at the same time. This guide shows a small HR or office team how to set up a board in one hour, choose a limit and run it with a ten-minute meeting.",
+      "summaryHtml": "<ul><li>Put all open work of the team on one board with four columns.</li><li>Set a limit for tasks in progress and hold to it.</li><li>Run a ten-minute board meeting that starts from the finished side.</li><li>Use old cards to see where work gets stuck.</li></ul>",
+      "analysisHtml": "<h3>1. Understand the idea first</h3><p>Kanban is a Japanese word for a sign or signboard. In factories, a card signals that the next step is ready for more parts, so nothing is made before it is needed. In an office, the material is requests, documents and decisions, and it is invisible. A team of four can have 40 things open without anyone noticing. The board makes them visible, and the limit stops new work from entering before old work leaves.</p><p>The limit is the point. A board without one is only a list with columns.</p><h3>2. Build the board in one hour</h3><p>Use a wall and paper cards, or any shared tool. Four columns are enough:</p><ul><li><strong>Requested:</strong> agreed, but not started.</li><li><strong>In progress:</strong> someone is working on it now.</li><li><strong>Waiting:</strong> stopped until another person answers.</li><li><strong>Done:</strong> finished in the last two weeks.</li></ul><p>Ask everyone to write one card for each open task. A card needs four things: the result, the owner, the date it was started and the date it is needed. Example: “Offer letter for the accounts role, sent. Owner: Ana. Started 11 January. Needed 15 January.” Write the result, not the activity. “Recruitment” can stay on a board for a year; “offer letter sent” can be finished.</p><p>Leave out tasks of less than 15 minutes. If the board is full of small things, nobody will read it.</p><h3>3. Choose a limit</h3><p>Start with two cards per person in the In progress column. A team of four has a limit of eight. Write the number at the top of the column. When it is full, nobody starts a new card. They have two choices: finish one of their own, or help a colleague finish one.</p><p>This feels wrong in the first week, because a free person appears to be waiting. Explain the reason beforehand: “If ten tasks are half finished, nobody has received anything. If five are finished, five people have.” Urgent work can still come in, but then a card must go back to Requested, and the person who asked for the urgent task should see which one.</p><h3>4. Meet at the board for ten minutes</h3><p>Two or three times a week is enough for an office team. Start on the right, next to Done, and move left. The question is not “What are you doing?” but “What does this card need in order to be finished?” Spend most of the time on Waiting. For each card there, name one person who will chase the answer, and by when. Do not solve problems in the meeting. Two people stay behind afterwards and do that.</p><h3>5. Look at the old cards once a month</h3><p>Pick the five cards that took longest and look at where they stood. If most of them were stuck in Waiting for the same approval, no amount of effort by the team will help, and the approval step is what needs to change. Bring the cards to the person who approves: “These five waited eight days on average. Could you approve offers under this level on the same day?” Then change the limit if necessary. If people are often idle, raise it by one. If cards grow old in progress, lower it by one.</p>",
+      "actionHtml": "<h3>For HR team leads</h3><ol><li>Book one hour, and ask each person to write cards for everything that is open.</li><li>Set the limit at two cards per person and keep it for three weeks before you change it.</li><li>Put sensitive cases on the board only as a neutral code, without names or details.</li></ol><h3>For team members</h3><ol><li>Before you start something new, ask whether you can finish something first.</li><li>Move your own cards on the day something changes.</li></ol>",
+      "faqHtml": "<h3>What is a work-in-progress limit?</h3><p>The highest number of tasks a team allows itself to have open at the same time. When it is reached, a task must be finished before the next one starts.</p><h3>Is a kanban board the same as a to-do list?</h3><p>No. A to-do list shows what one person plans to do. A kanban board shows the state of all the team's work and limits how much is open.</p><h3>Can confidential HR work go on a board?</h3><p>Only in a neutral form, such as a case number. Disciplinary, health and pay matters should not be recognisable to people who have no right to see them.</p>",
+      "audience": [
+        "HR Manager",
+        "Team Lead",
+        "Office Manager"
+      ],
+      "tags": [
+        "Kanban",
+        "Work in progress",
+        "Visual management",
+        "Team meetings"
+      ],
+      "seoTitle": "Kanban Board for HR Teams: How to Set a Work Limit",
+      "seoDescription": "Set up a kanban board for a small HR or office team in one hour: four columns, a work-in-progress limit and a ten-minute board meeting.",
+      "publishAt": "2026-12-25T13:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/kanban-board-hr-team-limit-work-in-progress.png"
+    },
+    {
+      "slug": "learning-goals-you-can-check-five-line-training-brief",
+      "title": "Learning Goals You Can Check: A Five-Line Brief to Write Before Any Training",
+      "category": "Training",
+      "countries": [],
+      "articleType": "guide",
+      "sources": [],
+      "dek": "Many training requests name a topic but not a result. This guide shows how to turn a topic into a goal that a manager can observe at work, using a brief of five lines that takes about 20 minutes to write.",
+      "summaryHtml": "<ul><li>Turn a topic such as communication into an action someone can see.</li><li>Write a five-line brief together with the manager who made the request.</li><li>Decide how to check the result before the training starts.</li><li>Recognise requests that training cannot solve.</li></ul>",
+      "analysisHtml": "<h3>1. Start from the last time it went wrong</h3><p>A request often arrives as one line: “My team needs communication training.” Do not start with the topic. Ask the manager for the most recent case: “When did this last cause a problem? What happened, and what should have happened?” The answer is usually narrow. Example: “Two people sent the client different delivery dates, because nobody confirmed the change in writing.” That is already closer to a goal than the word communication.</p><p>Ask for two or three cases, not one. If all of them point to the same missing action, you have found your subject. If they have nothing in common, there may be several small problems, and one course will not cover them.</p><h3>2. Use a verb you can see</h3><p>Words such as understand, know and be aware of describe the inside of a person's head. Nobody can check them. Replace them with something a manager could watch or read:</p><ul><li>Weak: “Understand the importance of reporting.” Better: “Sends a written update by 4 p.m. on the day a deadline changes.”</li><li>Weak: “Improve presentation skills.” Better: “Opens a five-minute update with the decision needed.”</li><li>Weak: “Know the new leave rules.” Better: “Answers the ten most common leave questions without calling head office.”</li></ul><p>A simple test: could two managers look at the same person and agree on whether it was done? If not, the goal is still too vague.</p><h3>3. Write the five lines</h3><p>Keep the brief to five lines, so that people read it:</p><ul><li><strong>Who:</strong> the group and its size. “Eight team leads in customer service.”</li><li><strong>Now:</strong> what happens today. “Problems reach the manager after the client has complained.”</li><li><strong>After:</strong> the action you want to see. “Reports a delay to the manager within one hour, with a proposed next step.”</li><li><strong>Check:</strong> how and when you will look. “Manager reviews all delays in the sixth week after the training.”</li><li><strong>Support:</strong> what the workplace must change. “A shared channel for delays; managers reply the same day.”</li></ul><p>Write it with the requesting manager, not for them. The line about support is the one most often left empty, and it is the one that decides whether people can use what they learned.</p><h3>4. Ask whether training is the answer</h3><p>Look at the brief again and ask: “If we offered these people a reward to do this tomorrow, could they?” If yes, they already have the skill. Something else is in the way: time, a tool, an unclear rule or a manager who reacts badly to bad news. A course will not remove that. Fix the obstacle first, and tell the manager openly why you are not booking a training.</p><h3>5. Use the brief three times</h3><p>Before the training, send it to the trainer, internal or external, and ask which exercise practises line three. During the training, show it to the participants, so that they know what will be expected of them. After it, take out the line about checking and do exactly what it says. A brief that is written once and then filed has no effect.</p>",
+      "actionHtml": "<h3>For L&amp;D and HR managers</h3><ol><li>Take one training request that is waiting and ask the manager for two recent cases.</li><li>Write the five lines together in 20 minutes.</li><li>Remove every understand, know and be aware of.</li></ol><h3>For team leads</h3><ol><li>Before you ask for a training, write down what you would see people do differently afterwards.</li><li>Name one thing you will change yourself to support it.</li></ol>",
+      "faqHtml": "<h3>What is a good example of a learning goal at work?</h3><p>One that names an action, a situation and a standard, for example: “Reports a delay to the manager within one hour, with a proposed next step.”</p><h3>How many goals should one training have?</h3><p>For a half-day session, one to three. With more, there is little time to practise any of them.</p><h3>Do online courses need a brief too?</h3><p>Yes. It is even more useful there, because nobody in the room can adjust the content to the group.</p>",
+      "audience": [
+        "L&D Manager",
+        "HR Manager",
+        "Team Lead"
+      ],
+      "tags": [
+        "Learning goals",
+        "Training brief",
+        "Training plan",
+        "Templates"
+      ],
+      "seoTitle": "Learning Goals You Can Check: A Five-Line Training Brief",
+      "seoDescription": "How to turn a training topic into a goal you can observe at work: better verbs, a five-line brief, and a test for whether training is the answer.",
+      "publishAt": "2026-12-25T11:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/learning-goals-you-can-check-five-line-training-brief.png"
+    },
+    {
+      "slug": "indonesia-layoffs-80801-workers-january-november-2026",
+      "title": "Indonesia Records 80,801 Layoffs in January to November 2026, and Recent Months Are Still Incomplete",
+      "category": "Hiring & Retention",
+      "countries": [
+        "Indonesia"
+      ],
+      "articleType": "analysis",
+      "dek": "Ministry of Manpower data show 80,801 workers reported a layoff in the first 11 months of 2026, with West Java the hardest hit. The monthly line falls sharply after August, but the ministry itself marks those months as very provisional.",
+      "summaryHtml": "<ul><li>80,801 workers reported a layoff from January to November 2026, according to Ministry of Manpower (Kemnaker) data reported on 7 December 2026.</li><li>West Java had the most with 16,764, or about 20.75%, followed by Banten (10,197), Central Java (7,760), East Java (7,054) and Jakarta (6,226).</li><li>June was the highest month with 10,635 and August followed with 10,322. October shows 4,499 and November 460.</li><li>Data for January to June are provisional, and data for July to November are very provisional.</li></ul>",
+      "analysisHtml": "<h3>The fall after August may not be a recovery</h3><p>Read quickly, the series says that layoffs dropped by more than half between August and October. The method suggests caution. The count comes from the Job Loss Security programme (JKP) of BPJS Ketenagakerjaan and includes workers who reported a layoff. People report weeks or months after the event, so the latest months are always the emptiest. A figure of 460 for November says more about reporting time than about the labour market. The months to compare are the older ones, and even those are still marked provisional.</p><h3>Five provinces, six in ten layoffs</h3><p>The five provinces at the top add up to 48,001 workers, or 59.4% of the total. They are also home to much of the country's industry and population, so a high number does not by itself mean a high risk. One detail matters for anyone who uses the table to look for candidates: the data are sorted by the worker's home province, not by the location of the employer. A person counted in Central Java may have lost a job in Banten.</p><h3>Who is not in the number</h3><p>The programme's data leave out people who resigned, retired, became totally and permanently disabled or died, IDN Times reports. Workers who are not registered, or who have not reported, are also likely to be missing. The trade union confederation KSPI uses reports from its own network and counted about 88,900 layoffs from 1 January to 7 December 2026, according to an article on Suara's Yoursay page. The two totals cover different periods and use different methods, so the gap between them is not an error in either.</p><h3>What it means for hiring</h3><p>More experienced people are likely to be on the market in the western part of Java than a year-end hiring plan assumes. At the same time, the news affects those who still have a job. Employees who read about layoffs in their own industry tend to ask about their own position, and silence from the company is easily taken as an answer. The reports do not break the ministry's figures down by sector, so claims about which industry is worst hit cannot be checked against them.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>Use the January to June figures when you describe the trend to management, and say that they are provisional.</li><li>If restructuring is being discussed, bring in legal advice early: the rules on termination changed with Law No. 27 of 2026.</li></ol><h3>For Talent Leads</h3><ol><li>For open roles in West Java and Banten, contact local labour offices and job fairs, which can reach people who have recently lost a job.</li><li>Do not treat a layoff in a CV as a weakness. Ask what the person did in the role.</li></ol><h3>For Line Managers</h3><ol><li>Agree with HR on what you can say about the company's situation, and answer questions from your team in the same words.</li></ol>",
+      "faqHtml": "<h3>How many workers were laid off in Indonesia in 2026?</h3><p>80,801 reported a layoff from January to November 2026, according to Kemnaker data. The figure is provisional and December is not included.</p><h3>Which province had the most layoffs?</h3><p>West Java, with 16,764 workers, counted by the worker's home province.</p><h3>Why do KSPI and the ministry give different totals?</h3><p>KSPI's figure of about 88,900 runs to 7 December and is based on union reports. The ministry counts workers who reported to the JKP programme up to the end of November.</p>",
+      "dataFigure": "80,801",
+      "dataLabel": "workers reported a layoff, January to November 2026",
+      "dataSource": "Ministry of Manpower data, reported by Kontan, 7 December 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Jun 2026",
+            "value": 10635,
+            "display": "10,635"
+          },
+          {
+            "label": "Jul 2026",
+            "value": 9070,
+            "display": "9,070"
+          },
+          {
+            "label": "Aug 2026",
+            "value": 10322,
+            "display": "10,322"
+          },
+          {
+            "label": "Sep 2026",
+            "value": 6331,
+            "display": "6,331"
+          },
+          {
+            "label": "Oct 2026",
+            "value": 4499,
+            "display": "4,499"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Kemenaker: Jumlah PHK Capai 80.801 Orang di 2026",
+          "url": "https://nasional.kontan.co.id/news/kemenaker-jumlah-phk-capai-80801-orang-di-2026",
+          "date": "7 December 2026"
+        },
+        {
+          "name": "Monitor Indonesia",
+          "title": "80.801 Orang Kena PHK hingga November 2026, Jawa Barat Terbanyak",
+          "url": "https://monitorindonesia.com/ekonomi/read/2026/12/640008/80801-orang-kena-phk-hingga-november-2026-jawa-barat-terbanyak",
+          "date": "7 December 2026"
+        },
+        {
+          "name": "IDN Times",
+          "title": "Kaleidoskop 2026: Dari Subsidi Gaji hingga Badai PHK",
+          "url": "https://www.idntimes.com/business/economy/kaleidoskop-2026-dari-subsidi-gaji-hingga-badai-phk-00-9rgjk-9dbkrb",
+          "date": "24 December 2026"
+        },
+        {
+          "name": "Suara (Yoursay)",
+          "title": "Membaca Dua Angka PHK 2026 Versi Kemnaker dan KSPI",
+          "url": "https://yoursay.suara.com/news/2026/12/23/123613/jawa-barat-dan-banten-paling-terdampak-membaca-dua-angka-phk-2026-versi-kemnaker-dan-kspi",
+          "date": "23 December 2026"
+        }
+      ],
+      "audience": [
+        "HR Director",
+        "Talent Lead",
+        "HR Business Partner"
+      ],
+      "tags": [
+        "Layoffs",
+        "PHK",
+        "Kemnaker",
+        "JKP",
+        "West Java"
+      ],
+      "seoTitle": "Indonesia Layoffs 2026: 80,801 Workers to November",
+      "seoDescription": "Indonesia recorded 80,801 layoffs in January to November 2026. Which provinces lead, why recent months are incomplete, and what HR can use.",
+      "publishAt": "2026-12-25T10:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/indonesia-layoffs-80801-workers-january-november-2026.png"
+    },
+    {
+      "slug": "philippines-dole-minimum-wage-compliance-report-15-days",
+      "title": "Philippines: Employers Must Report Minimum Wage Compliance Online Within 15 Days of a Wage Order",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Philippines"
+      ],
+      "articleType": "explainer",
+      "dek": "DOLE Labor Advisory No. 24, issued on 1 December 2026, turns wage compliance reporting into a duty with a deadline. With a new wage order in Central Luzon effective on 30 December 2026, many employers will meet it for the first time in January 2027.",
+      "summaryHtml": "<ul><li>All employers, including contractors and subcontractors, must report through the Online Compliance Portal of the Department of Labor and Employment (DOLE) within 15 days after a wage order takes effect in their region.</li><li>The report covers whether employees received the applicable minimum wage, how many did, the total paid and any wage distortion.</li><li>Employers that do not file may be inspected, and violations may lead to sanctions under existing laws.</li><li>Bicol's second increase, to PHP480 a day, took effect on 1 December 2026. Central Luzon's Wage Order No. RBIII-27, with rates of PHP560 to PHP645, takes effect on 30 December 2026.</li></ul>",
+      "analysisHtml": "<h3>From voluntary to required in one week</h3><p>According to ByteWire, DOLE presented the portal on 26 November 2026 as voluntary and said that companies that did not file would come first for inspection. The advisory of 1 December made filing a requirement with a deadline. The minimum wage itself has not changed because of it. What changes is that the department can see who has not confirmed payment, without waiting for a complaint or a visit.</p><h3>The clock follows the region, not the company</h3><p>The 15 days run from the date a wage order takes effect, and every region has its own order. By a simple count of 15 days, reports for Bicol fell due around 16 December 2026, and reports for Central Luzon would fall due around 14 January 2027. An employer with sites in several regions therefore has several deadlines in a year, and an order with two steps, such as Bicol's, can create two. The reports do not say how days are counted when the last one is a weekend or holiday, so filing early is the safer reading.</p><h3>Metro Manila is a special case</h3><p>The National Wages and Productivity Commission lists a further step for the capital region on 20 January 2027, to a range of PHP743 to PHP780, under Wage Order No. NCR-27. The same page says that implementation of this order is awaiting final decisions from courts in Pasig and Navotas. Employers there should not treat the January rate as settled, and should not ignore it either.</p><h3>Wage distortion is the difficult question</h3><p>Three of the answers come straight from payroll. The fourth does not. Wage distortion means that a rise at the bottom narrows the gap between pay levels. If a new minimum of PHP645 brings a new employee level with someone who has five years of experience, that is the situation the question is about. A company needs a view on this before it opens the form, not while filling it in.</p><h3>What is not clear</h3><p>The text of the advisory could not be opened at the time of writing, so this article relies on press reports and the commission's own wage table. Most reports, including Newswatch Plus and The Manila Times, give the number as Labor Advisory No. 24; the Daily Tribune gives No. 65. The reports do not mention an exception for micro businesses or for establishments that hold a wage exemption.</p>",
+      "actionHtml": "<h3>For HR Managers</h3><ol><li>List every region where the company has employees, with the number and effective date of the current wage order.</li><li>Put the date 15 days after each effective date in the calendar, with one named person responsible.</li><li>Ask contractors and subcontractors whether they have filed for the people who work at your sites.</li></ol><h3>For Payroll Leads</h3><ol><li>Check that the company has access to the portal at reports.dole.gov.ph and that its company details are correct.</li><li>Prepare the number of employees who receive the minimum wage, by sex, and the total paid.</li><li>Compare pay levels just above the new minimum and note any gap that has narrowed.</li></ol>",
+      "faqHtml": "<h3>Who must file the DOLE wage compliance report?</h3><p>According to the reports on the advisory, all employers, including contractors and subcontractors. No exceptions are mentioned in them.</p><h3>When is the report due?</h3><p>Within 15 days after the applicable regional wage order takes effect. For an order effective on 30 December 2026, that is around 14 January 2027.</p><h3>What happens if an employer does not file?</h3><p>The employer may be subject to a labour inspection. Violations of the minimum wage may lead to sanctions under existing laws.</p>",
+      "dataFigure": "15 days",
+      "dataLabel": "to report compliance after a regional wage order takes effect",
+      "dataSource": "DOLE Labor Advisory, reported by Newswatch Plus, 3 December 2026",
+      "sources": [
+        {
+          "name": "National Wages and Productivity Commission",
+          "title": "Current wage orders by region",
+          "url": "https://nwpc.dole.gov.ph/",
+          "date": "December 2026"
+        },
+        {
+          "name": "Newswatch Plus",
+          "title": "DOLE mandates wage compliance reports from employers",
+          "url": "https://www.newswatchplus.ph/2026/12/03/dole-mandates-wage-compliance-reports-from-employers/",
+          "date": "3 December 2026"
+        },
+        {
+          "name": "The Manila Times (via Newswav)",
+          "title": "Employers told: Report minimum wage compliance",
+          "url": "https://newswav.com/article/employers-told-report-minimum-wage-compliance-A2612_NwiX4d",
+          "date": "3 December 2026"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "DoLE requires employers online wage compliance filing",
+          "url": "https://tribune.net.ph/2026/12/02/dole-requires-employers-online-wage-compliance-filing",
+          "date": "2 December 2026"
+        },
+        {
+          "name": "ByteWire News",
+          "title": "Philippines Orders Employers to Report Minimum Wage Compliance Within 15 Days",
+          "url": "https://bytewire.news/philippines-orders-employers-to-report-minimum-wage-compliance-within-15-days/",
+          "date": "2 December 2026"
+        }
+      ],
+      "audience": [
+        "HR Manager",
+        "Payroll Lead",
+        "C&B Lead"
+      ],
+      "tags": [
+        "DOLE",
+        "Minimum wage",
+        "Compliance report",
+        "Central Luzon",
+        "Bicol",
+        "Deadline"
+      ],
+      "seoTitle": "DOLE Minimum Wage Compliance Report: 15-Day Deadline",
+      "seoDescription": "Philippine employers must report minimum wage compliance online within 15 days of a wage order. Who files, what to report and the next dates.",
+      "publishAt": "2026-12-25T08:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-dole-minimum-wage-compliance-report-15-days.png"
+    },
+    {
+      "slug": "thailand-labour-ministry-2027-plan-10-days-annual-leave",
+      "title": "Thailand Plans 10 Days of Annual Leave and Higher Severance: What the 2027 Labour Proposals Say",
+      "category": "Labour Law",
+      "countries": [
+        "Thailand"
+      ],
+      "articleType": "analysis",
+      "dek": "Thailand's Ministry of Labour set out its 2027 plans on 24 December 2026, including two draft laws on leave and severance. Nothing in the package is in force yet, but it shows employers which policies are likely to need a review.",
+      "summaryHtml": "<ul><li>Labour Minister Julapun Amornvivat presented the plans on 24 December 2026. The ministry is preparing to submit two draft Labour Protection Act bills to the Cabinet.</li><li>The first draft would raise paid annual leave from 6 to 10 days and add 12 days a year of family-care leave at 50% of wages, as well as menstrual leave.</li><li>The second would set severance at 350 days' wages for employees with 15 to under 20 years of service, and 400 days for 20 years or more.</li><li>Separately, the ministry plans to ask employers to pay older workers and students THB55 an hour, up from THB45 and THB40.</li></ul>",
+      "analysisHtml": "<h3>Three kinds of measure, three levels of certainty</h3><p>The announcement mixes items that work very differently. The leave and severance changes need new legislation. The hourly rate of THB55 is planned as a request for cooperation, so an employer that does not follow it would not be breaking a new rule. The minimum wage is a third track: The Standard and Siam Rath report that a new wage committee has been appointed and is expected to meet early in 2027, with no figure announced. A company that puts all three into one budget line as if they were settled would be guessing.</p><h3>How far the leave draft has come</h3><p>The ministry already held a first round of public hearings on a draft with annual, menstrual and family-care leave from 14 September to 14 October 2026, according to The Thaiger. In November it was preparing a second round before going to the Cabinet, and the results of the first had not been published. After the Cabinet, Siam Rath notes, the bills go to Parliament. None of the reports gives a date for any of these steps. Text can change at each one, so the day counts are best read as the ministry's position in December 2026.</p><h3>What the reports do not say</h3><p>The current law gives at least six working days of paid annual leave after one year of continuous service. The reports do not say whether the same one-year condition would apply to the ten days. For menstrual leave, The Standard says the number of days and the pay would follow agreement between employer and employee, which leaves the main cost question open. No report describes how leave above the legal minimum that a company already grants would be counted.</p><h3>Who would feel it most</h3><p>Companies that already give ten days or more would mainly need to check their wording. The likely effect is larger where the legal minimum is the actual policy and shifts must be covered, such as in factories, shops and hotels. Four extra days for 100 employees are 400 working days a year to cover. For severance, the group to look at is employees who will soon pass 15 years of service.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>List the company's present annual leave by length of service and mark every group below ten days.</li><li>Count employees with 15 to under 20 years of service, and compare the proposed 350 days with the severance table the company uses now.</li><li>Follow the second round of hearings if the company or its industry association wants to comment.</li></ol><h3>For Payroll and C&amp;B Leads</h3><ol><li>Prepare a cost estimate for ten days of annual leave, and keep it outside the approved budget until a law is passed.</li><li>If the company employs students or older workers by the hour, compare present rates with THB55 and decide who would approve a change.</li></ol>",
+      "faqHtml": "<h3>Is 10 days of annual leave now the law in Thailand?</h3><p>No. As of 24 December 2026 it is a proposal in a draft law that the ministry is preparing to submit to the Cabinet. The present minimum is six working days after one year of service.</p><h3>Is the THB55 hourly rate mandatory?</h3><p>It is described as a request for cooperation from employers for older workers and students, not as a legal minimum.</p><h3>When will the changes take effect?</h3><p>No effective date has been announced for the leave or severance proposals.</p>",
+      "dataFigure": "6 → 10 days",
+      "dataLabel": "proposed rise in minimum paid annual leave in Thailand",
+      "dataSource": "Ministry of Labour plan, reported by The Standard, 24 December 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Current",
+            "value": 6,
+            "display": "6 days"
+          },
+          {
+            "label": "Proposed",
+            "value": 10,
+            "display": "10 days"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Standard",
+          "title": "Julapun unveils 2027 labour rights plan: annual leave to 10 days, menstrual leave (in Thai)",
+          "url": "https://thestandard.co/julapun-labor-rights-plan-2027/",
+          "date": "24 December 2026"
+        },
+        {
+          "name": "Siam Rath",
+          "title": "Julapun opens four plans to upgrade labour, wage committee to discuss pay (in Thai)",
+          "url": "https://siamrath.co.th/quality-of-life/343773",
+          "date": "24 December 2026"
+        },
+        {
+          "name": "The Thaiger",
+          "title": "Thai Labour Ministry outlines improved labour welfare for 2027",
+          "url": "https://thethaiger.com/news/national/thai-labour-ministry-outlines-improved-labour-welfare-for-2027",
+          "date": "24 December 2026"
+        },
+        {
+          "name": "The Thaiger",
+          "title": "Foreign employees in Thailand could gain menstrual, family leave under draft labour law",
+          "url": "https://thethaiger.com/news/national/thailand-draft-labour-law-adds-menstrual-family-leave",
+          "date": "9 November 2026"
+        }
+      ],
+      "audience": [
+        "HR Director",
+        "C&B Lead",
+        "Payroll Lead"
+      ],
+      "tags": [
+        "Annual leave",
+        "Severance",
+        "Draft law",
+        "Ministry of Labour",
+        "Hourly wage"
+      ],
+      "seoTitle": "Thailand 2027 Labour Plan: 10 Days' Annual Leave Proposed",
+      "seoDescription": "Thailand's labour ministry proposes 10 days of annual leave, family-care leave and higher severance. What is planned, and what is not yet law.",
+      "publishAt": "2026-12-25T07:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-labour-ministry-2027-plan-10-days-annual-leave.png"
     },
     {
       "slug": "singapore-ai-reduced-hiring-19-9-percent-3q-2026",

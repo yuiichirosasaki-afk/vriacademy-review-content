@@ -1,0 +1,67 @@
+{
+  "slug": "philippines-dole-minimum-wage-compliance-report-15-days",
+  "title": "Philippines: Employers Must Report Minimum Wage Compliance Online Within 15 Days of a Wage Order",
+  "category": "Pay & Benefits",
+  "countries": [
+    "Philippines"
+  ],
+  "articleType": "explainer",
+  "dek": "DOLE Labor Advisory No. 24, issued on 1 December 2026, turns wage compliance reporting into a duty with a deadline. With a new wage order in Central Luzon effective on 30 December 2026, many employers will meet it for the first time in January 2027.",
+  "summaryHtml": "<ul><li>All employers, including contractors and subcontractors, must report through the Online Compliance Portal of the Department of Labor and Employment (DOLE) within 15 days after a wage order takes effect in their region.</li><li>The report covers whether employees received the applicable minimum wage, how many did, the total paid and any wage distortion.</li><li>Employers that do not file may be inspected, and violations may lead to sanctions under existing laws.</li><li>Bicol's second increase, to PHP480 a day, took effect on 1 December 2026. Central Luzon's Wage Order No. RBIII-27, with rates of PHP560 to PHP645, takes effect on 30 December 2026.</li></ul>",
+  "analysisHtml": "<h3>From voluntary to required in one week</h3><p>According to ByteWire, DOLE presented the portal on 26 November 2026 as voluntary and said that companies that did not file would come first for inspection. The advisory of 1 December made filing a requirement with a deadline. The minimum wage itself has not changed because of it. What changes is that the department can see who has not confirmed payment, without waiting for a complaint or a visit.</p><h3>The clock follows the region, not the company</h3><p>The 15 days run from the date a wage order takes effect, and every region has its own order. By a simple count of 15 days, reports for Bicol fell due around 16 December 2026, and reports for Central Luzon would fall due around 14 January 2027. An employer with sites in several regions therefore has several deadlines in a year, and an order with two steps, such as Bicol's, can create two. The reports do not say how days are counted when the last one is a weekend or holiday, so filing early is the safer reading.</p><h3>Metro Manila is a special case</h3><p>The National Wages and Productivity Commission lists a further step for the capital region on 20 January 2027, to a range of PHP743 to PHP780, under Wage Order No. NCR-27. The same page says that implementation of this order is awaiting final decisions from courts in Pasig and Navotas. Employers there should not treat the January rate as settled, and should not ignore it either.</p><h3>Wage distortion is the difficult question</h3><p>Three of the answers come straight from payroll. The fourth does not. Wage distortion means that a rise at the bottom narrows the gap between pay levels. If a new minimum of PHP645 brings a new employee level with someone who has five years of experience, that is the situation the question is about. A company needs a view on this before it opens the form, not while filling it in.</p><h3>What is not clear</h3><p>The text of the advisory could not be opened at the time of writing, so this article relies on press reports and the commission's own wage table. Most reports, including Newswatch Plus and The Manila Times, give the number as Labor Advisory No. 24; the Daily Tribune gives No. 65. The reports do not mention an exception for micro businesses or for establishments that hold a wage exemption.</p>",
+  "actionHtml": "<h3>For HR Managers</h3><ol><li>List every region where the company has employees, with the number and effective date of the current wage order.</li><li>Put the date 15 days after each effective date in the calendar, with one named person responsible.</li><li>Ask contractors and subcontractors whether they have filed for the people who work at your sites.</li></ol><h3>For Payroll Leads</h3><ol><li>Check that the company has access to the portal at reports.dole.gov.ph and that its company details are correct.</li><li>Prepare the number of employees who receive the minimum wage, by sex, and the total paid.</li><li>Compare pay levels just above the new minimum and note any gap that has narrowed.</li></ol>",
+  "faqHtml": "<h3>Who must file the DOLE wage compliance report?</h3><p>According to the reports on the advisory, all employers, including contractors and subcontractors. No exceptions are mentioned in them.</p><h3>When is the report due?</h3><p>Within 15 days after the applicable regional wage order takes effect. For an order effective on 30 December 2026, that is around 14 January 2027.</p><h3>What happens if an employer does not file?</h3><p>The employer may be subject to a labour inspection. Violations of the minimum wage may lead to sanctions under existing laws.</p>",
+  "dataFigure": "15 days",
+  "dataLabel": "to report compliance after a regional wage order takes effect",
+  "dataSource": "DOLE Labor Advisory, reported by Newswatch Plus, 3 December 2026",
+  "sources": [
+    {
+      "name": "National Wages and Productivity Commission",
+      "title": "Current wage orders by region",
+      "url": "https://nwpc.dole.gov.ph/",
+      "date": "December 2026"
+    },
+    {
+      "name": "Newswatch Plus",
+      "title": "DOLE mandates wage compliance reports from employers",
+      "url": "https://www.newswatchplus.ph/2026/12/03/dole-mandates-wage-compliance-reports-from-employers/",
+      "date": "3 December 2026"
+    },
+    {
+      "name": "The Manila Times (via Newswav)",
+      "title": "Employers told: Report minimum wage compliance",
+      "url": "https://newswav.com/article/employers-told-report-minimum-wage-compliance-A2612_NwiX4d",
+      "date": "3 December 2026"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "DoLE requires employers online wage compliance filing",
+      "url": "https://tribune.net.ph/2026/12/02/dole-requires-employers-online-wage-compliance-filing",
+      "date": "2 December 2026"
+    },
+    {
+      "name": "ByteWire News",
+      "title": "Philippines Orders Employers to Report Minimum Wage Compliance Within 15 Days",
+      "url": "https://bytewire.news/philippines-orders-employers-to-report-minimum-wage-compliance-within-15-days/",
+      "date": "2 December 2026"
+    }
+  ],
+  "audience": [
+    "HR Manager",
+    "Payroll Lead",
+    "C&B Lead"
+  ],
+  "tags": [
+    "DOLE",
+    "Minimum wage",
+    "Compliance report",
+    "Central Luzon",
+    "Bicol",
+    "Deadline"
+  ],
+  "seoTitle": "DOLE Minimum Wage Compliance Report: 15-Day Deadline",
+  "seoDescription": "Philippine employers must report minimum wage compliance online within 15 days of a wage order. Who files, what to report and the next dates.",
+  "publishAt": "2026-12-25T08:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-dole-minimum-wage-compliance-report-15-days.png"
+}
