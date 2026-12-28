@@ -1,7 +1,387 @@
 {
-  "generatedAt": "2026-12-26T16:01:22+08:00",
+  "generatedAt": "2026-12-28T15:14:26+08:00",
   "site": "VRIAcademy Review",
   "articles": [
+    {
+      "slug": "pointing-and-calling-payroll-check-routine-office-teams",
+      "title": "Pointing and Calling for Payroll Checks: A Ten-Minute Routine to Use Before You Press Release",
+      "category": "Japanese Work Methods",
+      "countries": [],
+      "articleType": "guide",
+      "dek": "Pointing and calling is a simple checking habit known from Japanese railways: point at the item, say its state aloud, then act. This guide adapts it to office work, with a short script for payroll teams that load new rates in January.",
+      "summaryHtml": "<ul><li>Choose the three to five points where a mistake would be costly, and leave the rest to normal checks.</li><li>Turn each point into a short sentence that names the item, the value and the source.</li><li>Run the check alone or in pairs, in about ten minutes, before a release that is hard to undo.</li><li>Record what the check finds, and remove the points that no longer help.</li></ul>",
+      "analysisHtml": "<h3>1. Understand what the method does</h3><p>Reading a familiar screen is easy to do without attention. The eyes move down the list, everything looks as it did last month, and the hand presses the button. Pointing and calling, <em>shisa kanko</em> in Japanese, breaks this pattern. You look at one item, point at it with your finger, say what you see, and only then act. The movement and the voice slow you down at the moment when speed is a risk.</p><p>The important detail is what you say. “Checked” or “OK” can be said without looking. “Overtime rate, one point five, same as the policy sheet” cannot. The sentence has to contain something that you can only know by reading the screen.</p><h3>2. Choose three to five points, not thirty</h3><p>If you point at everything, the habit becomes a performance and people stop looking. Choose items that meet two conditions: a mistake would affect many people or be hard to reverse, and the value changes from time to time. For a January payroll, a team might choose:</p><ul><li>the effective date of a new wage or contribution rate</li><li>the new rate itself, compared with the official document</li><li>the number of employees in the run, compared with last month</li><li>the total amount, compared with last month</li><li>the payment date</li></ul><p>Names, addresses and other details stay in the normal process. If your list grows beyond five, ask which point has never found anything, and take it off.</p><h3>3. Write the call for each point</h3><p>Use one pattern: <strong>item, value, source, result</strong>. Write the sentences down, so that everyone says the same thing. Here is a sample for a payroll release:</p><ul><li>“Effective date: 1 January 2027. Notice says 1 January 2027. Match.”</li><li>“Employees in this run: 212. Last month 209. Three joiners on the list. Match.”</li><li>“Payment date: 29 January. Calendar says 29 January. Match.”</li></ul><p>Now the case that matters most: “Employees in this run: 212. Last month 209. Two joiners on the list. <strong>No match. Stop.</strong>” Agree in advance that “Stop” means nobody releases anything until the difference is explained. Without this rule, people tend to explain a difference away because the deadline is near.</p><h3>4. Do it alone, or in pairs for the largest risks</h3><p>Alone, you point at the screen and speak in a low voice. In an open office, a quiet voice is enough, and a printed page works as well as a screen. For a release that affects everyone, use two people. One points and calls. The other holds the source document, not a copy of the same screen, and answers with the value written there. If both look at the same screen, they will share the same mistake.</p><p>Example: the caller says, “Employee contribution, 0.25 per cent.” The partner reads from the official notice and answers, “Notice says 0.25 per cent.” Only then does the caller say “Match” and move on. Do not let the partner answer with a nod.</p><p>Many people feel awkward at first. Say so openly, and let the team lead go first. It also helps to explain the reason: the routine is there because the task is easy to get wrong, not because anyone is careless. Colleagues who prefer not to speak aloud can point and write the value in a box instead. The aim is to read the real value, and there is more than one way to do that.</p><h3>5. Keep a small record and improve the list</h3><p>Use a sheet with four columns: date, point, match or no match, and what was found. After three runs, look at it for ten minutes. A point that often finds an error shows a problem earlier in the process. If the number of employees is wrong every month, the better answer is to fix how joiners are reported, not to check harder. A check catches a mistake. It does not remove its cause.</p>",
+      "actionHtml": "<h3>For payroll leads</h3><ol><li>Pick one release this month and choose no more than five points for it.</li><li>Write the call sentences and test them with a colleague on last month's data.</li><li>Agree on who can say “Stop” and who decides when the work continues.</li></ol><h3>For HR operations teams</h3><ol><li>Try the same routine on another step that is hard to undo, such as sending contracts or a message to all staff.</li></ol><h3>For team leads</h3><ol><li>Do the first round yourself in front of the team, including one planned “No match”, so that everyone hears what it sounds like.</li></ol>",
+      "faqHtml": "<h3>What is pointing and calling?</h3><p>It is a checking method in which a person points at an item, says its state aloud and then acts. It is called shisa kanko in Japanese and is known from railway work.</p><h3>Does pointing and calling replace a second reviewer?</h3><p>No. It makes one person's check more careful. For payments and other high-risk steps, keep the approval by a second person that your company already requires.</p><h3>Can remote teams use it?</h3><p>Yes. One person shares the screen and calls each point, while the other reads the value from the source document. Share only the data that both are allowed to see.</p>",
+      "sources": [],
+      "audience": [
+        "Payroll Lead",
+        "HR Operations Manager",
+        "Team Lead"
+      ],
+      "tags": [
+        "Pointing and calling",
+        "Shisa kanko",
+        "Payroll",
+        "Error prevention",
+        "Checklist"
+      ],
+      "seoTitle": "Pointing and Calling: A Ten-Minute Payroll Check Routine",
+      "seoDescription": "How to use pointing and calling (shisa kanko) in the office: choose five points, write the call, check in pairs and stop payroll errors before release.",
+      "publishAt": "2026-12-28T22:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/pointing-and-calling-payroll-check-routine-office-teams.jpg"
+    },
+    {
+      "slug": "philippines-metro-manila-minimum-wage-755-wage-order-ncr-27-january-2027",
+      "title": "Philippines: Metro Manila Minimum Wage Stays at PHP755 While Courts Hold Up the January 2027 Step",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Philippines"
+      ],
+      "articleType": "explainer",
+      "dek": "Wage Order NCR-28 sets the daily minimum wage in Metro Manila at PHP755 for most private employers. An earlier order, NCR-27, scheduled another step for 20 January 2027, but the wage commission says that order is awaiting court decisions, and advisers disagree on what happens on that date.",
+      "summaryHtml": "<ul><li>NCR-28 took effect on 26 September 2026. It added PHP60 a day and set the minimum at PHP755 for non-agriculture.</li><li>The rate is PHP718 for agriculture, service and retail establishments with 15 workers or fewer, and manufacturers that regularly employ fewer than 10 workers.</li><li>The earlier order, NCR-27, provided PHP85 in two steps: PHP60 on 25 July 2026 and PHP25 on 20 January 2027.</li><li>Court orders stopped NCR-27 before it took effect. The National Wages and Productivity Commission (NWPC) lists it as awaiting final decisions from trial courts in Pasig and Navotas.</li></ul>",
+      "analysisHtml": "<h3>How one region came to have two wage orders</h3><p>The regional wage board approved NCR-27 on 23 June 2026. Two construction companies, Readycon Trading and Construction Corporation and R-II Builders, asked a Pasig court to rule on it, and a fishing industry federation filed a case in Navotas. A status quo ante order of 24 July, a temporary restraining order and then an injunction followed. The board did not wait for the outcome. On 7 September it approved NCR-28, with the same PHP60 as the first step of NCR-27 and the same starting point. The new order has no second step. It was not a unanimous decision: both workers' members and one employers' member dissented.</p><h3>Why 20 January is disputed</h3><p>NCR-28 describes the court orders but does not say that it repeals or replaces NCR-27. This is where opinions divide. The law firm Villaraza &amp; Angangco wrote in October that the second step appears to remain in effect unless NCR-27 is invalidated or superseded. A guide published by Xero on 17 December says it can apply only if the court orders are lifted. The NWPC still shows the January rates in its table, with a note that implementation awaits the courts. We found no ruling that settles the point.</p><h3>What each side says</h3><p>The Department of Labor and Employment defended the process behind NCR-27 in August and supported lifting the court order, <a href=\"https://www.sunstar.com.ph/manila/dole-welcomes-senate-backing-of-ncr-wage-order\">SunStar reported</a>. Labour groups have petitioned the Supreme Court to stop trial courts from hearing such cases. The companies answer that NCR-28 already granted the same PHP60, so the petition no longer has a purpose, and that courts must keep the power to review wage orders. The Manila Times reported the petition and the companies' reply on 19 October 2026.</p><h3>The cost of each outcome</h3><p>If NCR-27 stays blocked, nothing changes on 20 January. If it is upheld, there are two possible costs. The first is the extra PHP25 a day. The second is back pay: the law firm notes that workers may claim the PHP60 difference for 25 July to 25 September 2026, the period before NCR-28 began, although it also describes a contrary view. It does not read the two orders as adding up to two separate increases of PHP60.</p>",
+      "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Confirm that every covered employee in Metro Manila has received at least PHP755 or PHP718 a day since 26 September 2026.</li><li>Prepare a second pay table that includes the NCR-27 step, but do not load it until the position is clear.</li><li>Check the NWPC page for the National Capital Region in the week before 20 January 2027, and save a dated copy.</li></ol><h3>For HR Directors</h3><ol><li>Estimate both possible costs, the PHP25 step and the PHP60 difference for the two months, and share the range with finance.</li><li>Ask a labour lawyer how the court orders affect your company before the January payroll closes.</li><li>Look at pay just above the minimum. NCR-28 refers employers and workers to NWPC Advisory No. 01, Series of 2023, for ways to correct wage distortion.</li></ol><h3>For Team Leads</h3><ol><li>If staff ask about a rise in January, say that the matter is before the courts and that the company will inform them when there is a decision.</li></ol>",
+      "faqHtml": "<h3>What is the minimum wage in Metro Manila now?</h3><p>Under Wage Order NCR-28 it is PHP755 a day for non-agriculture and PHP718 for agriculture and the smaller establishments listed in the order, for up to eight hours of work a day.</p><h3>Will the Metro Manila minimum wage rise on 20 January 2027?</h3><p>It is not settled. NCR-27 schedules a further PHP25 on that date, but the NWPC says its implementation is awaiting final decisions from two courts.</p><h3>Does NCR-28 cover monthly-paid and probationary staff?</h3><p>The order applies to all minimum wage earners in the private sector in the region, whatever their position or status and however their wages are paid.</p>",
+      "dataFigure": "PHP755",
+      "dataLabel": "Daily minimum wage, Metro Manila, non-agriculture",
+      "dataSource": "Wage Order NCR-28, effective 26 September 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "NCR-26",
+            "value": 695,
+            "display": "PHP695"
+          },
+          {
+            "label": "NCR-28",
+            "value": 755,
+            "display": "PHP755"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Regional Tripartite Wages and Productivity Board - NCR",
+          "title": "Wage Order No. NCR-28",
+          "url": "https://nwpc.dole.gov.ph/wp-content/uploads/2026/09/Wage-Order-No.-NCR-28.pdf",
+          "date": "7 September 2026"
+        },
+        {
+          "name": "National Wages and Productivity Commission",
+          "title": "National Capital Region: wage orders and rates",
+          "url": "https://nwpc.dole.gov.ph/regionandwages/national-capital-region/",
+          "date": "28 December 2026 (date read)"
+        },
+        {
+          "name": "Villaraza & Angangco / Legal 500",
+          "title": "DOLE Issues Wage Order No. NCR-28 Amid Pending Litigation Over Wage Order No. NCR-27",
+          "url": "https://www.legal500.com/intelligence/philippines/employment-and-hr/dole-issues-wage-order-no-ncr-28-amid-pending-litigation-over-wage-order-no-ncr-27",
+          "date": "7 October 2026"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "SC asked to stop courts from blocking wage orders",
+          "url": "https://www.manilatimes.net/2026/10/19/news/sc-asked-to-stop-courts-from-blocking-wage-orders/2448206",
+          "date": "19 October 2026"
+        },
+        {
+          "name": "Xero",
+          "title": "NCR minimum wage increase 2026: NCR-28 rates and what Metro Manila employers need to know",
+          "url": "https://www.xero.com/ph/guides/ncr-minimum-wage-increase-2026/",
+          "date": "17 December 2026"
+        }
+      ],
+      "audience": [
+        "Payroll Lead",
+        "HR Director",
+        "C&B Manager"
+      ],
+      "tags": [
+        "Minimum wage",
+        "NCR-28",
+        "NCR-27",
+        "NWPC",
+        "Metro Manila",
+        "Payroll"
+      ],
+      "seoTitle": "Metro Manila Minimum Wage: PHP755 and the January 2027 Step",
+      "seoDescription": "Philippines: the Metro Manila minimum wage is PHP755 under NCR-28. Why the 20 January 2027 step under NCR-27 is on hold and what payroll can prepare.",
+      "publishAt": "2026-12-28T21:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-metro-manila-minimum-wage-755-wage-order-ncr-27-january-2027.jpg"
+    },
+    {
+      "slug": "singapore-forklift-refresher-training-every-three-years-1-january-2027",
+      "title": "Singapore: Forklift Operators Need Refresher Training Every Three Years From 1 January 2027, MOM Says",
+      "category": "Training",
+      "countries": [
+        "Singapore"
+      ],
+      "articleType": "explainer",
+      "dek": "Singapore's Ministry of Manpower says employers must make sure that forklift operators attend refresher training once every three years from 1 January 2027. The enhanced course takes 12 hours, so companies with many operators need a schedule as well as a budget.",
+      "summaryHtml": "<ul><li>The Ministry of Manpower (MOM) announced the requirement in November 2024 and gave the details in circular MOM/OSHD/2025-01 of 3 January 2025.</li><li>Operators need a refresher at least once every three years after the initial WSQ Operate Forklift Course, and again within three years of each refresher.</li><li>The enhanced course has three parts of four hours each: e-learning, case study discussion and a practical session.</li><li>MOM said forklifts were involved in one in four fatal vehicular accidents at work in 2022 and 2023.</li></ul>",
+      "analysisHtml": "<h3>The legal status, as far as the documents show</h3><p>The circular of January 2025 said that MOM intended to amend the workplace safety and health laws to make the refresher mandatory. MOM's FAQ, last updated on 28 October 2026, tells employers that they must ensure the training from 1 January 2027. We did not find the text of an amendment at the time of writing. The FAQ and the circular do not state a penalty either. Employers who need the exact legal wording should ask MOM, but the date and the interval are the same in both documents.</p><h3>Experienced operators are the ones most likely to be caught out</h3><p>New operators have a recent certificate, so their three years are still running. The people to check first are those who took the initial course long ago and have worked safely since. The circular gave all operators until 1 January 2027 to comply, and it does not describe an extra period for long-serving staff. A person can be the most skilled driver on the site and still have an expired date in the training file.</p><h3>The duty reaches beyond the direct employer</h3><p>The circular names occupiers, employers and principals. Each is responsible for seeing that operators complete the refresher in time before they are authorised to operate a forklift. A warehouse that uses a contractor's drivers therefore has a reason to ask for their training dates, and should not assume that the contractor has checked.</p><h3>Why three years, and why 12 hours</h3><p>The three-year interval is not new. MOM noted in 2024 that existing safety guidelines already recommended it. What changes is that a recommendation becomes a requirement. MOM also reported that close to 8 in 10 forklift-related contraventions involved operators without a refresher in the previous three years. This does not prove that the missing course caused the breach, but it explains the focus. The format matters for planning: the four hours of e-learning can be done at different times, while the discussion and the practical session take people off the floor.</p>",
+      "actionHtml": "<h3>For L&D Managers</h3><ol><li>Build one list with each operator's name, date of the initial course, date of the last refresher and the next due date.</li><li>Book the operators with the oldest dates first. If places are limited, ask several approved providers.</li><li>Spread the renewals over the year, so that the whole team does not expire in the same month three years later.</li></ol><h3>For HR and Operations Managers</h3><ol><li>Agree on what happens when an operator's date has passed: who takes over the work, and who confirms that the person may drive again.</li><li>Ask contractors and labour suppliers for the same dates.</li><li>Treat operators of forklifts above 5 tonnes separately. MOM's FAQ says they must also attend the Heavy Forklift Course.</li></ol><h3>For Team Leads</h3><ol><li>After the course, watch one normal shift and discuss one habit with each operator. This helps to carry the training into daily work.</li></ol>",
+      "faqHtml": "<h3>How often do forklift operators need refresher training in Singapore?</h3><p>At least once every three years, counted from the initial WSQ Operate Forklift Course or from the last refresher. MOM applies this from 1 January 2027.</p><h3>How long is the forklift refresher course?</h3><p>The MOM circular lists 12 hours: four hours of e-learning, four hours of group discussion and four hours of practical training, with assessments in the e-learning and practical parts.</p><h3>Who is responsible for the training?</h3><p>Occupiers, employers and principals, according to the circular. They should confirm that the refresher is complete before they authorise a person to operate a forklift.</p>",
+      "dataFigure": "3 years",
+      "dataLabel": "Longest gap between forklift refresher courses from 1 January 2027",
+      "dataSource": "Ministry of Manpower, FAQ, updated 28 October 2026",
+      "sources": [
+        {
+          "name": "Ministry of Manpower",
+          "title": "Circular MOM/OSHD/2025-01: Mandating Forklift Operator Refresher Training Course",
+          "url": "https://www.mom.gov.sg/-/media/mom/documents/safety-health/circulars/2025/circular-20250103-mandating-forklift-operator-refresher-training-course.pdf",
+          "date": "3 January 2025"
+        },
+        {
+          "name": "Ministry of Manpower",
+          "title": "How often do I have to send my forklift operators for refresher training?",
+          "url": "https://www.mom.gov.sg/faq/licensing/how-often-do-i-have-to-send-my-forklift-operators-for-refresher-training",
+          "date": "28 October 2026"
+        },
+        {
+          "name": "Ministry of Manpower",
+          "title": "Enhanced Forklift Operator Refresher Training Course and New Refresher Training Requirement",
+          "url": "https://www.mom.gov.sg/newsroom/press-releases/2024/1106-enhanced-forklift-operator-refresher-training-course-and-new-refresher-training-requirement",
+          "date": "6 November 2024"
+        }
+      ],
+      "audience": [
+        "L&D Manager",
+        "HR Manager",
+        "Operations Manager"
+      ],
+      "tags": [
+        "Forklift",
+        "Refresher training",
+        "Ministry of Manpower",
+        "Workplace safety",
+        "Training records",
+        "Deadline"
+      ],
+      "seoTitle": "Singapore Forklift Refresher Training Rule From Jan 2027",
+      "seoDescription": "Singapore: MOM requires forklift operators to attend refresher training every three years from 1 January 2027. Who is responsible and how to schedule it.",
+      "publishAt": "2026-12-28T20:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/singapore-forklift-refresher-training-every-three-years-1-january-2027.jpg"
+    },
+    {
+      "slug": "vietnam-hiring-outlook-49-percent-first-quarter-2027",
+      "title": "Vietnam: Hiring Outlook Reaches 49% for the First Quarter of 2027, With a Wide Gap Between Regions",
+      "category": "Hiring & Retention",
+      "countries": [
+        "Vietnam"
+      ],
+      "articleType": "analysis",
+      "dek": "A ManpowerGroup survey of 264 employers in Vietnam puts the net hiring outlook for January to March 2027 at 49%, second among 42 markets. The figure shows plans rather than hires, and the results by region and sector differ greatly.",
+      "summaryHtml": "<ul><li>Of the employers surveyed in Vietnam, 62% plan to add staff in the first quarter of 2027, 13% plan cuts, 23% expect no change and 2% are undecided.</li><li>The net outlook of 49% is 13 points higher than in the previous quarter. The average is 38% for Asia Pacific and the Middle East and 31% worldwide.</li><li>Construction and real estate is the strongest sector at 71%, up 53 points in one quarter.</li><li>The North stands at 63%, up 22 points, while the Central region fell 13 points to 25%.</li><li>The survey was carried out between 22 October and 13 November 2026.</li></ul>",
+      "analysisHtml": "<h3>What 49% means, and what it does not</h3><p>The net outlook is the share of employers planning to add staff minus the share planning to cut: 62 minus 13. It does not say that companies will grow by 49%, or how many people each will hire. A company adding one person counts the same as one adding five hundred. ManpowerGroup also notes that the figure for Vietnam is not yet seasonally adjusted, because the country has not been surveyed for long enough. The first quarter includes the Lunar New Year holiday, so part of the rise may be seasonal. That makes the comparison with the adjusted averages for the region and the world less exact than it looks.</p><h3>Large swings point to small groups</h3><p>With 264 employers in total, each sector and region rests on a much smaller number of answers. The Central region shows the effect. Its outlook was 0% in the third quarter of 2026, rose by 38 points in the fourth and is now at 25%. The jump of 53 points in construction and real estate should be read with the same care. The direction is useful, but the exact figures are a weak basis for a hiring budget.</p><h3>Two sectors that hire digital skills have cooled</h3><p>All surveyed sectors remain positive, but two of them fell: information, down 9 points to 55%, and finance and insurance, down 15 points to 48%. Both are still at or near the national average, so this is slower growth in demand and not a reversal. Employers looking for software or data staff may meet a little less competition than in late 2026, although the survey does not measure this directly.</p><h3>Growth is the main reason, but not the only one</h3><p>Among the employers that plan to hire, 60% name business expansion, 32% new roles and skills outside technology, and 30% the need to fill posts that people have left. The last figure matters for retention: almost a third of hiring companies are partly replacing people they lost. In the previous survey, around half of employers named a lack of candidates as a difficulty. If most of the 62% go ahead at the same time, that difficulty is likely to grow.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>Compare the hiring plan with the outlook for your own region and sector, not with the national 49%.</li><li>Separate new posts from replacements in the first-quarter plan. A high share of replacements calls for a retention plan as well as a recruitment budget.</li></ol><h3>For Talent Acquisition Leads</h3><ol><li>Put the posts that are hardest to fill first, and agree on the salary range before the search opens.</li><li>Check how long each approval step takes. When many employers hire at once, slow offers lose candidates.</li><li>In the North, where the outlook is strongest, prepare a second source of candidates for key roles.</li></ol><h3>For Team Leads</h3><ol><li>Speak with key team members before and after the Lunar New Year holiday about their work and plans for 2027.</li></ol>",
+      "faqHtml": "<h3>What is the Net Employment Outlook?</h3><p>It is the percentage of employers that expect to add staff minus the percentage that expect to reduce staff in the coming quarter. It measures intentions, not actual hiring.</p><h3>Which sector in Vietnam has the strongest hiring outlook for early 2027?</h3><p>Construction and real estate, at 71%, according to the ManpowerGroup survey as reported by VnEconomy.</p><h3>Is Vietnam's 49% directly comparable with other countries?</h3><p>Only roughly. Most other markets are seasonally adjusted, while Vietnam's result is not yet adjusted.</p>",
+      "dataFigure": "49%",
+      "dataLabel": "Net hiring outlook in Vietnam, first quarter of 2027",
+      "dataSource": "ManpowerGroup Employment Outlook Survey, 8 December 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "World",
+            "value": 31,
+            "display": "31%"
+          },
+          {
+            "label": "APME",
+            "value": 38,
+            "display": "38%"
+          },
+          {
+            "label": "Vietnam",
+            "value": 49,
+            "display": "49%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VnEconomy",
+          "title": "Vietnam ranks second globally in Q1 2027 hiring outlook",
+          "url": "https://en.vneconomy.vn/vietnam-ranks-second-globally-in-q1-2027-hiring-outlook.htm",
+          "date": "8 December 2026"
+        },
+        {
+          "name": "ManpowerGroup",
+          "title": "Global Hiring Optimism Grows as Employers Look Ahead to 2027",
+          "url": "https://investor.manpowergroup.com/news-releases/news-release-details/global-hiring-optimism-grows-employers-look-ahead-2027",
+          "date": "8 December 2026"
+        },
+        {
+          "name": "ManpowerGroup (PR Newswire)",
+          "title": "APME Employers Enter 2027 with Strong Hiring Plans",
+          "url": "https://en.prnasia.com/releases/apac/apme-employers-enter-2027-with-strong-hiring-plans-as-nearly-half-of-employers-plan-to-increase-headcount-in-q1-2027-manpowergroup-survey-finds-559568.shtml",
+          "date": "8 December 2026"
+        },
+        {
+          "name": "Manpower Vietnam",
+          "title": "Vietnam Hiring Outlook Strengthens in Q4 as Skills Shortages Persist",
+          "url": "https://www.manpower.com.vn/en/insights/blogs/2026/09/manpowergroup-employment-outlook-survey-q4-2026-vietnam-findings",
+          "date": "8 September 2026"
+        }
+      ],
+      "audience": [
+        "HR Director",
+        "Talent Acquisition Lead",
+        "Team Lead"
+      ],
+      "tags": [
+        "ManpowerGroup",
+        "Hiring outlook",
+        "Recruitment",
+        "Retention",
+        "Construction"
+      ],
+      "seoTitle": "Vietnam Hiring Outlook Q1 2027: 49% and What It Means",
+      "seoDescription": "Vietnam's net hiring outlook is 49% for the first quarter of 2027, second of 42 markets. What the ManpowerGroup survey shows by region and sector.",
+      "publishAt": "2026-12-28T19:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-hiring-outlook-49-percent-first-quarter-2027.jpg"
+    },
+    {
+      "slug": "thailand-workmens-compensation-fund-rates-1-january-2027",
+      "title": "Thailand Cuts Workmen's Compensation Fund Rates From 1 January 2027, With Discounts of Up to 70%",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Thailand"
+      ],
+      "articleType": "analysis",
+      "dek": "A Ministry of Labour notification replaces the contribution tables of Thailand's Workmen's Compensation Fund from 1 January 2027. Main rates now run from 0.20% to 1.00% of wages, and employers with few work-injury claims can receive a discount of up to 70%, compared with 50% before.",
+      "summaryHtml": "<ul><li>The Notification on contribution rates (No. 2) was signed on 11 September 2026, published in the Royal Gazette on 6 October 2026 and takes effect on 1 January 2027.</li><li>It replaces both tables of the 2019 notification: the main rate for each of 1,091 business codes, and the discount or surcharge based on each employer's loss ratio.</li><li>Rates fall for 452 of the 1,091 codes, according to press reports citing the Social Security Office.</li><li>The Office expects about 344,521 employers, or 75% of the total, to benefit, with savings of about THB1.7 billion a year.</li></ul>",
+      "analysisHtml": "<h3>Two tables, two different savings</h3><p>The fund pays for work-related injury, illness, disability and death, and only employers contribute to it. The amount depends on two steps. Table 1 sets a main rate by business code. Table 2 then lowers or raises that rate according to the loss ratio, which compares the compensation paid to a company's workers with the contributions it made. The new notification changes both. A company may therefore gain from a lower main rate, a larger discount, both or neither, and only its own code and record will show which.</p><h3>Most codes are now at the minimum</h3><p>By our count of the Gazette table, 797 of the 1,091 codes carry the lowest rate of 0.20%. Only seven carry the highest rate of 1.00%, among them logging and iron ore mining. For companies already at 0.20%, Table 2 is where any difference will come from. The new discount is 70% when the loss ratio is 10% or less, 60% when it is above 10% and up to 20%, and so on down to 10% for a ratio above 60% and up to 70%.</p><h3>What the change means in money</h3><p>The sums are small for each employee. BC Ai Account, an accounting software company, explains that wages count up to THB240,000 per employee a year. Ten employees above that ceiling give a base of THB2.4 million. At 0.20%, the contribution is THB4,800 a year. With the full 70% discount it would be THB1,440. For a large factory with a higher main rate, the same percentages matter much more.</p><h3>The surcharge has not gone away</h3><p>Press reports quote the Office as saying that no employer will pay more because of the change. That should not be read as a promise that no bill will rise. Table 2 still adds 10% to 50% when the loss ratio is above 80%, with the full 50% above 120%. A company with a serious accident may still see its rate go up. The experience adjustment also does not apply to new employers: according to BC Ai Account, it starts after four consecutive years of contributions. Contributions and compensation from before 2027 still count towards the loss ratio.</p>",
+      "actionHtml": "<h3>For Payroll and C&B Leads</h3><ol><li>Find the business code on the latest contribution notice and look up the new main rate in Table 1.</li><li>Check the January timetable. BC Ai Account says the estimated annual contribution is due in January, actual wages for the past year are reported in February, and any shortfall is paid in March. Confirm the dates on the notice from the Social Security Office.</li><li>Keep this item separate from the Employee Welfare Fund, which also starts on 1 January 2027 but is shared by employer and employee.</li></ol><h3>For HR Directors</h3><ol><li>Ask for the company's loss ratio and see which band of Table 2 it falls in.</li><li>Share the band with the safety team. Fewer injuries now lead to a larger discount than before.</li><li>Check that the registered business code still matches what the company does, especially after a merger or a new site.</li></ol>",
+      "faqHtml": "<h3>Do employees pay into the Workmen's Compensation Fund in Thailand?</h3><p>No. Only employers contribute. It is separate from Social Security contributions, which are shared.</p><h3>What is the contribution rate from 1 January 2027?</h3><p>The main rate is between 0.20% and 1.00% of wages, depending on the business code. It is then lowered by up to 70% or raised by up to 50% according to the employer's loss ratio.</p><h3>Does every employer get the 70% discount?</h3><p>No. It applies only when the loss ratio is 10% or less, and only to employers that already qualify for the experience adjustment.</p>",
+      "dataFigure": "70%",
+      "dataLabel": "Maximum discount for employers with few injury claims, up from 50%",
+      "dataSource": "Ministry of Labour notification, Royal Gazette, 6 October 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Before",
+            "value": 50,
+            "display": "50%"
+          },
+          {
+            "label": "From 2027",
+            "value": 70,
+            "display": "70%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Royal Gazette / Social Security Office",
+          "title": "Ministry of Labour Notification on types and sizes of business, contribution rates and assessment (No. 2) (in Thai)",
+          "url": "https://www.sso.go.th/wpr/assets/upload/files_storage/sso_th/42fb50f508ce5b0c9fa83212949f9aa5.pdf",
+          "date": "6 October 2026"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "Workmen's Compensation Fund lowers contributions to help employers, effective 1 January 2027 (in Thai)",
+          "url": "https://www.thansettakij.com/social-biz/671655",
+          "date": "17 October 2026"
+        },
+        {
+          "name": "PPTV HD36",
+          "title": "Workmen's Compensation Fund cuts contributions from 1 January 2027 (in Thai)",
+          "url": "https://www.pptvhd36.com/wealth/economic/285327",
+          "date": "16 October 2026"
+        },
+        {
+          "name": "BC Ai Account",
+          "title": "Workmen's Compensation Fund: new contribution rates from 1 January 2027 (in Thai)",
+          "url": "https://bcaccount.com/blog/workmen-compensation-fund-rate-cut-2570",
+          "date": "4 November 2026"
+        }
+      ],
+      "audience": [
+        "Payroll Lead",
+        "C&B Manager",
+        "HR Director"
+      ],
+      "tags": [
+        "Workmen's Compensation Fund",
+        "Social Security Office",
+        "Payroll",
+        "Work injury",
+        "Deadline"
+      ],
+      "seoTitle": "Thailand Workmen's Compensation Fund Rates From Jan 2027",
+      "seoDescription": "Thailand changes Workmen's Compensation Fund rates on 1 January 2027: 0.20% to 1.00% of wages and discounts of up to 70%. What payroll should check.",
+      "publishAt": "2026-12-28T18:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-workmens-compensation-fund-rates-1-january-2027.jpg"
+    },
+    {
+      "slug": "malaysia-expatriate-succession-plan-declaration-1-january-2027",
+      "title": "Malaysia: Annual Expatriate Succession Plan Declaration Starts on 1 January 2027 for EP Categories II and III",
+      "category": "Labour Law",
+      "countries": [
+        "Malaysia"
+      ],
+      "articleType": "explainer",
+      "dek": "From 1 January 2027, companies registered with Malaysia's Expatriate Services Division that employ expatriates under Employment Pass Categories II and III must declare a succession plan every year. The first declaration can be made at any time in 2027, but it asks for workforce data and a localisation plan that take time to prepare.",
+      "summaryHtml": "<ul><li>The Expatriate Services Division (ESD) requires an annual Expatriate Succession Plan declaration from 1 January 2027, submitted through the Xpats Gateway portal.</li><li>It is mandatory for companies with expatriates under Employment Pass Categories II and III. ESD's FAQ mentions no duty for companies that have only Category I expatriates.</li><li>For 2027 the declaration may be submitted throughout the year. From 2028 it must be submitted in the fourth quarter of each year.</li><li>One plan covers the whole company. It is not prepared for each expatriate.</li><li>The start was first set for 1 June 2026 and was later postponed to 1 January 2027.</li></ul>",
+      "analysisHtml": "<h3>What the declaration asks for</h3><p>ESD's FAQ lists four kinds of information: the overall manpower structure, with local and foreign headcount; the turnover rate; how the company applies the 1:3 Internship Policy; and a localisation plan. Supporting documents are added where applicable. Three of the four are data that HR already holds or can calculate. The localisation plan is different. The FAQ says it should be realistic and measurable, and it offers ten named categories, from mentoring and cross-training to overseas assignments, certification courses and sponsorship, plus an open category called Others. A company may choose more than one, and existing training or mentoring programmes may be counted if they are relevant.</p><h3>How much weight it carries</h3><p>The FAQ gives two messages that need to be read together. It says the plan is not intended to be a determining factor in the approval of expatriate applications. It also says that failure to comply with the requirement, or to carry out the plan, may affect how an application is evaluated. In practice, a thin plan is unlikely to be the only reason for a refusal, but a missing declaration could become a problem when a pass is due for renewal. The FAQ does not mention a fine, and it does not name an Act or regulation as the legal basis.</p><h3>An open year does not mean a free year</h3><p>No single deadline applies in 2027, so it is easy to leave the task until December. The FAQ does not say whether a pass application made early in 2027 will be checked for a declaration. Companies with Category II or III renewals in the first half of the year therefore have the strongest reason to prepare early, and to ask the MYXpats helpdesk how the two processes connect. The declaration can be updated after it is validated, so an early version is not final.</p><h3>Who is outside this FAQ</h3><p>The FAQ applies only to companies registered with ESD. Companies under the Malaysia Digital Economy Corporation (MDEC), the Malaysian Investment Development Authority (MIDA) or the Iskandar Regional Development Authority (IRDA) are told to check with their own agency. Advisers describe the scope of the postponement differently: EY says it applies across all of these authorities, while Fragomen refers to ESD and MDEC companies. A group with entities under different agencies should not assume that one answer fits all of them.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>List every expatriate by pass category, expiry date and approving agency. This shows whether the company is covered and which renewals come first.</li><li>Decide who owns the plan. It joins workforce data, training and immigration, which often sit with three different people.</li><li>Where no local successor has been identified, prepare the reason in writing. The FAQ allows this under the Others category, with a justification.</li></ol><h3>For Talent and L&D Managers</h3><ol><li>Collect the mentoring, training and certification programmes that already prepare local employees for these roles, with dates and participants.</li><li>For each targeted role, write down the skills to be transferred, the method and a realistic date.</li></ol><h3>For Mobility and HR Operations Leads</h3><ol><li>Check access to Xpats Gateway and agree on how the turnover rate is calculated, so that the figure is the same next year.</li><li>Put the fourth quarter of 2028 in the compliance calendar now.</li></ol>",
+      "faqHtml": "<h3>Is an expatriate succession plan mandatory in Malaysia?</h3><p>Yes, for ESD-registered companies that employ expatriates under Employment Pass Categories II and III, from 1 January 2027. Companies under MDEC, MIDA or IRDA should confirm the rules with their agency.</p><h3>What is the deadline for the 2027 declaration?</h3><p>ESD's FAQ says declarations for 2027 may be submitted throughout the year. From 2028 they must be submitted in the fourth quarter.</p><h3>Does each expatriate need a separate plan?</h3><p>No. The plan is prepared at company level and reflects the overall approach to expatriate posts and local talent.</p>",
+      "dataFigure": "1 Jan 2027",
+      "dataLabel": "Start of the annual expatriate succession plan declaration",
+      "dataSource": "Expatriate Services Division (ESD), FAQ, December 2026",
+      "sources": [
+        {
+          "name": "Expatriate Services Division (ESD)",
+          "title": "Frequently Asked Questions: Expatriate Succession Plan Effective 1 January 2027",
+          "url": "https://esd.imi.gov.my/portal/pdf/Succession%20Plan%20FAQ.pdf",
+          "date": "December 2026"
+        },
+        {
+          "name": "Vialto Partners",
+          "title": "Updates from ESD on expatriate succession planning requirements effective January 1, 2027",
+          "url": "https://vialtopartners.com/regional-alerts/malaysia-immigration-updates-from-esd-on-expatriate-succession-planning-requirements-effective-january-1-2027",
+          "date": "21 December 2026"
+        },
+        {
+          "name": "Fragomen",
+          "title": "Malaysia: Succession Plan Requirement for ESD and MDEC Companies Deferred to January 2027",
+          "url": "https://www.fragomen.com/insights/malaysia-succession-plan-requirement-for-esd-and-mdec-companies-deferred-to-january-2027.html",
+          "date": "15 June 2026"
+        },
+        {
+          "name": "EY",
+          "title": "Transitional concessions for implementation of succession plan and revised salary requirements for certain Employment Passes",
+          "url": "https://www.ey.com/en_gl/technical/tax-alerts/transitional-concessions-for-ep-salary-succession",
+          "date": "11 June 2026"
+        }
+      ],
+      "audience": [
+        "HR Director",
+        "Talent Manager",
+        "Global Mobility Lead"
+      ],
+      "tags": [
+        "Employment Pass",
+        "Succession plan",
+        "ESD",
+        "Xpats Gateway",
+        "Expatriates",
+        "Deadline"
+      ],
+      "seoTitle": "Malaysia Expatriate Succession Plan: Rules From 1 Jan 2027",
+      "seoDescription": "Malaysia requires an annual expatriate succession plan declaration from 1 January 2027 for EP Categories II and III. Who is covered and what to prepare.",
+      "publishAt": "2026-12-28T17:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/malaysia-expatriate-succession-plan-declaration-1-january-2027.jpg"
+    },
     {
       "slug": "handover-note-before-leave-one-page-template",
       "title": "Handover Before Annual Leave: A One-Page Note That Keeps the Team's Work Moving",

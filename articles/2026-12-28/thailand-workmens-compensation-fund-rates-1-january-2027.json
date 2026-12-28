@@ -1,0 +1,74 @@
+{
+  "slug": "thailand-workmens-compensation-fund-rates-1-january-2027",
+  "title": "Thailand Cuts Workmen's Compensation Fund Rates From 1 January 2027, With Discounts of Up to 70%",
+  "category": "Pay & Benefits",
+  "countries": [
+    "Thailand"
+  ],
+  "articleType": "analysis",
+  "dek": "A Ministry of Labour notification replaces the contribution tables of Thailand's Workmen's Compensation Fund from 1 January 2027. Main rates now run from 0.20% to 1.00% of wages, and employers with few work-injury claims can receive a discount of up to 70%, compared with 50% before.",
+  "summaryHtml": "<ul><li>The Notification on contribution rates (No. 2) was signed on 11 September 2026, published in the Royal Gazette on 6 October 2026 and takes effect on 1 January 2027.</li><li>It replaces both tables of the 2019 notification: the main rate for each of 1,091 business codes, and the discount or surcharge based on each employer's loss ratio.</li><li>Rates fall for 452 of the 1,091 codes, according to press reports citing the Social Security Office.</li><li>The Office expects about 344,521 employers, or 75% of the total, to benefit, with savings of about THB1.7 billion a year.</li></ul>",
+  "analysisHtml": "<h3>Two tables, two different savings</h3><p>The fund pays for work-related injury, illness, disability and death, and only employers contribute to it. The amount depends on two steps. Table 1 sets a main rate by business code. Table 2 then lowers or raises that rate according to the loss ratio, which compares the compensation paid to a company's workers with the contributions it made. The new notification changes both. A company may therefore gain from a lower main rate, a larger discount, both or neither, and only its own code and record will show which.</p><h3>Most codes are now at the minimum</h3><p>By our count of the Gazette table, 797 of the 1,091 codes carry the lowest rate of 0.20%. Only seven carry the highest rate of 1.00%, among them logging and iron ore mining. For companies already at 0.20%, Table 2 is where any difference will come from. The new discount is 70% when the loss ratio is 10% or less, 60% when it is above 10% and up to 20%, and so on down to 10% for a ratio above 60% and up to 70%.</p><h3>What the change means in money</h3><p>The sums are small for each employee. BC Ai Account, an accounting software company, explains that wages count up to THB240,000 per employee a year. Ten employees above that ceiling give a base of THB2.4 million. At 0.20%, the contribution is THB4,800 a year. With the full 70% discount it would be THB1,440. For a large factory with a higher main rate, the same percentages matter much more.</p><h3>The surcharge has not gone away</h3><p>Press reports quote the Office as saying that no employer will pay more because of the change. That should not be read as a promise that no bill will rise. Table 2 still adds 10% to 50% when the loss ratio is above 80%, with the full 50% above 120%. A company with a serious accident may still see its rate go up. The experience adjustment also does not apply to new employers: according to BC Ai Account, it starts after four consecutive years of contributions. Contributions and compensation from before 2027 still count towards the loss ratio.</p>",
+  "actionHtml": "<h3>For Payroll and C&B Leads</h3><ol><li>Find the business code on the latest contribution notice and look up the new main rate in Table 1.</li><li>Check the January timetable. BC Ai Account says the estimated annual contribution is due in January, actual wages for the past year are reported in February, and any shortfall is paid in March. Confirm the dates on the notice from the Social Security Office.</li><li>Keep this item separate from the Employee Welfare Fund, which also starts on 1 January 2027 but is shared by employer and employee.</li></ol><h3>For HR Directors</h3><ol><li>Ask for the company's loss ratio and see which band of Table 2 it falls in.</li><li>Share the band with the safety team. Fewer injuries now lead to a larger discount than before.</li><li>Check that the registered business code still matches what the company does, especially after a merger or a new site.</li></ol>",
+  "faqHtml": "<h3>Do employees pay into the Workmen's Compensation Fund in Thailand?</h3><p>No. Only employers contribute. It is separate from Social Security contributions, which are shared.</p><h3>What is the contribution rate from 1 January 2027?</h3><p>The main rate is between 0.20% and 1.00% of wages, depending on the business code. It is then lowered by up to 70% or raised by up to 50% according to the employer's loss ratio.</p><h3>Does every employer get the 70% discount?</h3><p>No. It applies only when the loss ratio is 10% or less, and only to employers that already qualify for the experience adjustment.</p>",
+  "dataFigure": "70%",
+  "dataLabel": "Maximum discount for employers with few injury claims, up from 50%",
+  "dataSource": "Ministry of Labour notification, Royal Gazette, 6 October 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Before",
+        "value": 50,
+        "display": "50%"
+      },
+      {
+        "label": "From 2027",
+        "value": 70,
+        "display": "70%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Royal Gazette / Social Security Office",
+      "title": "Ministry of Labour Notification on types and sizes of business, contribution rates and assessment (No. 2) (in Thai)",
+      "url": "https://www.sso.go.th/wpr/assets/upload/files_storage/sso_th/42fb50f508ce5b0c9fa83212949f9aa5.pdf",
+      "date": "6 October 2026"
+    },
+    {
+      "name": "Thansettakij",
+      "title": "Workmen's Compensation Fund lowers contributions to help employers, effective 1 January 2027 (in Thai)",
+      "url": "https://www.thansettakij.com/social-biz/671655",
+      "date": "17 October 2026"
+    },
+    {
+      "name": "PPTV HD36",
+      "title": "Workmen's Compensation Fund cuts contributions from 1 January 2027 (in Thai)",
+      "url": "https://www.pptvhd36.com/wealth/economic/285327",
+      "date": "16 October 2026"
+    },
+    {
+      "name": "BC Ai Account",
+      "title": "Workmen's Compensation Fund: new contribution rates from 1 January 2027 (in Thai)",
+      "url": "https://bcaccount.com/blog/workmen-compensation-fund-rate-cut-2570",
+      "date": "4 November 2026"
+    }
+  ],
+  "audience": [
+    "Payroll Lead",
+    "C&B Manager",
+    "HR Director"
+  ],
+  "tags": [
+    "Workmen's Compensation Fund",
+    "Social Security Office",
+    "Payroll",
+    "Work injury",
+    "Deadline"
+  ],
+  "seoTitle": "Thailand Workmen's Compensation Fund Rates From Jan 2027",
+  "seoDescription": "Thailand changes Workmen's Compensation Fund rates on 1 January 2027: 0.20% to 1.00% of wages and discounts of up to 70%. What payroll should check.",
+  "publishAt": "2026-12-28T18:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-workmens-compensation-fund-rates-1-january-2027.jpg"
+}

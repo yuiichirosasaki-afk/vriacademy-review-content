@@ -1,0 +1,79 @@
+{
+  "slug": "vietnam-hiring-outlook-49-percent-first-quarter-2027",
+  "title": "Vietnam: Hiring Outlook Reaches 49% for the First Quarter of 2027, With a Wide Gap Between Regions",
+  "category": "Hiring & Retention",
+  "countries": [
+    "Vietnam"
+  ],
+  "articleType": "analysis",
+  "dek": "A ManpowerGroup survey of 264 employers in Vietnam puts the net hiring outlook for January to March 2027 at 49%, second among 42 markets. The figure shows plans rather than hires, and the results by region and sector differ greatly.",
+  "summaryHtml": "<ul><li>Of the employers surveyed in Vietnam, 62% plan to add staff in the first quarter of 2027, 13% plan cuts, 23% expect no change and 2% are undecided.</li><li>The net outlook of 49% is 13 points higher than in the previous quarter. The average is 38% for Asia Pacific and the Middle East and 31% worldwide.</li><li>Construction and real estate is the strongest sector at 71%, up 53 points in one quarter.</li><li>The North stands at 63%, up 22 points, while the Central region fell 13 points to 25%.</li><li>The survey was carried out between 22 October and 13 November 2026.</li></ul>",
+  "analysisHtml": "<h3>What 49% means, and what it does not</h3><p>The net outlook is the share of employers planning to add staff minus the share planning to cut: 62 minus 13. It does not say that companies will grow by 49%, or how many people each will hire. A company adding one person counts the same as one adding five hundred. ManpowerGroup also notes that the figure for Vietnam is not yet seasonally adjusted, because the country has not been surveyed for long enough. The first quarter includes the Lunar New Year holiday, so part of the rise may be seasonal. That makes the comparison with the adjusted averages for the region and the world less exact than it looks.</p><h3>Large swings point to small groups</h3><p>With 264 employers in total, each sector and region rests on a much smaller number of answers. The Central region shows the effect. Its outlook was 0% in the third quarter of 2026, rose by 38 points in the fourth and is now at 25%. The jump of 53 points in construction and real estate should be read with the same care. The direction is useful, but the exact figures are a weak basis for a hiring budget.</p><h3>Two sectors that hire digital skills have cooled</h3><p>All surveyed sectors remain positive, but two of them fell: information, down 9 points to 55%, and finance and insurance, down 15 points to 48%. Both are still at or near the national average, so this is slower growth in demand and not a reversal. Employers looking for software or data staff may meet a little less competition than in late 2026, although the survey does not measure this directly.</p><h3>Growth is the main reason, but not the only one</h3><p>Among the employers that plan to hire, 60% name business expansion, 32% new roles and skills outside technology, and 30% the need to fill posts that people have left. The last figure matters for retention: almost a third of hiring companies are partly replacing people they lost. In the previous survey, around half of employers named a lack of candidates as a difficulty. If most of the 62% go ahead at the same time, that difficulty is likely to grow.</p>",
+  "actionHtml": "<h3>For HR Directors</h3><ol><li>Compare the hiring plan with the outlook for your own region and sector, not with the national 49%.</li><li>Separate new posts from replacements in the first-quarter plan. A high share of replacements calls for a retention plan as well as a recruitment budget.</li></ol><h3>For Talent Acquisition Leads</h3><ol><li>Put the posts that are hardest to fill first, and agree on the salary range before the search opens.</li><li>Check how long each approval step takes. When many employers hire at once, slow offers lose candidates.</li><li>In the North, where the outlook is strongest, prepare a second source of candidates for key roles.</li></ol><h3>For Team Leads</h3><ol><li>Speak with key team members before and after the Lunar New Year holiday about their work and plans for 2027.</li></ol>",
+  "faqHtml": "<h3>What is the Net Employment Outlook?</h3><p>It is the percentage of employers that expect to add staff minus the percentage that expect to reduce staff in the coming quarter. It measures intentions, not actual hiring.</p><h3>Which sector in Vietnam has the strongest hiring outlook for early 2027?</h3><p>Construction and real estate, at 71%, according to the ManpowerGroup survey as reported by VnEconomy.</p><h3>Is Vietnam's 49% directly comparable with other countries?</h3><p>Only roughly. Most other markets are seasonally adjusted, while Vietnam's result is not yet adjusted.</p>",
+  "dataFigure": "49%",
+  "dataLabel": "Net hiring outlook in Vietnam, first quarter of 2027",
+  "dataSource": "ManpowerGroup Employment Outlook Survey, 8 December 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "World",
+        "value": 31,
+        "display": "31%"
+      },
+      {
+        "label": "APME",
+        "value": 38,
+        "display": "38%"
+      },
+      {
+        "label": "Vietnam",
+        "value": 49,
+        "display": "49%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VnEconomy",
+      "title": "Vietnam ranks second globally in Q1 2027 hiring outlook",
+      "url": "https://en.vneconomy.vn/vietnam-ranks-second-globally-in-q1-2027-hiring-outlook.htm",
+      "date": "8 December 2026"
+    },
+    {
+      "name": "ManpowerGroup",
+      "title": "Global Hiring Optimism Grows as Employers Look Ahead to 2027",
+      "url": "https://investor.manpowergroup.com/news-releases/news-release-details/global-hiring-optimism-grows-employers-look-ahead-2027",
+      "date": "8 December 2026"
+    },
+    {
+      "name": "ManpowerGroup (PR Newswire)",
+      "title": "APME Employers Enter 2027 with Strong Hiring Plans",
+      "url": "https://en.prnasia.com/releases/apac/apme-employers-enter-2027-with-strong-hiring-plans-as-nearly-half-of-employers-plan-to-increase-headcount-in-q1-2027-manpowergroup-survey-finds-559568.shtml",
+      "date": "8 December 2026"
+    },
+    {
+      "name": "Manpower Vietnam",
+      "title": "Vietnam Hiring Outlook Strengthens in Q4 as Skills Shortages Persist",
+      "url": "https://www.manpower.com.vn/en/insights/blogs/2026/09/manpowergroup-employment-outlook-survey-q4-2026-vietnam-findings",
+      "date": "8 September 2026"
+    }
+  ],
+  "audience": [
+    "HR Director",
+    "Talent Acquisition Lead",
+    "Team Lead"
+  ],
+  "tags": [
+    "ManpowerGroup",
+    "Hiring outlook",
+    "Recruitment",
+    "Retention",
+    "Construction"
+  ],
+  "seoTitle": "Vietnam Hiring Outlook Q1 2027: 49% and What It Means",
+  "seoDescription": "Vietnam's net hiring outlook is 49% for the first quarter of 2027, second of 42 markets. What the ManpowerGroup survey shows by region and sector.",
+  "publishAt": "2026-12-28T19:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-hiring-outlook-49-percent-first-quarter-2027.jpg"
+}

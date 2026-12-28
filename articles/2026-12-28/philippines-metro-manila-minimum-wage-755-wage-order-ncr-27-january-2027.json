@@ -1,0 +1,81 @@
+{
+  "slug": "philippines-metro-manila-minimum-wage-755-wage-order-ncr-27-january-2027",
+  "title": "Philippines: Metro Manila Minimum Wage Stays at PHP755 While Courts Hold Up the January 2027 Step",
+  "category": "Pay & Benefits",
+  "countries": [
+    "Philippines"
+  ],
+  "articleType": "explainer",
+  "dek": "Wage Order NCR-28 sets the daily minimum wage in Metro Manila at PHP755 for most private employers. An earlier order, NCR-27, scheduled another step for 20 January 2027, but the wage commission says that order is awaiting court decisions, and advisers disagree on what happens on that date.",
+  "summaryHtml": "<ul><li>NCR-28 took effect on 26 September 2026. It added PHP60 a day and set the minimum at PHP755 for non-agriculture.</li><li>The rate is PHP718 for agriculture, service and retail establishments with 15 workers or fewer, and manufacturers that regularly employ fewer than 10 workers.</li><li>The earlier order, NCR-27, provided PHP85 in two steps: PHP60 on 25 July 2026 and PHP25 on 20 January 2027.</li><li>Court orders stopped NCR-27 before it took effect. The National Wages and Productivity Commission (NWPC) lists it as awaiting final decisions from trial courts in Pasig and Navotas.</li></ul>",
+  "analysisHtml": "<h3>How one region came to have two wage orders</h3><p>The regional wage board approved NCR-27 on 23 June 2026. Two construction companies, Readycon Trading and Construction Corporation and R-II Builders, asked a Pasig court to rule on it, and a fishing industry federation filed a case in Navotas. A status quo ante order of 24 July, a temporary restraining order and then an injunction followed. The board did not wait for the outcome. On 7 September it approved NCR-28, with the same PHP60 as the first step of NCR-27 and the same starting point. The new order has no second step. It was not a unanimous decision: both workers' members and one employers' member dissented.</p><h3>Why 20 January is disputed</h3><p>NCR-28 describes the court orders but does not say that it repeals or replaces NCR-27. This is where opinions divide. The law firm Villaraza &amp; Angangco wrote in October that the second step appears to remain in effect unless NCR-27 is invalidated or superseded. A guide published by Xero on 17 December says it can apply only if the court orders are lifted. The NWPC still shows the January rates in its table, with a note that implementation awaits the courts. We found no ruling that settles the point.</p><h3>What each side says</h3><p>The Department of Labor and Employment defended the process behind NCR-27 in August and supported lifting the court order, <a href=\"https://www.sunstar.com.ph/manila/dole-welcomes-senate-backing-of-ncr-wage-order\">SunStar reported</a>. Labour groups have petitioned the Supreme Court to stop trial courts from hearing such cases. The companies answer that NCR-28 already granted the same PHP60, so the petition no longer has a purpose, and that courts must keep the power to review wage orders. The Manila Times reported the petition and the companies' reply on 19 October 2026.</p><h3>The cost of each outcome</h3><p>If NCR-27 stays blocked, nothing changes on 20 January. If it is upheld, there are two possible costs. The first is the extra PHP25 a day. The second is back pay: the law firm notes that workers may claim the PHP60 difference for 25 July to 25 September 2026, the period before NCR-28 began, although it also describes a contrary view. It does not read the two orders as adding up to two separate increases of PHP60.</p>",
+  "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Confirm that every covered employee in Metro Manila has received at least PHP755 or PHP718 a day since 26 September 2026.</li><li>Prepare a second pay table that includes the NCR-27 step, but do not load it until the position is clear.</li><li>Check the NWPC page for the National Capital Region in the week before 20 January 2027, and save a dated copy.</li></ol><h3>For HR Directors</h3><ol><li>Estimate both possible costs, the PHP25 step and the PHP60 difference for the two months, and share the range with finance.</li><li>Ask a labour lawyer how the court orders affect your company before the January payroll closes.</li><li>Look at pay just above the minimum. NCR-28 refers employers and workers to NWPC Advisory No. 01, Series of 2023, for ways to correct wage distortion.</li></ol><h3>For Team Leads</h3><ol><li>If staff ask about a rise in January, say that the matter is before the courts and that the company will inform them when there is a decision.</li></ol>",
+  "faqHtml": "<h3>What is the minimum wage in Metro Manila now?</h3><p>Under Wage Order NCR-28 it is PHP755 a day for non-agriculture and PHP718 for agriculture and the smaller establishments listed in the order, for up to eight hours of work a day.</p><h3>Will the Metro Manila minimum wage rise on 20 January 2027?</h3><p>It is not settled. NCR-27 schedules a further PHP25 on that date, but the NWPC says its implementation is awaiting final decisions from two courts.</p><h3>Does NCR-28 cover monthly-paid and probationary staff?</h3><p>The order applies to all minimum wage earners in the private sector in the region, whatever their position or status and however their wages are paid.</p>",
+  "dataFigure": "PHP755",
+  "dataLabel": "Daily minimum wage, Metro Manila, non-agriculture",
+  "dataSource": "Wage Order NCR-28, effective 26 September 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "NCR-26",
+        "value": 695,
+        "display": "PHP695"
+      },
+      {
+        "label": "NCR-28",
+        "value": 755,
+        "display": "PHP755"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Regional Tripartite Wages and Productivity Board - NCR",
+      "title": "Wage Order No. NCR-28",
+      "url": "https://nwpc.dole.gov.ph/wp-content/uploads/2026/09/Wage-Order-No.-NCR-28.pdf",
+      "date": "7 September 2026"
+    },
+    {
+      "name": "National Wages and Productivity Commission",
+      "title": "National Capital Region: wage orders and rates",
+      "url": "https://nwpc.dole.gov.ph/regionandwages/national-capital-region/",
+      "date": "28 December 2026 (date read)"
+    },
+    {
+      "name": "Villaraza & Angangco / Legal 500",
+      "title": "DOLE Issues Wage Order No. NCR-28 Amid Pending Litigation Over Wage Order No. NCR-27",
+      "url": "https://www.legal500.com/intelligence/philippines/employment-and-hr/dole-issues-wage-order-no-ncr-28-amid-pending-litigation-over-wage-order-no-ncr-27",
+      "date": "7 October 2026"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "SC asked to stop courts from blocking wage orders",
+      "url": "https://www.manilatimes.net/2026/10/19/news/sc-asked-to-stop-courts-from-blocking-wage-orders/2448206",
+      "date": "19 October 2026"
+    },
+    {
+      "name": "Xero",
+      "title": "NCR minimum wage increase 2026: NCR-28 rates and what Metro Manila employers need to know",
+      "url": "https://www.xero.com/ph/guides/ncr-minimum-wage-increase-2026/",
+      "date": "17 December 2026"
+    }
+  ],
+  "audience": [
+    "Payroll Lead",
+    "HR Director",
+    "C&B Manager"
+  ],
+  "tags": [
+    "Minimum wage",
+    "NCR-28",
+    "NCR-27",
+    "NWPC",
+    "Metro Manila",
+    "Payroll"
+  ],
+  "seoTitle": "Metro Manila Minimum Wage: PHP755 and the January 2027 Step",
+  "seoDescription": "Philippines: the Metro Manila minimum wage is PHP755 under NCR-28. Why the 20 January 2027 step under NCR-27 is on hold and what payroll can prepare.",
+  "publishAt": "2026-12-28T21:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-metro-manila-minimum-wage-755-wage-order-ncr-27-january-2027.jpg"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "singapore-forklift-refresher-training-every-three-years-1-january-2027",
+  "title": "Singapore: Forklift Operators Need Refresher Training Every Three Years From 1 January 2027, MOM Says",
+  "category": "Training",
+  "countries": [
+    "Singapore"
+  ],
+  "articleType": "explainer",
+  "dek": "Singapore's Ministry of Manpower says employers must make sure that forklift operators attend refresher training once every three years from 1 January 2027. The enhanced course takes 12 hours, so companies with many operators need a schedule as well as a budget.",
+  "summaryHtml": "<ul><li>The Ministry of Manpower (MOM) announced the requirement in November 2024 and gave the details in circular MOM/OSHD/2025-01 of 3 January 2025.</li><li>Operators need a refresher at least once every three years after the initial WSQ Operate Forklift Course, and again within three years of each refresher.</li><li>The enhanced course has three parts of four hours each: e-learning, case study discussion and a practical session.</li><li>MOM said forklifts were involved in one in four fatal vehicular accidents at work in 2022 and 2023.</li></ul>",
+  "analysisHtml": "<h3>The legal status, as far as the documents show</h3><p>The circular of January 2025 said that MOM intended to amend the workplace safety and health laws to make the refresher mandatory. MOM's FAQ, last updated on 28 October 2026, tells employers that they must ensure the training from 1 January 2027. We did not find the text of an amendment at the time of writing. The FAQ and the circular do not state a penalty either. Employers who need the exact legal wording should ask MOM, but the date and the interval are the same in both documents.</p><h3>Experienced operators are the ones most likely to be caught out</h3><p>New operators have a recent certificate, so their three years are still running. The people to check first are those who took the initial course long ago and have worked safely since. The circular gave all operators until 1 January 2027 to comply, and it does not describe an extra period for long-serving staff. A person can be the most skilled driver on the site and still have an expired date in the training file.</p><h3>The duty reaches beyond the direct employer</h3><p>The circular names occupiers, employers and principals. Each is responsible for seeing that operators complete the refresher in time before they are authorised to operate a forklift. A warehouse that uses a contractor's drivers therefore has a reason to ask for their training dates, and should not assume that the contractor has checked.</p><h3>Why three years, and why 12 hours</h3><p>The three-year interval is not new. MOM noted in 2024 that existing safety guidelines already recommended it. What changes is that a recommendation becomes a requirement. MOM also reported that close to 8 in 10 forklift-related contraventions involved operators without a refresher in the previous three years. This does not prove that the missing course caused the breach, but it explains the focus. The format matters for planning: the four hours of e-learning can be done at different times, while the discussion and the practical session take people off the floor.</p>",
+  "actionHtml": "<h3>For L&D Managers</h3><ol><li>Build one list with each operator's name, date of the initial course, date of the last refresher and the next due date.</li><li>Book the operators with the oldest dates first. If places are limited, ask several approved providers.</li><li>Spread the renewals over the year, so that the whole team does not expire in the same month three years later.</li></ol><h3>For HR and Operations Managers</h3><ol><li>Agree on what happens when an operator's date has passed: who takes over the work, and who confirms that the person may drive again.</li><li>Ask contractors and labour suppliers for the same dates.</li><li>Treat operators of forklifts above 5 tonnes separately. MOM's FAQ says they must also attend the Heavy Forklift Course.</li></ol><h3>For Team Leads</h3><ol><li>After the course, watch one normal shift and discuss one habit with each operator. This helps to carry the training into daily work.</li></ol>",
+  "faqHtml": "<h3>How often do forklift operators need refresher training in Singapore?</h3><p>At least once every three years, counted from the initial WSQ Operate Forklift Course or from the last refresher. MOM applies this from 1 January 2027.</p><h3>How long is the forklift refresher course?</h3><p>The MOM circular lists 12 hours: four hours of e-learning, four hours of group discussion and four hours of practical training, with assessments in the e-learning and practical parts.</p><h3>Who is responsible for the training?</h3><p>Occupiers, employers and principals, according to the circular. They should confirm that the refresher is complete before they authorise a person to operate a forklift.</p>",
+  "dataFigure": "3 years",
+  "dataLabel": "Longest gap between forklift refresher courses from 1 January 2027",
+  "dataSource": "Ministry of Manpower, FAQ, updated 28 October 2026",
+  "sources": [
+    {
+      "name": "Ministry of Manpower",
+      "title": "Circular MOM/OSHD/2025-01: Mandating Forklift Operator Refresher Training Course",
+      "url": "https://www.mom.gov.sg/-/media/mom/documents/safety-health/circulars/2025/circular-20250103-mandating-forklift-operator-refresher-training-course.pdf",
+      "date": "3 January 2025"
+    },
+    {
+      "name": "Ministry of Manpower",
+      "title": "How often do I have to send my forklift operators for refresher training?",
+      "url": "https://www.mom.gov.sg/faq/licensing/how-often-do-i-have-to-send-my-forklift-operators-for-refresher-training",
+      "date": "28 October 2026"
+    },
+    {
+      "name": "Ministry of Manpower",
+      "title": "Enhanced Forklift Operator Refresher Training Course and New Refresher Training Requirement",
+      "url": "https://www.mom.gov.sg/newsroom/press-releases/2024/1106-enhanced-forklift-operator-refresher-training-course-and-new-refresher-training-requirement",
+      "date": "6 November 2024"
+    }
+  ],
+  "audience": [
+    "L&D Manager",
+    "HR Manager",
+    "Operations Manager"
+  ],
+  "tags": [
+    "Forklift",
+    "Refresher training",
+    "Ministry of Manpower",
+    "Workplace safety",
+    "Training records",
+    "Deadline"
+  ],
+  "seoTitle": "Singapore Forklift Refresher Training Rule From Jan 2027",
+  "seoDescription": "Singapore: MOM requires forklift operators to attend refresher training every three years from 1 January 2027. Who is responsible and how to schedule it.",
+  "publishAt": "2026-12-28T20:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/singapore-forklift-refresher-training-every-three-years-1-january-2027.jpg"
+}

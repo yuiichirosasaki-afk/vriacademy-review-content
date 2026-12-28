@@ -1,0 +1,61 @@
+{
+  "slug": "malaysia-expatriate-succession-plan-declaration-1-january-2027",
+  "title": "Malaysia: Annual Expatriate Succession Plan Declaration Starts on 1 January 2027 for EP Categories II and III",
+  "category": "Labour Law",
+  "countries": [
+    "Malaysia"
+  ],
+  "articleType": "explainer",
+  "dek": "From 1 January 2027, companies registered with Malaysia's Expatriate Services Division that employ expatriates under Employment Pass Categories II and III must declare a succession plan every year. The first declaration can be made at any time in 2027, but it asks for workforce data and a localisation plan that take time to prepare.",
+  "summaryHtml": "<ul><li>The Expatriate Services Division (ESD) requires an annual Expatriate Succession Plan declaration from 1 January 2027, submitted through the Xpats Gateway portal.</li><li>It is mandatory for companies with expatriates under Employment Pass Categories II and III. ESD's FAQ mentions no duty for companies that have only Category I expatriates.</li><li>For 2027 the declaration may be submitted throughout the year. From 2028 it must be submitted in the fourth quarter of each year.</li><li>One plan covers the whole company. It is not prepared for each expatriate.</li><li>The start was first set for 1 June 2026 and was later postponed to 1 January 2027.</li></ul>",
+  "analysisHtml": "<h3>What the declaration asks for</h3><p>ESD's FAQ lists four kinds of information: the overall manpower structure, with local and foreign headcount; the turnover rate; how the company applies the 1:3 Internship Policy; and a localisation plan. Supporting documents are added where applicable. Three of the four are data that HR already holds or can calculate. The localisation plan is different. The FAQ says it should be realistic and measurable, and it offers ten named categories, from mentoring and cross-training to overseas assignments, certification courses and sponsorship, plus an open category called Others. A company may choose more than one, and existing training or mentoring programmes may be counted if they are relevant.</p><h3>How much weight it carries</h3><p>The FAQ gives two messages that need to be read together. It says the plan is not intended to be a determining factor in the approval of expatriate applications. It also says that failure to comply with the requirement, or to carry out the plan, may affect how an application is evaluated. In practice, a thin plan is unlikely to be the only reason for a refusal, but a missing declaration could become a problem when a pass is due for renewal. The FAQ does not mention a fine, and it does not name an Act or regulation as the legal basis.</p><h3>An open year does not mean a free year</h3><p>No single deadline applies in 2027, so it is easy to leave the task until December. The FAQ does not say whether a pass application made early in 2027 will be checked for a declaration. Companies with Category II or III renewals in the first half of the year therefore have the strongest reason to prepare early, and to ask the MYXpats helpdesk how the two processes connect. The declaration can be updated after it is validated, so an early version is not final.</p><h3>Who is outside this FAQ</h3><p>The FAQ applies only to companies registered with ESD. Companies under the Malaysia Digital Economy Corporation (MDEC), the Malaysian Investment Development Authority (MIDA) or the Iskandar Regional Development Authority (IRDA) are told to check with their own agency. Advisers describe the scope of the postponement differently: EY says it applies across all of these authorities, while Fragomen refers to ESD and MDEC companies. A group with entities under different agencies should not assume that one answer fits all of them.</p>",
+  "actionHtml": "<h3>For HR Directors</h3><ol><li>List every expatriate by pass category, expiry date and approving agency. This shows whether the company is covered and which renewals come first.</li><li>Decide who owns the plan. It joins workforce data, training and immigration, which often sit with three different people.</li><li>Where no local successor has been identified, prepare the reason in writing. The FAQ allows this under the Others category, with a justification.</li></ol><h3>For Talent and L&D Managers</h3><ol><li>Collect the mentoring, training and certification programmes that already prepare local employees for these roles, with dates and participants.</li><li>For each targeted role, write down the skills to be transferred, the method and a realistic date.</li></ol><h3>For Mobility and HR Operations Leads</h3><ol><li>Check access to Xpats Gateway and agree on how the turnover rate is calculated, so that the figure is the same next year.</li><li>Put the fourth quarter of 2028 in the compliance calendar now.</li></ol>",
+  "faqHtml": "<h3>Is an expatriate succession plan mandatory in Malaysia?</h3><p>Yes, for ESD-registered companies that employ expatriates under Employment Pass Categories II and III, from 1 January 2027. Companies under MDEC, MIDA or IRDA should confirm the rules with their agency.</p><h3>What is the deadline for the 2027 declaration?</h3><p>ESD's FAQ says declarations for 2027 may be submitted throughout the year. From 2028 they must be submitted in the fourth quarter.</p><h3>Does each expatriate need a separate plan?</h3><p>No. The plan is prepared at company level and reflects the overall approach to expatriate posts and local talent.</p>",
+  "dataFigure": "1 Jan 2027",
+  "dataLabel": "Start of the annual expatriate succession plan declaration",
+  "dataSource": "Expatriate Services Division (ESD), FAQ, December 2026",
+  "sources": [
+    {
+      "name": "Expatriate Services Division (ESD)",
+      "title": "Frequently Asked Questions: Expatriate Succession Plan Effective 1 January 2027",
+      "url": "https://esd.imi.gov.my/portal/pdf/Succession%20Plan%20FAQ.pdf",
+      "date": "December 2026"
+    },
+    {
+      "name": "Vialto Partners",
+      "title": "Updates from ESD on expatriate succession planning requirements effective January 1, 2027",
+      "url": "https://vialtopartners.com/regional-alerts/malaysia-immigration-updates-from-esd-on-expatriate-succession-planning-requirements-effective-january-1-2027",
+      "date": "21 December 2026"
+    },
+    {
+      "name": "Fragomen",
+      "title": "Malaysia: Succession Plan Requirement for ESD and MDEC Companies Deferred to January 2027",
+      "url": "https://www.fragomen.com/insights/malaysia-succession-plan-requirement-for-esd-and-mdec-companies-deferred-to-january-2027.html",
+      "date": "15 June 2026"
+    },
+    {
+      "name": "EY",
+      "title": "Transitional concessions for implementation of succession plan and revised salary requirements for certain Employment Passes",
+      "url": "https://www.ey.com/en_gl/technical/tax-alerts/transitional-concessions-for-ep-salary-succession",
+      "date": "11 June 2026"
+    }
+  ],
+  "audience": [
+    "HR Director",
+    "Talent Manager",
+    "Global Mobility Lead"
+  ],
+  "tags": [
+    "Employment Pass",
+    "Succession plan",
+    "ESD",
+    "Xpats Gateway",
+    "Expatriates",
+    "Deadline"
+  ],
+  "seoTitle": "Malaysia Expatriate Succession Plan: Rules From 1 Jan 2027",
+  "seoDescription": "Malaysia requires an annual expatriate succession plan declaration from 1 January 2027 for EP Categories II and III. Who is covered and what to prepare.",
+  "publishAt": "2026-12-28T17:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/malaysia-expatriate-succession-plan-declaration-1-january-2027.jpg"
+}
