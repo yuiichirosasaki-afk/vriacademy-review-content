@@ -1,7 +1,405 @@
 {
-  "generatedAt": "2026-12-29T08:50:25+08:00",
+  "generatedAt": "2026-12-30T05:52:57+08:00",
   "site": "VRIAcademy Review",
   "articles": [
+    {
+      "slug": "hansei-team-reflection-45-minute-year-end-meeting",
+      "title": "Hansei for Office Teams: A 45-Minute Reflection Meeting to Close the Year and Change One Habit",
+      "category": "Japanese Work Methods",
+      "countries": [],
+      "articleType": "guide",
+      "dek": "Hansei is the Japanese practice of looking back honestly at your own work and deciding what to change. This guide turns it into one 45-minute team meeting with a fixed agenda, sample questions and a one-line promise that you can check in January.",
+      "summaryHtml": "<ul><li>Choose one piece of finished work to look at, not the whole year.</li><li>Compare the plan with what happened before anyone gives an opinion.</li><li>Let each person speak about their own part first, starting with the most senior.</li><li>End with one changed habit, one owner and one date for the check.</li></ul>",
+      "analysisHtml": "<h3>1. Choose one piece of work, not the whole year</h3><p>Hansei is usually translated as reflection. It is not a performance review and not a search for the guilty person. It asks one question: what will we do differently next time, starting with me?</p><p>A question about the whole year is too wide. People answer it with general sentences such as “communication could be better”, and nothing follows. Choose one piece of work that is finished, that everyone took part in and that will come back. Example: the annual leave balance check, the December payroll, or the recruitment of three customer service staff in October. Good results are suitable too. A team that met its target can still ask what was luck and what was method.</p><p>Send the invitation two days before: “On Thursday we will look back at the December payroll for 45 minutes. Please bring one thing in your own work that you would do differently. We will not discuss salaries, ratings or persons.”</p><h3>2. Minutes 0 to 10: put the facts side by side</h3><p>Draw two columns on a board or a shared page: what we planned, and what happened. Fill them together, with dates and numbers only. Example: “Plan: attendance data closed on 18 December. Happened: closed on 21 December. Plan: no corrections after release. Happened: four corrections.”</p><p>Do not allow reasons yet. If someone says “because sales was late again”, write the fact (“sales data arrived on 20 December”) and leave the judgement out. This step feels slow, but it saves time later. Two people who remember the same week differently cannot agree on a lesson.</p><h3>3. Minutes 10 to 25: each person speaks about their own part</h3><p>Go round the table. Each person answers two questions in about two minutes: What in my own part went well, and why? What in my own part would I do differently?</p><p>The team lead speaks first and gives a real example, not a polite one: “I told you about the new allowance on the 17th, although I had known since the 10th. Next time I will tell you on the same day, even if the details are not ready.” When the most senior person begins like this, the others can speak openly. When the lead begins with other people's mistakes, the meeting is over, although it may continue for another half hour.</p><p>If somebody speaks about a colleague's part, bring them back kindly: “Let us keep that for them to say. What could you change on your side?” If somebody blames only themselves, look at the conditions: “What would have made it easier for you to do it on time?” In a mixed or hybrid group, let people write for three minutes before they speak. It helps those who prefer to think first and those who join by video.</p><h3>4. Minutes 25 to 40: choose one habit</h3><p>You will now have several good ideas. Write them all down and choose one. Use two tests: Can we start it in the next two weeks? Can someone outside the team see whether we do it?</p><p>“We will communicate earlier” fails the second test. “On the first working day of each month, the payroll lead sends sales a two-line reminder with the closing date” passes both. Write the result in one line with four parts: who, does what, when, and how we will check it. Example: “Payroll lead, sends the reminder, first working day of the month, checked on 1 February by looking at the date of the message.”</p><h3>5. Minutes 40 to 45: set the check and close</h3><p>Put the check in the calendar before people leave the room. Ten minutes in a normal team meeting are enough. The only questions are: Did we do it? Did it help? Do we keep it, change it or stop it?</p><p>Finish by naming one thing that the team did well and will keep. Reflection that only finds faults is a meeting people learn to avoid. Keep the notes within the team as well. If the page is later used in an appraisal, nobody will speak openly the next time.</p>",
+      "actionHtml": "<h3>For team leads</h3><ol><li>Choose one finished piece of work from December and book 45 minutes in the first two weeks of January.</li><li>Prepare your own example first. Write one sentence about something you would do differently, and read it aloud to check that it is about you.</li></ol><h3>For HR managers</h3><ol><li>Try the meeting in the HR team before you offer it to others.</li><li>Agree with department heads that the notes will not be used in performance ratings.</li></ol><h3>For team members</h3><ol><li>Before the meeting, look at your calendar and messages from the period. Note one date on which an earlier message or question would have helped.</li></ol>",
+      "faqHtml": "<h3>What does hansei mean at work?</h3><p>It means looking back honestly at your own part in a piece of work and deciding what to change next time. It is done after good results as well as after problems.</p><h3>How is hansei different from a performance review?</h3><p>A performance review looks at one person and often leads to a rating. Hansei looks at a piece of work, everyone speaks about their own part, and the result is one changed habit.</p><h3>How often should a team hold a reflection meeting?</h3><p>A practical rhythm is after each larger piece of work that will come back, such as a payroll year-end or a recruitment round. Hold the next one only after the last promise has been checked.</p>",
+      "sources": [],
+      "seoTitle": "Hansei Meeting: A 45-Minute Agenda for Office Teams",
+      "seoDescription": "How to run a hansei reflection meeting in 45 minutes: agenda, sample questions for team leads and a one-line promise you can check a month later.",
+      "audience": [
+        "Team Lead",
+        "HR Manager",
+        "L&D Manager"
+      ],
+      "tags": [
+        "Hansei",
+        "Reflection",
+        "Team meetings",
+        "Continuous improvement",
+        "Templates"
+      ],
+      "publishAt": "2026-12-30T14:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/hansei-team-reflection-45-minute-year-end-meeting.jpg"
+    },
+    {
+      "slug": "indonesia-severance-reserve-fund-law-27-2026-october-2027",
+      "title": "Indonesia's Severance Reserve Fund: No Rate and No Manager Yet, With a One-Year Limit of 28 October 2027",
+      "category": "Labour Law",
+      "countries": [
+        "Indonesia"
+      ],
+      "articleType": "explainer",
+      "dek": "Indonesia's Law No. 27 of 2026 requires employers, except micro and small businesses, to set money aside for severance. The rate and the managing institution still depend on a government regulation, and the ministry has denied that a manager has been chosen.",
+      "summaryHtml": "<ul><li>Law No. 27 of 2026 on employment protection, in force since 28 October 2026, creates a severance reserve fund in Article 253. Micro and small businesses are exempt.</li><li>A government institution will manage the money. The Ministry of Manpower said on 14 November 2026 that none has been appointed and that a claim naming the state investment body Danantara is untrue.</li><li>Minister of Manpower Yassierli said on 17 November 2026 that the details need an implementing regulation, which is not ready.</li><li>CNN Indonesia reports that the duty applies at the latest one year after the law was issued, which is 28 October 2027.</li><li>If an employee resigns, the institution returns the money to the employer within 14 working days, according to the same report.</li></ul>",
+      "analysisHtml": "<h3>What changes: severance becomes cash, not only a promise</h3><p>Severance pay is not new in Indonesia. Until now a company could show the obligation in its accounts and find the money when a termination happened. Under the new law, money will be held by an institution outside the company before any termination. CNN Indonesia, citing the law, describes the flow. The employer sets the fund aside from company assets each year. When employment is terminated, the institution pays the worker directly at the employer's request. If the fund is too small, the employer pays the difference, and if it is too large, the rest returns to the employer. The total severance owed is set by other articles. The fund changes when the cash leaves the company, and who holds it.</p><h3>Why nobody can calculate the cost yet</h3><p>Three facts are missing: the rate, the manager and the payment calendar. They are left to a government regulation. Any percentage now in circulation is therefore an assumption. What a company can calculate is its own exposure: how much severance it would owe under the present tables if employment ended for the most likely reasons. That number does not depend on the regulation, and it will be the base for every later scenario.</p><h3>One date, two descriptions</h3><p>The sources agree on 28 October 2027 but describe it differently. CNN Indonesia cites Article 321 and says that the employers' duty applies by then at the latest. The legal service CML cites Article 312 and says that the implementing regulation must be issued by then. Both can be true. If both happen near the end of the period, companies would have little time between the final rules and the first payment. The minister has said that the process will be long and will include the House of Representatives and the President, and the ministry promises public consultation. A late regulation is a real possibility, although this is our reading and not an official statement.</p><h3>Who is covered, and what remains unclear</h3><p>A ministry official quoted by CNN Indonesia says that the provision starts with the employment relationship for permanent employees. CML adds that the fund is meant for workers who are dismissed for reasons other than retirement and who are not in a pension programme. If the regulation confirms this, companies with a pension programme may be in a different position, so do not assume either way. Administrative sanctions apply to employers who do not comply, from a written warning up to limits on business activity. The sources differ on the most severe step. This article relies on press and legal reports; the official text of the law could not be opened at the time of writing.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>Confirm the size category of each legal entity. The exemption is for micro and small businesses, and a group may contain companies on both sides of the line.</li><li>Ask your employers' association how it will take part in the public consultation, and give it your practical questions.</li></ol><h3>For C&B and Payroll Leads</h3><ol><li>Prepare one clean list of permanent employees with start date, wage base and pension programme membership. Any formula will probably need these fields.</li><li>Do not deduct anything from wages for the fund. The reports describe it as the employer's money.</li></ol><h3>For Finance</h3><ol><li>Calculate the present severance exposure with HR, then prepare a low, a middle and a high cash scenario for late 2027. Mark all three as assumptions.</li><li>Ask the auditor how money held by an outside institution would appear beside the existing provision.</li></ol>",
+      "faqHtml": "<h3>What is the severance reserve fund in Indonesia?</h3><p>It is money that an employer must set aside in advance under Article 253 of Law No. 27 of 2026, to pay workers' rights when employment is terminated.</p><h3>How much must employers pay into the fund?</h3><p>No rate has been set in the reports available. It is left to a government regulation that had not been issued when these reports were published in November 2026.</p><h3>Will Danantara manage the severance fund?</h3><p>The Ministry of Manpower said on 14 November 2026 that this claim is untrue and that no institution has been appointed.</p>",
+      "dataFigure": "28 Oct 2027",
+      "dataLabel": "One-year limit in the law for the severance reserve fund",
+      "dataSource": "Law No. 27 of 2026, reported by CNN Indonesia, 16 November 2026",
+      "sources": [
+        {
+          "name": "ANTARA",
+          "title": "Government still preparing implementing rules on severance reserve fund (in Indonesian)",
+          "url": "https://www.antaranews.com/berita/5859167/pemerintah-masih-siapkan-peraturan-turunan-dana-cadangan-pesangon",
+          "date": "17 November 2026"
+        },
+        {
+          "name": "CNN Indonesia",
+          "title": "When must companies set aside the severance reserve fund? (in Indonesian)",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261116164026-92-1427766/kapan-perusahaan-wajib-sisihkan-dana-cadangan-pesangon",
+          "date": "16 November 2026"
+        },
+        {
+          "name": "Jurnal Patroli News",
+          "title": "Ministry denies severance fund is managed by Danantara (in Indonesian)",
+          "url": "https://jurnalpatrolinews.co.id/nasional/dana-cadangan-pesangon-kemnaker-danantara/",
+          "date": "15 November 2026"
+        },
+        {
+          "name": "CML",
+          "title": "Law No. 27 of 2026 on employment protection: complete guide (in Indonesian)",
+          "url": "https://www.callmylawyer.id/artikel/uu-pelindungan-ketenagakerjaan-2026",
+          "date": "21 November 2026"
+        }
+      ],
+      "seoTitle": "Indonesia Severance Reserve Fund: What Is Known So Far",
+      "seoDescription": "Indonesia's Law 27 of 2026 creates a severance reserve fund. Who is covered, what is still undecided, and what HR can prepare before October 2027.",
+      "audience": [
+        "HR Director",
+        "C&B Manager",
+        "CFO"
+      ],
+      "tags": [
+        "Severance",
+        "Law No. 27 of 2026",
+        "Kemnaker",
+        "Danantara",
+        "Labour cost",
+        "Deadline"
+      ],
+      "publishAt": "2026-12-30T13:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/indonesia-severance-reserve-fund-law-27-2026-october-2027.jpg"
+    },
+    {
+      "slug": "thailand-wef-2027-64-of-100-workers-need-training-by-2032",
+      "title": "Thailand: 64 of Every 100 Workers Will Need Training by 2032, and 13 May Not Get It, WEF Survey Says",
+      "category": "Training",
+      "countries": [
+        "Thailand"
+      ],
+      "articleType": "analysis",
+      "dek": "Employers in Thailand expect most of their workers to need new skills by 2032, according to the World Economic Forum's latest survey. A separate survey of 108 Thai organisations suggests that the harder problem is not the budget but making training work.",
+      "summaryHtml": "<ul><li>The World Economic Forum (WEF) asked more than 1,500 large employers in 55 economies about the years 2027 to 2032. The Nation reported the results for Thailand on 6 December 2026.</li><li>Of every 100 workers in Thailand, 64 are expected to need training by 2032: 31 can build on their skills in the present role, 20 could move to a different role, and 13 are unlikely to get the training they need.</li><li>Employers expect 37% of core job skills to change by 2032, compared with 40% worldwide.</li><li>In a separate survey of 108 Thai organisations by the training company FutureSkill, with Hewitt Consulting, only about one in six clearly saw its skills gap shrink within one year.</li></ul>",
+      "analysisHtml": "<h3>Thirteen is the number to plan around</h3><p>The figure of 64 will be quoted most often, but it is the same as the world figure in the report, also 64. The more useful figure is 13. It means that about one in five of the workers who need training in Thailand is not expected to receive it. The average does not say who they are. In many companies the people most easily left out are those on shifts, at small sites, on short contracts or without a company email address. That is a general observation and not a finding of the survey. Your own attendance list from 2026 can show quickly whether it is true for you.</p><h3>Two kinds of training, two different budgets</h3><p>The survey separates 31 workers who will learn more for the job they have from 20 who could move to another job. These need different plans. The first group needs short, regular learning close to daily work. The second needs a named future post, time away from the present one and a manager at the other end who is ready to receive them. The figures for Southeast Asia as a whole are almost the same, at 32 and 20, as People Matters reports. A single training catalogue usually serves the first group and forgets the second.</p><h3>HR's own office is on the list</h3><p>Among the jobs expected to shrink by 2032 in Thailand are data entry clerks (down 25%), administrative assistants (down 23%) and accounting, bookkeeping and payroll clerks (down 21%). These are employers' expectations and not a forecast of layoffs. They do mean that HR and payroll teams belong among the 20 who may change roles, and not only among the people who organise training for others.</p><h3>Money is not named as the main obstacle</h3><p>In the FutureSkill survey, nearly half of the organisations plan a larger skills budget for 2027. The main obstacles named are employees' time and unclear benefits. FutureSkill sells training and the report was published as a promotional article, which does not describe the method in detail, so treat its figures as an indication. The message is still worth testing: a larger budget without free hours and without a way to check results may repeat the outcome of 2026. The WEF figures have a limit as well. The sample is of large employers, and the reports we read do not give the number of Thai companies in it.</p>",
+      "actionHtml": "<h3>For L&D Managers</h3><ol><li>Take the 2026 training records and list the employees with no training hours. Look for a pattern by site, shift, contract type and job level.</li><li>Divide the 2027 plan into two lists: skills for the present role, and moves to a named different role.</li><li>For each course, write one result that a manager can see at work after 60 days, and the date of the check.</li></ol><h3>For HR Directors</h3><ol><li>Ask each department head to agree on the working hours that will be free for training in 2027, not only on the money.</li><li>Include HR, payroll and administration in the plan for changing roles.</li></ol><h3>For Team Leads</h3><ol><li>Choose one skill per person for the first quarter and give a real task in which it will be used.</li></ol>",
+      "faqHtml": "<h3>How many workers in Thailand will need training by 2032?</h3><p>Employers in the WEF survey expect 64 of every 100 to need it. Of these, 13 are unlikely to get the training they need.</p><h3>Which skill do employers in Thailand expect to use more?</h3><p>AI literacy is at the top of the list, The Nation reports from the WEF survey.</p><h3>Does the WEF survey cover small companies?</h3><p>The Nation describes the sample as large employers. A smaller company can use the figures as a starting question but should check its own records.</p>",
+      "dataFigure": "64 of 100",
+      "dataLabel": "Workers in Thailand expected to need training by 2032",
+      "dataSource": "WEF employer survey, reported by The Nation, 6 December 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "No need",
+            "value": 36,
+            "display": "36"
+          },
+          {
+            "label": "Same role",
+            "value": 31,
+            "display": "31"
+          },
+          {
+            "label": "New role",
+            "value": 20,
+            "display": "20"
+          },
+          {
+            "label": "Not trained",
+            "value": 13,
+            "display": "13"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "WEF survey points to above-average change in Thai job market by 2032",
+          "url": "https://www.nationthailand.com/business/economy/40074325",
+          "date": "6 December 2026"
+        },
+        {
+          "name": "People Matters",
+          "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027?",
+          "url": "https://sea.peoplemattersglobal.com/news/ai-and-emerging-tech/ai-job-redesign-and-talent-gaps-how-india-sea-and-australia-see-the-future-of-work-in-2027-53713",
+          "date": "3 December 2026"
+        },
+        {
+          "name": "RAiNMaker",
+          "title": "FutureSkill reveals skills survey of 108 Thai organisations (in Thai)",
+          "url": "https://www.rainmaker.in.th/thailand-workforce-skills-learning-report-2026/",
+          "date": "27 November 2026"
+        },
+        {
+          "name": "Red Asia Group",
+          "title": "WEF Future of Jobs 2027: what it shows for Indonesia",
+          "url": "https://www.redasiainc.com/knowledge/indonesian-employers-expect-most-of-their-staff-to-need-retraining-by-2032",
+          "date": "21 December 2026"
+        }
+      ],
+      "seoTitle": "Thailand: 64 in 100 Workers Need Training by 2032",
+      "seoDescription": "Employers in Thailand expect 64 of 100 workers to need training by 2032, and 13 may miss it. What L&D managers can check in their 2027 plan.",
+      "audience": [
+        "L&D Manager",
+        "HR Director",
+        "Team Lead"
+      ],
+      "tags": [
+        "World Economic Forum",
+        "Future of Jobs",
+        "Reskilling",
+        "Training plan",
+        "AI literacy",
+        "FutureSkill"
+      ],
+      "publishAt": "2026-12-30T11:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-wef-2027-64-of-100-workers-need-training-by-2032.jpg"
+    },
+    {
+      "slug": "thailand-unemployment-430000-third-quarter-2026-job-adverts",
+      "title": "Thailand: Unemployment Reaches 430,000 as Factories Both Cut Workers and Advertise More Jobs",
+      "category": "Hiring & Retention",
+      "countries": [
+        "Thailand"
+      ],
+      "articleType": "analysis",
+      "dek": "Thailand's unemployment rate rose to 1.02% in the third quarter of 2026, from 0.76% a year earlier. Job adverts show that demand has moved between sectors, so more applicants does not mean that every post is easier to fill.",
+      "summaryHtml": "<ul><li>About 430,000 people were unemployed in Thailand in the third quarter of 2026, according to figures that the state planning agency NESDC released on 23 November 2026.</li><li>Employment rose by 5.7% to 42.1 million, but Xinhua reports that about four-fifths of the increase came from a revised survey questionnaire.</li><li>Most of the newly unemployed came from manufacturing. Layoffs, closures, ended contracts and dismissals were among the reasons, Thai PBS World reports.</li><li>The recruitment platform JOBBKK counted 31% more adverts in manufacturing and distribution in the first nine months of 2026 than a year earlier, and 11% fewer in retail.</li><li>About 93,000 people had been out of work for a year or more, up 45%.</li></ul>",
+      "analysisHtml": "<h3>The strong employment figure is mostly a change of method</h3><p>A rise of 5.7% in employment looks like a boom. If four-fifths of it comes from the new questionnaire, the increase on a comparable basis is closer to 1%. That is our estimate from the published share. The reports we read do not say how far the new survey affected the unemployment figures, so the comparison with 2025 needs some care too. The direction is supported by a separate source, the social security records: the unemployment rate among insured workers rose from 1.99% to 2.47%.</p><h3>Factories are letting people go and looking for people</h3><p>The two facts about manufacturing seem to contradict each other. They probably describe different jobs. JOBBKK's figures show more adverts for engineers, up by between 11% and 70% depending on the field, and for technical staff, up by between 26% and 41%. Thai PBS World names a mismatch of skills as a reason why people who lost manufacturing jobs find it hard to get new ones. An experienced operator from a closed line may be available this month, while the maintenance technician you need is being sought by several employers at once. One recruitment plan for the whole factory will not work for both.</p><h3>Office and shop roles: more applicants per post is likely</h3><p>Adverts fell by 42% in commercial banking, 33% in hotels and 19% in advertising agencies. Adverts for cashiers and customer service counters fell by 47%. Employers who hire for administration, service or sales are likely to see more applications, including from people with long experience. The hotel figure deserves caution. Official data show employment in hotels and restaurants growing, while this platform shows fewer adverts. One platform is not the whole market, and many hotels hire through other channels.</p><h3>The quiet signal is short hours</h3><p>People who have a job but work few hours increased by 29.1% to about 2.1 million, Xinhua reports. They are nearly five times as many as the unemployed, and the low unemployment rate does not show them. For a recruiter they are possible candidates who may never appear in a search for the unemployed. For an employer with staff on short hours, they are a retention risk: these employees have a reason to look around.</p>",
+      "actionHtml": "<h3>For Talent Leads</h3><ol><li>Divide open posts into two groups: those with many likely applicants and those with few. Give the second group more time, a wider search and an earlier salary decision.</li><li>For technical posts, list which skills are needed on the first day and which can be taught in three months. Test applicants from other industries against the first list only.</li></ol><h3>For HR Directors</h3><ol><li>Look at employees who have worked reduced hours since July and decide who needs a conversation about the coming months.</li><li>Check your screening rules for long gaps in employment. With 93,000 people out of work for a year or more, an automatic filter removes a growing group.</li></ol><h3>For Line Managers</h3><ol><li>Agree with HR on how to answer a larger number of applications, so that every applicant receives a reply.</li></ol>",
+      "faqHtml": "<h3>What is the unemployment rate in Thailand?</h3><p>It was 1.02% in the third quarter of 2026, or about 430,000 people. A year earlier it was 0.76%.</p><h3>Which jobs are in demand in Thailand?</h3><p>JOBBKK's adverts for January to September 2026 show growth in energy (41%), manufacturing and distribution (31%), transport and logistics (14%) and IT (11%), compared with the same period of 2025.</p><h3>Why is Thailand's unemployment rate so low?</h3><p>The rate counts only people without any work who meet the survey's definition. People on short hours are counted as employed, and there were about 2.1 million of them.</p>",
+      "dataFigure": "1.02%",
+      "dataLabel": "Unemployment rate in Thailand, third quarter of 2026",
+      "dataSource": "NESDC, 23 November 2026, reported by Thai PBS World",
+      "chart": {
+        "bars": [
+          {
+            "label": "Q3 2025",
+            "value": 0.76,
+            "display": "0.76%"
+          },
+          {
+            "label": "Q2 2026",
+            "value": 0.95,
+            "display": "0.95%"
+          },
+          {
+            "label": "Q3 2026",
+            "value": 1.02,
+            "display": "1.02%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Thai PBS World",
+          "title": "Employment and jobless rate both edge up in Q3: NESDC",
+          "url": "https://www.thaipbsworld.com/economy/573170",
+          "date": "23 November 2026"
+        },
+        {
+          "name": "Xinhua",
+          "title": "Survey revision lifts Thailand's Q3 employment alongside investment, tourism",
+          "url": "https://english.news.cn/20261123/e1d996ffa182485281d07dfcb8f98e38/c.html",
+          "date": "23 November 2026"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thailand's skills mismatch deepens as AI reshapes job market ahead of 2027",
+          "url": "https://www.nationthailand.com/business/economy/40073893",
+          "date": "25 November 2026"
+        },
+        {
+          "name": "The Thaiger",
+          "title": "NESDC reports more Thai workers struggle to find jobs amid automation",
+          "url": "https://thethaiger.com/hot-news/economy/thailands-total-number-of-unemployed-people-climbed-to-430000",
+          "date": "24 November 2026"
+        }
+      ],
+      "seoTitle": "Thailand Unemployment 1.02%: What It Means for Hiring",
+      "seoDescription": "Thailand had 430,000 unemployed in the third quarter of 2026. What NESDC and JOBBKK data say about which posts will be easier or harder to fill.",
+      "audience": [
+        "Talent Lead",
+        "HR Director",
+        "HR Business Partner"
+      ],
+      "tags": [
+        "Unemployment",
+        "NESDC",
+        "JOBBKK",
+        "Recruitment",
+        "Manufacturing",
+        "Skills mismatch"
+      ],
+      "publishAt": "2026-12-30T10:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-unemployment-430000-third-quarter-2026-job-adverts.jpg"
+    },
+    {
+      "slug": "vietnam-labour-code-amendment-two-new-holidays-1-march-2027",
+      "title": "Vietnam: Labour Code Changes on 1 March 2027 Add Two Holidays, 27 July and 24 November",
+      "category": "Labour Law",
+      "countries": [
+        "Vietnam"
+      ],
+      "articleType": "explainer",
+      "dek": "Law No. 52/2026/QH16 amends Vietnam's Labour Code from 1 March 2027. It writes two more public holidays into the Code, replaces the licence for labour outsourcing with a deposit and a notice, and changes who must be told before a strike.",
+      "summaryHtml": "<ul><li>The National Assembly passed Law No. 52/2026/QH16 on 21 November 2026. It takes effect on 1 March 2027.</li><li>Article 112 of the Labour Code gains two holidays of one day each: 27 July (War Invalids and Martyrs Day) and 24 November (Vietnam Culture Day).</li><li>The newspaper Suc khoe & Doi song counts 13 paid public holidays for employees in 2027.</li><li>Labour outsourcing companies will need a deposit and a notice of operation instead of a licence. Those already licensed before 1 March 2027 do not have to give the notice.</li><li>Written notice of a strike must be sent at least five working days before it begins.</li></ul>",
+      "analysisHtml": "<h3>One of the two days is new in the Code, not in practice</h3><p>The two holidays do not have the same history. The consulting firm Alitium notes that Resolution No. 28/2026/QH16 already made 24 November a paid day off from 2026, before the Labour Code mentioned it. The amendment now puts it in Article 112 beside the older holidays. The day that is new for employers in 2027 is therefore 27 July. A company that gave the day off in November 2026 should count one additional paid day for 2027. A company that missed it has two to add to its calendar, and a question about last November to look at.</p><h3>Both dates fall in the middle of a week</h3><p>In 2027, 27 July is a Tuesday and 24 November is a Wednesday. Neither makes a long weekend. For a factory or a service centre, one free day in mid-week can be harder to plan than a longer closure, because a line stops and starts again within 48 hours. Some employees will ask for leave on Monday 26 July. It helps to decide early how such requests are handled, and to tell customers and suppliers outside Vietnam, who will not know the new dates.</p><h3>Outsourcing: easier to start, so check your supplier</h3><p>From 1 March, only companies that have paid a deposit and notified the authority may supply outsourced workers, and only for the jobs that the Government lists. The licence is no longer the entry point. For client companies, this changes what to ask for. A licence number has been a simple piece of evidence. In future the client will need to see proof of the deposit and of the notice. The law leaves the deposit, the notice procedure and the list of jobs to the Government, so the practical details depend on a further text.</p><h3>Smaller changes, and what we could not check</h3><p>The head of the provincial labour agency may authorise the chairman of a commune People's Committee to register internal work rules, so the office that receives your file may change. Notice of a strike goes to the employer, the commune People's Committee and the provincial labour agency. The conditions for foreign workers in Article 151 are also reworded. The authorities will announce the next year's holiday calendar before 30 September each year. This article relies on the text of the law as reproduced by the legal database LuatVietnam, and on press and law-firm reports. The version in the Official Gazette was not available to us at the time of writing.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>Add 27 July and 24 November 2027 to the company calendar, and check whether contracts, the collective agreement or the internal work rules list the holidays by name.</li><li>Ask where the work rules must be registered in your province after 1 March 2027 before you file a new version.</li></ol><h3>For Payroll Leads</h3><ol><li>Create both dates as public holidays in the payroll and attendance systems, so that work on these days is paid at the holiday rate and not as a normal day.</li><li>Compare the 2027 number of working days with 2026 before you confirm the labour budget.</li></ol><h3>For Operations and Procurement</h3><ol><li>Mark both dates in production and delivery plans, and tell customers abroad.</li><li>If you use outsourced workers, ask the supplier how it will meet the deposit and notice rules, and add this to the contract review.</li></ol>",
+      "faqHtml": "<h3>How many public holidays are there in Vietnam in 2027?</h3><p>Suc khoe & Doi song counts 13 paid days: 1 January, five days for Tet, Hung Kings' Commemoration Day, 30 April, 1 May, 27 July, two days for National Day and 24 November.</p><h3>When does the amended Labour Code take effect in Vietnam?</h3><p>Law No. 52/2026/QH16 takes effect on 1 March 2027. Both new holidays fall after this date in 2027.</p><h3>Do labour outsourcing companies in Vietnam still need a licence?</h3><p>From 1 March 2027 the licence is replaced by a deposit and a notice of operation. Companies licensed before that date do not need to give the notice.</p>",
+      "dataFigure": "1 Mar 2027",
+      "dataLabel": "Date the amended Labour Code takes effect in Vietnam",
+      "dataSource": "Law No. 52/2026/QH16, passed 21 November 2026",
+      "sources": [
+        {
+          "name": "LuatVietnam",
+          "title": "Law No. 52/2026/QH16 amending the Labour Code and four other laws (text in Vietnamese)",
+          "url": "https://luatvietnam.vn/lao-dong/luat-so-52-2026-qh16-sua-doi-bo-luat-lao-dong-luat-luu-tru-luat-binh-dang-gioi-luat-chu-thap-do-luat-viec-lam-459088-d1.html",
+          "date": "4 December 2026"
+        },
+        {
+          "name": "Suc khoe & Doi song",
+          "title": "How many long holidays will employees have in 2027? (in Vietnamese)",
+          "url": "https://suckhoedoisong.vn/nguoi-lao-dong-se-duoc-nghi-them-bao-nhieu-ky-le-dai-ngay-nam-2027-169261229074728678.htm",
+          "date": "29 December 2026"
+        },
+        {
+          "name": "Pham Consult",
+          "title": "Labour Code Changes in Vietnam and 7 Important Updates for March 2027",
+          "url": "https://phamconsult.com/labour-code-changes-in-vietnam/",
+          "date": "December 2026"
+        },
+        {
+          "name": "Alitium",
+          "title": "Vietnam Payroll & HR Compliance Update November 2026",
+          "url": "https://www.alitium.com/vietnam-payroll-hr-compliance-update-november-2026",
+          "date": "November 2026"
+        }
+      ],
+      "seoTitle": "Vietnam Labour Code 2027: Two New Public Holidays",
+      "seoDescription": "Vietnam's amended Labour Code takes effect on 1 March 2027, with new holidays on 27 July and 24 November and new outsourcing rules for employers.",
+      "audience": [
+        "HR Director",
+        "HR Manager",
+        "Payroll Lead"
+      ],
+      "tags": [
+        "Labour Code",
+        "Law 52/2026",
+        "Public holidays",
+        "Outsourcing",
+        "Internal work rules",
+        "Deadline"
+      ],
+      "publishAt": "2026-12-30T08:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-labour-code-amendment-two-new-holidays-1-march-2027.jpg"
+    },
+    {
+      "slug": "philippines-cordillera-caraga-minimum-wage-january-2027",
+      "title": "Philippines: Cordillera Minimum Wage Rises to PHP545 on 2 January 2027, Caraga to PHP498 on 4 January",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Philippines"
+      ],
+      "articleType": "analysis",
+      "dek": "Two Philippine regions start 2027 with new minimum wages. The Cordillera raises its daily rate by PHP40 in one step, while Caraga adds PHP43 in two steps, in January and in May. Both orders also start a short reporting period for employers.",
+      "summaryHtml": "<ul><li>Wage Order No. RTWPB-CAR-25 raises the daily minimum wage in the Cordillera Administrative Region from PHP505 to PHP545 from 2 January 2027.</li><li>Wage Order No. RTWPB XIII (CARAGA)-21 raises the rate in Caraga from PHP475 to PHP498 from 4 January 2027 and to PHP518 from 1 May 2027.</li><li>The National Wages and Productivity Commission (NWPC) affirmed both orders on 15 December 2026. It counts about 21,676 minimum wage earners in the Cordillera and 41,921 in Caraga.</li><li>The monthly minimum for domestic workers becomes PHP7,000 under separate orders: CAR-DW-08 from 2 January and RXIII (CARAGA)-DW-07 from 4 January.</li><li>Employers must report compliance through the DOLE Online Compliance Portal within 15 days after an order takes effect, under Labor Advisory No. 24, Series of 2026.</li></ul>",
+      "analysisHtml": "<h3>One step or two changes the January payroll</h3><p>By our calculation, the Cordillera increase is about 7.9%, and all of it arrives in the first payroll of the year. Caraga's full increase is larger, at about 9.1%, but January brings only about 4.8%. The rest comes on 1 May. An employer with sites in both regions therefore has three dates to manage and not one. The May step is the easier one to miss, because it falls months after the news. It is already fixed in the order, so it can go into the 2027 budget now.</p><h3>Most of the affected workers earn more than the minimum</h3><p>The NWPC expects about 154,641 full-time workers in the Cordillera and 144,761 in Caraga, all paid above the minimum, to benefit indirectly when employers correct wage distortion. That is about seven times the number of minimum wage earners in the Cordillera and more than three times in Caraga. Distortion means that a legal increase at the bottom removes or sharply reduces the pay difference between job levels. A worker on PHP550 a day in Baguio was PHP45 above the minimum in December. In January the difference is PHP5. For many companies this second group, and not the first, will decide the real cost. The NWPC points employers to its Advisory No. 01, Series of 2023, on how to correct distortion.</p><h3>Who is covered and who may ask for an exemption</h3><p>The orders apply to private-sector workers in each region. The Cordillera order covers Abra, Apayao, Benguet, Ifugao, Kalinga, Mountain Province and Baguio City. Retail and service establishments with not more than 10 workers, and enterprises affected by disasters, may apply for exemption under the NWPC's Omnibus Rules. The word to notice is apply: a small shop is not exempt by its size alone. Registered Barangay Micro Business Enterprises are not covered. For domestic workers in Caraga, the NWPC's regional table shows the PHP7,000 rate for chartered cities and first-class municipalities and leaves the line for other municipalities empty, so households there should check the order itself.</p><h3>What the orders do not settle</h3><p>They say nothing about Metro Manila, where court cases still affect the wage step planned for January 2027. A national company should not assume that one regional rate, or one calendar, applies to all its sites. The rate that counts is normally the one for the region where the person works, and staff who move between regions need an individual check.</p>",
+      "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Set PHP545 for Cordillera sites from 2 January and PHP498 for Caraga sites from 4 January. If a pay period includes days before and after the change, split it.</li><li>Enter PHP518 for Caraga with a start date of 1 May 2027 now, and add a reminder in April.</li><li>Check amounts that are calculated from the daily rate, such as overtime, holiday pay and leave conversion.</li></ol><h3>For HR Managers</h3><ol><li>List everyone paid less than about PHP60 above the old minimum and compare the differences between job levels before and after the increase.</li><li>Find out who will file the compliance report for each region, and test access to the portal before the 15 days begin.</li><li>If you plan to apply for an exemption, ask the regional wage board for the form and the time limit.</li></ol><h3>For Finance</h3><ol><li>Budget the Caraga increase in two parts, and keep a separate line for distortion adjustments.</li></ol>",
+      "faqHtml": "<h3>What is the minimum wage in Baguio City in January 2027?</h3><p>It is PHP545 a day from 2 January 2027 under Wage Order No. RTWPB-CAR-25. The previous rate was PHP505.</p><h3>What is the minimum wage in Caraga in 2027?</h3><p>It is PHP498 a day from 4 January 2027 and PHP518 a day from 1 May 2027.</p><h3>When must employers report compliance with a new wage order?</h3><p>Within 15 days after the order takes effect, through the DOLE Online Compliance Portal, under Labor Advisory No. 24, Series of 2026.</p>",
+      "dataFigure": "PHP545",
+      "dataLabel": "Daily minimum wage in the Cordillera from 2 January 2027",
+      "dataSource": "National Wages and Productivity Commission, December 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026",
+            "value": 505,
+            "display": "PHP505"
+          },
+          {
+            "label": "2 Jan 2027",
+            "value": 545,
+            "display": "PHP545"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "National Wages and Productivity Commission",
+          "title": "CAR, Caraga Region private sector workers, kasambahays to receive wage increases",
+          "url": "https://nwpc.dole.gov.ph/car-caraga-region-private-sector-workers-kasambahays-to-receive-wage-increases/",
+          "date": "23 December 2026"
+        },
+        {
+          "name": "National Wages and Productivity Commission",
+          "title": "CAR: current wage orders",
+          "url": "https://nwpc.dole.gov.ph/car/",
+          "date": "December 2026"
+        },
+        {
+          "name": "National Wages and Productivity Commission",
+          "title": "Region XIII: current wage orders",
+          "url": "https://nwpc.dole.gov.ph/region-xiii/",
+          "date": "19 December 2026"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "Minimum wage hikes set in CAR, Caraga",
+          "url": "https://businessmirror.com.ph/2026/12/29/minimum-wage-hikes-set-in-car-caraga/",
+          "date": "29 December 2026"
+        },
+        {
+          "name": "GMA News Online",
+          "title": "Cordillera workers to get P40 wage hike; Caraga workers P43",
+          "url": "https://www.gmanetwork.com/news/money/economy/1012810/cordillera-workers-to-get-p40-wage-hike-caraga-workers-p43/story/",
+          "date": "16 December 2026"
+        }
+      ],
+      "seoTitle": "Philippines: Cordillera and Caraga Minimum Wage 2027",
+      "seoDescription": "Philippines minimum wage: PHP545 in the Cordillera from 2 January 2027; PHP498, then PHP518, in Caraga. Dates, exemptions and payroll steps.",
+      "audience": [
+        "Payroll Lead",
+        "HR Manager",
+        "C&B Manager"
+      ],
+      "tags": [
+        "Minimum wage",
+        "Cordillera",
+        "Caraga",
+        "NWPC",
+        "Wage distortion",
+        "Deadline"
+      ],
+      "publishAt": "2026-12-30T07:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-cordillera-caraga-minimum-wage-january-2027.jpg"
+    },
     {
       "slug": "cover-vacant-post-30-day-plan-team-leads",
       "title": "Covering a Vacant Post: A 30-Day Plan That Shares the Work Without Overloading the Team",

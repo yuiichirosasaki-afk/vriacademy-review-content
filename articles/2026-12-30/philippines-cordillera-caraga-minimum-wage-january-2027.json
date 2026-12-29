@@ -1,0 +1,81 @@
+{
+  "slug": "philippines-cordillera-caraga-minimum-wage-january-2027",
+  "title": "Philippines: Cordillera Minimum Wage Rises to PHP545 on 2 January 2027, Caraga to PHP498 on 4 January",
+  "category": "Pay & Benefits",
+  "countries": [
+    "Philippines"
+  ],
+  "articleType": "analysis",
+  "dek": "Two Philippine regions start 2027 with new minimum wages. The Cordillera raises its daily rate by PHP40 in one step, while Caraga adds PHP43 in two steps, in January and in May. Both orders also start a short reporting period for employers.",
+  "summaryHtml": "<ul><li>Wage Order No. RTWPB-CAR-25 raises the daily minimum wage in the Cordillera Administrative Region from PHP505 to PHP545 from 2 January 2027.</li><li>Wage Order No. RTWPB XIII (CARAGA)-21 raises the rate in Caraga from PHP475 to PHP498 from 4 January 2027 and to PHP518 from 1 May 2027.</li><li>The National Wages and Productivity Commission (NWPC) affirmed both orders on 15 December 2026. It counts about 21,676 minimum wage earners in the Cordillera and 41,921 in Caraga.</li><li>The monthly minimum for domestic workers becomes PHP7,000 under separate orders: CAR-DW-08 from 2 January and RXIII (CARAGA)-DW-07 from 4 January.</li><li>Employers must report compliance through the DOLE Online Compliance Portal within 15 days after an order takes effect, under Labor Advisory No. 24, Series of 2026.</li></ul>",
+  "analysisHtml": "<h3>One step or two changes the January payroll</h3><p>By our calculation, the Cordillera increase is about 7.9%, and all of it arrives in the first payroll of the year. Caraga's full increase is larger, at about 9.1%, but January brings only about 4.8%. The rest comes on 1 May. An employer with sites in both regions therefore has three dates to manage and not one. The May step is the easier one to miss, because it falls months after the news. It is already fixed in the order, so it can go into the 2027 budget now.</p><h3>Most of the affected workers earn more than the minimum</h3><p>The NWPC expects about 154,641 full-time workers in the Cordillera and 144,761 in Caraga, all paid above the minimum, to benefit indirectly when employers correct wage distortion. That is about seven times the number of minimum wage earners in the Cordillera and more than three times in Caraga. Distortion means that a legal increase at the bottom removes or sharply reduces the pay difference between job levels. A worker on PHP550 a day in Baguio was PHP45 above the minimum in December. In January the difference is PHP5. For many companies this second group, and not the first, will decide the real cost. The NWPC points employers to its Advisory No. 01, Series of 2023, on how to correct distortion.</p><h3>Who is covered and who may ask for an exemption</h3><p>The orders apply to private-sector workers in each region. The Cordillera order covers Abra, Apayao, Benguet, Ifugao, Kalinga, Mountain Province and Baguio City. Retail and service establishments with not more than 10 workers, and enterprises affected by disasters, may apply for exemption under the NWPC's Omnibus Rules. The word to notice is apply: a small shop is not exempt by its size alone. Registered Barangay Micro Business Enterprises are not covered. For domestic workers in Caraga, the NWPC's regional table shows the PHP7,000 rate for chartered cities and first-class municipalities and leaves the line for other municipalities empty, so households there should check the order itself.</p><h3>What the orders do not settle</h3><p>They say nothing about Metro Manila, where court cases still affect the wage step planned for January 2027. A national company should not assume that one regional rate, or one calendar, applies to all its sites. The rate that counts is normally the one for the region where the person works, and staff who move between regions need an individual check.</p>",
+  "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Set PHP545 for Cordillera sites from 2 January and PHP498 for Caraga sites from 4 January. If a pay period includes days before and after the change, split it.</li><li>Enter PHP518 for Caraga with a start date of 1 May 2027 now, and add a reminder in April.</li><li>Check amounts that are calculated from the daily rate, such as overtime, holiday pay and leave conversion.</li></ol><h3>For HR Managers</h3><ol><li>List everyone paid less than about PHP60 above the old minimum and compare the differences between job levels before and after the increase.</li><li>Find out who will file the compliance report for each region, and test access to the portal before the 15 days begin.</li><li>If you plan to apply for an exemption, ask the regional wage board for the form and the time limit.</li></ol><h3>For Finance</h3><ol><li>Budget the Caraga increase in two parts, and keep a separate line for distortion adjustments.</li></ol>",
+  "faqHtml": "<h3>What is the minimum wage in Baguio City in January 2027?</h3><p>It is PHP545 a day from 2 January 2027 under Wage Order No. RTWPB-CAR-25. The previous rate was PHP505.</p><h3>What is the minimum wage in Caraga in 2027?</h3><p>It is PHP498 a day from 4 January 2027 and PHP518 a day from 1 May 2027.</p><h3>When must employers report compliance with a new wage order?</h3><p>Within 15 days after the order takes effect, through the DOLE Online Compliance Portal, under Labor Advisory No. 24, Series of 2026.</p>",
+  "dataFigure": "PHP545",
+  "dataLabel": "Daily minimum wage in the Cordillera from 2 January 2027",
+  "dataSource": "National Wages and Productivity Commission, December 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "2026",
+        "value": 505,
+        "display": "PHP505"
+      },
+      {
+        "label": "2 Jan 2027",
+        "value": 545,
+        "display": "PHP545"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "National Wages and Productivity Commission",
+      "title": "CAR, Caraga Region private sector workers, kasambahays to receive wage increases",
+      "url": "https://nwpc.dole.gov.ph/car-caraga-region-private-sector-workers-kasambahays-to-receive-wage-increases/",
+      "date": "23 December 2026"
+    },
+    {
+      "name": "National Wages and Productivity Commission",
+      "title": "CAR: current wage orders",
+      "url": "https://nwpc.dole.gov.ph/car/",
+      "date": "December 2026"
+    },
+    {
+      "name": "National Wages and Productivity Commission",
+      "title": "Region XIII: current wage orders",
+      "url": "https://nwpc.dole.gov.ph/region-xiii/",
+      "date": "19 December 2026"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "Minimum wage hikes set in CAR, Caraga",
+      "url": "https://businessmirror.com.ph/2026/12/29/minimum-wage-hikes-set-in-car-caraga/",
+      "date": "29 December 2026"
+    },
+    {
+      "name": "GMA News Online",
+      "title": "Cordillera workers to get P40 wage hike; Caraga workers P43",
+      "url": "https://www.gmanetwork.com/news/money/economy/1012810/cordillera-workers-to-get-p40-wage-hike-caraga-workers-p43/story/",
+      "date": "16 December 2026"
+    }
+  ],
+  "seoTitle": "Philippines: Cordillera and Caraga Minimum Wage 2027",
+  "seoDescription": "Philippines minimum wage: PHP545 in the Cordillera from 2 January 2027; PHP498, then PHP518, in Caraga. Dates, exemptions and payroll steps.",
+  "audience": [
+    "Payroll Lead",
+    "HR Manager",
+    "C&B Manager"
+  ],
+  "tags": [
+    "Minimum wage",
+    "Cordillera",
+    "Caraga",
+    "NWPC",
+    "Wage distortion",
+    "Deadline"
+  ],
+  "publishAt": "2026-12-30T07:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-cordillera-caraga-minimum-wage-january-2027.jpg"
+}

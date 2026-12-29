@@ -1,0 +1,61 @@
+{
+  "slug": "indonesia-severance-reserve-fund-law-27-2026-october-2027",
+  "title": "Indonesia's Severance Reserve Fund: No Rate and No Manager Yet, With a One-Year Limit of 28 October 2027",
+  "category": "Labour Law",
+  "countries": [
+    "Indonesia"
+  ],
+  "articleType": "explainer",
+  "dek": "Indonesia's Law No. 27 of 2026 requires employers, except micro and small businesses, to set money aside for severance. The rate and the managing institution still depend on a government regulation, and the ministry has denied that a manager has been chosen.",
+  "summaryHtml": "<ul><li>Law No. 27 of 2026 on employment protection, in force since 28 October 2026, creates a severance reserve fund in Article 253. Micro and small businesses are exempt.</li><li>A government institution will manage the money. The Ministry of Manpower said on 14 November 2026 that none has been appointed and that a claim naming the state investment body Danantara is untrue.</li><li>Minister of Manpower Yassierli said on 17 November 2026 that the details need an implementing regulation, which is not ready.</li><li>CNN Indonesia reports that the duty applies at the latest one year after the law was issued, which is 28 October 2027.</li><li>If an employee resigns, the institution returns the money to the employer within 14 working days, according to the same report.</li></ul>",
+  "analysisHtml": "<h3>What changes: severance becomes cash, not only a promise</h3><p>Severance pay is not new in Indonesia. Until now a company could show the obligation in its accounts and find the money when a termination happened. Under the new law, money will be held by an institution outside the company before any termination. CNN Indonesia, citing the law, describes the flow. The employer sets the fund aside from company assets each year. When employment is terminated, the institution pays the worker directly at the employer's request. If the fund is too small, the employer pays the difference, and if it is too large, the rest returns to the employer. The total severance owed is set by other articles. The fund changes when the cash leaves the company, and who holds it.</p><h3>Why nobody can calculate the cost yet</h3><p>Three facts are missing: the rate, the manager and the payment calendar. They are left to a government regulation. Any percentage now in circulation is therefore an assumption. What a company can calculate is its own exposure: how much severance it would owe under the present tables if employment ended for the most likely reasons. That number does not depend on the regulation, and it will be the base for every later scenario.</p><h3>One date, two descriptions</h3><p>The sources agree on 28 October 2027 but describe it differently. CNN Indonesia cites Article 321 and says that the employers' duty applies by then at the latest. The legal service CML cites Article 312 and says that the implementing regulation must be issued by then. Both can be true. If both happen near the end of the period, companies would have little time between the final rules and the first payment. The minister has said that the process will be long and will include the House of Representatives and the President, and the ministry promises public consultation. A late regulation is a real possibility, although this is our reading and not an official statement.</p><h3>Who is covered, and what remains unclear</h3><p>A ministry official quoted by CNN Indonesia says that the provision starts with the employment relationship for permanent employees. CML adds that the fund is meant for workers who are dismissed for reasons other than retirement and who are not in a pension programme. If the regulation confirms this, companies with a pension programme may be in a different position, so do not assume either way. Administrative sanctions apply to employers who do not comply, from a written warning up to limits on business activity. The sources differ on the most severe step. This article relies on press and legal reports; the official text of the law could not be opened at the time of writing.</p>",
+  "actionHtml": "<h3>For HR Directors</h3><ol><li>Confirm the size category of each legal entity. The exemption is for micro and small businesses, and a group may contain companies on both sides of the line.</li><li>Ask your employers' association how it will take part in the public consultation, and give it your practical questions.</li></ol><h3>For C&B and Payroll Leads</h3><ol><li>Prepare one clean list of permanent employees with start date, wage base and pension programme membership. Any formula will probably need these fields.</li><li>Do not deduct anything from wages for the fund. The reports describe it as the employer's money.</li></ol><h3>For Finance</h3><ol><li>Calculate the present severance exposure with HR, then prepare a low, a middle and a high cash scenario for late 2027. Mark all three as assumptions.</li><li>Ask the auditor how money held by an outside institution would appear beside the existing provision.</li></ol>",
+  "faqHtml": "<h3>What is the severance reserve fund in Indonesia?</h3><p>It is money that an employer must set aside in advance under Article 253 of Law No. 27 of 2026, to pay workers' rights when employment is terminated.</p><h3>How much must employers pay into the fund?</h3><p>No rate has been set in the reports available. It is left to a government regulation that had not been issued when these reports were published in November 2026.</p><h3>Will Danantara manage the severance fund?</h3><p>The Ministry of Manpower said on 14 November 2026 that this claim is untrue and that no institution has been appointed.</p>",
+  "dataFigure": "28 Oct 2027",
+  "dataLabel": "One-year limit in the law for the severance reserve fund",
+  "dataSource": "Law No. 27 of 2026, reported by CNN Indonesia, 16 November 2026",
+  "sources": [
+    {
+      "name": "ANTARA",
+      "title": "Government still preparing implementing rules on severance reserve fund (in Indonesian)",
+      "url": "https://www.antaranews.com/berita/5859167/pemerintah-masih-siapkan-peraturan-turunan-dana-cadangan-pesangon",
+      "date": "17 November 2026"
+    },
+    {
+      "name": "CNN Indonesia",
+      "title": "When must companies set aside the severance reserve fund? (in Indonesian)",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261116164026-92-1427766/kapan-perusahaan-wajib-sisihkan-dana-cadangan-pesangon",
+      "date": "16 November 2026"
+    },
+    {
+      "name": "Jurnal Patroli News",
+      "title": "Ministry denies severance fund is managed by Danantara (in Indonesian)",
+      "url": "https://jurnalpatrolinews.co.id/nasional/dana-cadangan-pesangon-kemnaker-danantara/",
+      "date": "15 November 2026"
+    },
+    {
+      "name": "CML",
+      "title": "Law No. 27 of 2026 on employment protection: complete guide (in Indonesian)",
+      "url": "https://www.callmylawyer.id/artikel/uu-pelindungan-ketenagakerjaan-2026",
+      "date": "21 November 2026"
+    }
+  ],
+  "seoTitle": "Indonesia Severance Reserve Fund: What Is Known So Far",
+  "seoDescription": "Indonesia's Law 27 of 2026 creates a severance reserve fund. Who is covered, what is still undecided, and what HR can prepare before October 2027.",
+  "audience": [
+    "HR Director",
+    "C&B Manager",
+    "CFO"
+  ],
+  "tags": [
+    "Severance",
+    "Law No. 27 of 2026",
+    "Kemnaker",
+    "Danantara",
+    "Labour cost",
+    "Deadline"
+  ],
+  "publishAt": "2026-12-30T13:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/indonesia-severance-reserve-fund-law-27-2026-october-2027.jpg"
+}

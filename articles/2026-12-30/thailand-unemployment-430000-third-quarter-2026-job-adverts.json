@@ -1,0 +1,80 @@
+{
+  "slug": "thailand-unemployment-430000-third-quarter-2026-job-adverts",
+  "title": "Thailand: Unemployment Reaches 430,000 as Factories Both Cut Workers and Advertise More Jobs",
+  "category": "Hiring & Retention",
+  "countries": [
+    "Thailand"
+  ],
+  "articleType": "analysis",
+  "dek": "Thailand's unemployment rate rose to 1.02% in the third quarter of 2026, from 0.76% a year earlier. Job adverts show that demand has moved between sectors, so more applicants does not mean that every post is easier to fill.",
+  "summaryHtml": "<ul><li>About 430,000 people were unemployed in Thailand in the third quarter of 2026, according to figures that the state planning agency NESDC released on 23 November 2026.</li><li>Employment rose by 5.7% to 42.1 million, but Xinhua reports that about four-fifths of the increase came from a revised survey questionnaire.</li><li>Most of the newly unemployed came from manufacturing. Layoffs, closures, ended contracts and dismissals were among the reasons, Thai PBS World reports.</li><li>The recruitment platform JOBBKK counted 31% more adverts in manufacturing and distribution in the first nine months of 2026 than a year earlier, and 11% fewer in retail.</li><li>About 93,000 people had been out of work for a year or more, up 45%.</li></ul>",
+  "analysisHtml": "<h3>The strong employment figure is mostly a change of method</h3><p>A rise of 5.7% in employment looks like a boom. If four-fifths of it comes from the new questionnaire, the increase on a comparable basis is closer to 1%. That is our estimate from the published share. The reports we read do not say how far the new survey affected the unemployment figures, so the comparison with 2025 needs some care too. The direction is supported by a separate source, the social security records: the unemployment rate among insured workers rose from 1.99% to 2.47%.</p><h3>Factories are letting people go and looking for people</h3><p>The two facts about manufacturing seem to contradict each other. They probably describe different jobs. JOBBKK's figures show more adverts for engineers, up by between 11% and 70% depending on the field, and for technical staff, up by between 26% and 41%. Thai PBS World names a mismatch of skills as a reason why people who lost manufacturing jobs find it hard to get new ones. An experienced operator from a closed line may be available this month, while the maintenance technician you need is being sought by several employers at once. One recruitment plan for the whole factory will not work for both.</p><h3>Office and shop roles: more applicants per post is likely</h3><p>Adverts fell by 42% in commercial banking, 33% in hotels and 19% in advertising agencies. Adverts for cashiers and customer service counters fell by 47%. Employers who hire for administration, service or sales are likely to see more applications, including from people with long experience. The hotel figure deserves caution. Official data show employment in hotels and restaurants growing, while this platform shows fewer adverts. One platform is not the whole market, and many hotels hire through other channels.</p><h3>The quiet signal is short hours</h3><p>People who have a job but work few hours increased by 29.1% to about 2.1 million, Xinhua reports. They are nearly five times as many as the unemployed, and the low unemployment rate does not show them. For a recruiter they are possible candidates who may never appear in a search for the unemployed. For an employer with staff on short hours, they are a retention risk: these employees have a reason to look around.</p>",
+  "actionHtml": "<h3>For Talent Leads</h3><ol><li>Divide open posts into two groups: those with many likely applicants and those with few. Give the second group more time, a wider search and an earlier salary decision.</li><li>For technical posts, list which skills are needed on the first day and which can be taught in three months. Test applicants from other industries against the first list only.</li></ol><h3>For HR Directors</h3><ol><li>Look at employees who have worked reduced hours since July and decide who needs a conversation about the coming months.</li><li>Check your screening rules for long gaps in employment. With 93,000 people out of work for a year or more, an automatic filter removes a growing group.</li></ol><h3>For Line Managers</h3><ol><li>Agree with HR on how to answer a larger number of applications, so that every applicant receives a reply.</li></ol>",
+  "faqHtml": "<h3>What is the unemployment rate in Thailand?</h3><p>It was 1.02% in the third quarter of 2026, or about 430,000 people. A year earlier it was 0.76%.</p><h3>Which jobs are in demand in Thailand?</h3><p>JOBBKK's adverts for January to September 2026 show growth in energy (41%), manufacturing and distribution (31%), transport and logistics (14%) and IT (11%), compared with the same period of 2025.</p><h3>Why is Thailand's unemployment rate so low?</h3><p>The rate counts only people without any work who meet the survey's definition. People on short hours are counted as employed, and there were about 2.1 million of them.</p>",
+  "dataFigure": "1.02%",
+  "dataLabel": "Unemployment rate in Thailand, third quarter of 2026",
+  "dataSource": "NESDC, 23 November 2026, reported by Thai PBS World",
+  "chart": {
+    "bars": [
+      {
+        "label": "Q3 2025",
+        "value": 0.76,
+        "display": "0.76%"
+      },
+      {
+        "label": "Q2 2026",
+        "value": 0.95,
+        "display": "0.95%"
+      },
+      {
+        "label": "Q3 2026",
+        "value": 1.02,
+        "display": "1.02%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Thai PBS World",
+      "title": "Employment and jobless rate both edge up in Q3: NESDC",
+      "url": "https://www.thaipbsworld.com/economy/573170",
+      "date": "23 November 2026"
+    },
+    {
+      "name": "Xinhua",
+      "title": "Survey revision lifts Thailand's Q3 employment alongside investment, tourism",
+      "url": "https://english.news.cn/20261123/e1d996ffa182485281d07dfcb8f98e38/c.html",
+      "date": "23 November 2026"
+    },
+    {
+      "name": "The Nation",
+      "title": "Thailand's skills mismatch deepens as AI reshapes job market ahead of 2027",
+      "url": "https://www.nationthailand.com/business/economy/40073893",
+      "date": "25 November 2026"
+    },
+    {
+      "name": "The Thaiger",
+      "title": "NESDC reports more Thai workers struggle to find jobs amid automation",
+      "url": "https://thethaiger.com/hot-news/economy/thailands-total-number-of-unemployed-people-climbed-to-430000",
+      "date": "24 November 2026"
+    }
+  ],
+  "seoTitle": "Thailand Unemployment 1.02%: What It Means for Hiring",
+  "seoDescription": "Thailand had 430,000 unemployed in the third quarter of 2026. What NESDC and JOBBKK data say about which posts will be easier or harder to fill.",
+  "audience": [
+    "Talent Lead",
+    "HR Director",
+    "HR Business Partner"
+  ],
+  "tags": [
+    "Unemployment",
+    "NESDC",
+    "JOBBKK",
+    "Recruitment",
+    "Manufacturing",
+    "Skills mismatch"
+  ],
+  "publishAt": "2026-12-30T10:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-unemployment-430000-third-quarter-2026-job-adverts.jpg"
+}

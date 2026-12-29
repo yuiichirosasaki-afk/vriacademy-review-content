@@ -1,0 +1,85 @@
+{
+  "slug": "thailand-wef-2027-64-of-100-workers-need-training-by-2032",
+  "title": "Thailand: 64 of Every 100 Workers Will Need Training by 2032, and 13 May Not Get It, WEF Survey Says",
+  "category": "Training",
+  "countries": [
+    "Thailand"
+  ],
+  "articleType": "analysis",
+  "dek": "Employers in Thailand expect most of their workers to need new skills by 2032, according to the World Economic Forum's latest survey. A separate survey of 108 Thai organisations suggests that the harder problem is not the budget but making training work.",
+  "summaryHtml": "<ul><li>The World Economic Forum (WEF) asked more than 1,500 large employers in 55 economies about the years 2027 to 2032. The Nation reported the results for Thailand on 6 December 2026.</li><li>Of every 100 workers in Thailand, 64 are expected to need training by 2032: 31 can build on their skills in the present role, 20 could move to a different role, and 13 are unlikely to get the training they need.</li><li>Employers expect 37% of core job skills to change by 2032, compared with 40% worldwide.</li><li>In a separate survey of 108 Thai organisations by the training company FutureSkill, with Hewitt Consulting, only about one in six clearly saw its skills gap shrink within one year.</li></ul>",
+  "analysisHtml": "<h3>Thirteen is the number to plan around</h3><p>The figure of 64 will be quoted most often, but it is the same as the world figure in the report, also 64. The more useful figure is 13. It means that about one in five of the workers who need training in Thailand is not expected to receive it. The average does not say who they are. In many companies the people most easily left out are those on shifts, at small sites, on short contracts or without a company email address. That is a general observation and not a finding of the survey. Your own attendance list from 2026 can show quickly whether it is true for you.</p><h3>Two kinds of training, two different budgets</h3><p>The survey separates 31 workers who will learn more for the job they have from 20 who could move to another job. These need different plans. The first group needs short, regular learning close to daily work. The second needs a named future post, time away from the present one and a manager at the other end who is ready to receive them. The figures for Southeast Asia as a whole are almost the same, at 32 and 20, as People Matters reports. A single training catalogue usually serves the first group and forgets the second.</p><h3>HR's own office is on the list</h3><p>Among the jobs expected to shrink by 2032 in Thailand are data entry clerks (down 25%), administrative assistants (down 23%) and accounting, bookkeeping and payroll clerks (down 21%). These are employers' expectations and not a forecast of layoffs. They do mean that HR and payroll teams belong among the 20 who may change roles, and not only among the people who organise training for others.</p><h3>Money is not named as the main obstacle</h3><p>In the FutureSkill survey, nearly half of the organisations plan a larger skills budget for 2027. The main obstacles named are employees' time and unclear benefits. FutureSkill sells training and the report was published as a promotional article, which does not describe the method in detail, so treat its figures as an indication. The message is still worth testing: a larger budget without free hours and without a way to check results may repeat the outcome of 2026. The WEF figures have a limit as well. The sample is of large employers, and the reports we read do not give the number of Thai companies in it.</p>",
+  "actionHtml": "<h3>For L&D Managers</h3><ol><li>Take the 2026 training records and list the employees with no training hours. Look for a pattern by site, shift, contract type and job level.</li><li>Divide the 2027 plan into two lists: skills for the present role, and moves to a named different role.</li><li>For each course, write one result that a manager can see at work after 60 days, and the date of the check.</li></ol><h3>For HR Directors</h3><ol><li>Ask each department head to agree on the working hours that will be free for training in 2027, not only on the money.</li><li>Include HR, payroll and administration in the plan for changing roles.</li></ol><h3>For Team Leads</h3><ol><li>Choose one skill per person for the first quarter and give a real task in which it will be used.</li></ol>",
+  "faqHtml": "<h3>How many workers in Thailand will need training by 2032?</h3><p>Employers in the WEF survey expect 64 of every 100 to need it. Of these, 13 are unlikely to get the training they need.</p><h3>Which skill do employers in Thailand expect to use more?</h3><p>AI literacy is at the top of the list, The Nation reports from the WEF survey.</p><h3>Does the WEF survey cover small companies?</h3><p>The Nation describes the sample as large employers. A smaller company can use the figures as a starting question but should check its own records.</p>",
+  "dataFigure": "64 of 100",
+  "dataLabel": "Workers in Thailand expected to need training by 2032",
+  "dataSource": "WEF employer survey, reported by The Nation, 6 December 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "No need",
+        "value": 36,
+        "display": "36"
+      },
+      {
+        "label": "Same role",
+        "value": 31,
+        "display": "31"
+      },
+      {
+        "label": "New role",
+        "value": 20,
+        "display": "20"
+      },
+      {
+        "label": "Not trained",
+        "value": 13,
+        "display": "13"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Nation",
+      "title": "WEF survey points to above-average change in Thai job market by 2032",
+      "url": "https://www.nationthailand.com/business/economy/40074325",
+      "date": "6 December 2026"
+    },
+    {
+      "name": "People Matters",
+      "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027?",
+      "url": "https://sea.peoplemattersglobal.com/news/ai-and-emerging-tech/ai-job-redesign-and-talent-gaps-how-india-sea-and-australia-see-the-future-of-work-in-2027-53713",
+      "date": "3 December 2026"
+    },
+    {
+      "name": "RAiNMaker",
+      "title": "FutureSkill reveals skills survey of 108 Thai organisations (in Thai)",
+      "url": "https://www.rainmaker.in.th/thailand-workforce-skills-learning-report-2026/",
+      "date": "27 November 2026"
+    },
+    {
+      "name": "Red Asia Group",
+      "title": "WEF Future of Jobs 2027: what it shows for Indonesia",
+      "url": "https://www.redasiainc.com/knowledge/indonesian-employers-expect-most-of-their-staff-to-need-retraining-by-2032",
+      "date": "21 December 2026"
+    }
+  ],
+  "seoTitle": "Thailand: 64 in 100 Workers Need Training by 2032",
+  "seoDescription": "Employers in Thailand expect 64 of 100 workers to need training by 2032, and 13 may miss it. What L&D managers can check in their 2027 plan.",
+  "audience": [
+    "L&D Manager",
+    "HR Director",
+    "Team Lead"
+  ],
+  "tags": [
+    "World Economic Forum",
+    "Future of Jobs",
+    "Reskilling",
+    "Training plan",
+    "AI literacy",
+    "FutureSkill"
+  ],
+  "publishAt": "2026-12-30T11:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-wef-2027-64-of-100-workers-need-training-by-2032.jpg"
+}
