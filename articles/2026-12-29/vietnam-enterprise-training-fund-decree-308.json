@@ -1,0 +1,60 @@
+{
+  "slug": "vietnam-enterprise-training-fund-decree-308",
+  "title": "Vietnam's Decree 308 Lets Companies Set Up Their Own Training Fund: What the 2026 Rules Say",
+  "category": "Training",
+  "countries": [
+    "Vietnam"
+  ],
+  "articleType": "explainer",
+  "dek": "Decree 308/2026/ND-CP gives Vietnamese-law companies a legal basis for a training fund paid from after-tax profit. The fund is optional, and private companies choose the yearly amount themselves. For HR teams that are closing their 2026 budgets, the first question is whether a fund adds anything to an ordinary training budget.",
+  "summaryHtml": "<ul><li>The government issued Decree 308/2026/ND-CP on 5 August 2026, under the Law on Vocational Education No. 124/2025/QH15. The Ministry of Justice gives the same day as its effective date.</li><li>Any enterprise established under Vietnamese law may decide to set up a training fund. It is a choice and not a duty.</li><li>The money comes from after-tax profit and from lawful sponsorship. The enterprise decides the yearly amount, but state enterprises are limited to 1% of after-tax profit.</li><li>The decree also provides for free training of company employees in priority trades at vocational institutions. Meals, living costs and travel are not included.</li></ul>",
+  "analysisHtml": "<h3>Why a fund, if training costs can already be deducted</h3><p>The Ministry of Justice explains in its summary that spending on vocational training for employees is already deductible when a company calculates corporate income tax. A fund is different, because it is built from profit after tax. The documents we read do not explain how spending from the fund is treated for tax. A finance team is likely to ask this first, and it is a question for the tax adviser. The stated reason for the fund is stability: the ministry describes it as a steady, long-term source of money for training. The benefit is therefore not a tax saving that anyone has announced. It is a budget that does not disappear in a weak year.</p><h3>Who might find it useful</h3><p>Training budgets are often the first to be cut when orders fall. A fund that was approved in a good year can carry a programme that needs two or three years, such as technicians who move to new equipment. For a company with a small and regular training plan, a normal budget line may do the same work with less administration. The decree expects the money to be used for its purpose, economically and openly, so someone has to manage the plan, the records and the accounts.</p><h3>The rules differ for state enterprises</h3><p>For private and foreign-invested companies established in Vietnam, the decree leaves the yearly amount to the enterprise, in line with its training needs and plan. State enterprises have the 1% limit, which includes money left over from the year before. The decree also mentions public recognition for companies that make a strong contribution. One of the criteria is to use at least 70% of the fund each year for education and training. A fund that only grows on paper would not meet it.</p><h3>Points that need care</h3><p>One business newspaper gave 6 October 2026 as the effective date. We follow the Ministry of Justice, which states 5 August 2026. The free training in priority trades is not open to every company at once: provincial People's Committees decide the list of trades supported in their area, and it covers only employees who have signed a contract with the enterprise. Lists may differ between provinces, so a company with several sites should not expect one answer.</p>",
+  "actionHtml": "<h3>For L&D Managers</h3><ol><li>Write down the training that needs more than one year, with a cost for each year. If the list is empty, a fund may not be needed.</li><li>Record what was spent on training in 2025 and 2026, and what was cancelled for lack of budget. This is the strongest argument for or against a fund.</li></ol><h3>For HR Directors</h3><ol><li>Raise the question with finance before the 2026 profit is allocated, because the money comes from after-tax profit.</li><li>Ask who would approve the plan, keep the records and report on use.</li></ol><h3>For Finance and Payroll Leads</h3><ol><li>Ask the tax adviser to compare two cases: training paid as a normal cost, and training paid from the fund.</li><li>Read Articles 7 and 8 of the decree, which cover the sources, the permitted spending and the accounting.</li></ol>",
+  "faqHtml": "<h3>Is a training fund compulsory for companies in Vietnam?</h3><p>No. Under Article 7 of Decree 308/2026/ND-CP, the enterprise chooses and decides whether to set one up, according to its needs.</p><h3>How much must a company put into the fund?</h3><p>There is no fixed rate for private companies, which decide the yearly amount themselves. For state enterprises the limit is 1% of after-tax profit a year.</p><h3>Can a foreign-invested company set up a training fund?</h3><p>The decree refers to enterprises established under Vietnamese law. A foreign-invested company that is a Vietnamese legal entity appears to fall within this wording; a foreign company without one should ask counsel.</p>",
+  "dataFigure": "5 Aug 2026",
+  "dataLabel": "Effective date of the decree on company training funds",
+  "dataSource": "Ministry of Justice of Vietnam, press release, 10 September 2026",
+  "sources": [
+    {
+      "name": "Ministry of Justice of Vietnam",
+      "title": "Press release No. 7073/TCBC-BTP on legal documents issued in August 2026, section on Decree 308/2026/ND-CP",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/tcbcvbqpplthang8.2026.bantrinh.signed.pdf",
+      "date": "10 September 2026"
+    },
+    {
+      "name": "LuatVietnam",
+      "title": "Decree 308/2026/ND-CP: text (in Vietnamese)",
+      "url": "https://luatvietnam.vn/giao-duc/nghi-dinh-308-2026-nd-cp-chinh-sach-ho-tro-doanh-nghiep-va-quy-dao-tao-nhan-luc-442905-d1.html",
+      "date": "6 August 2026"
+    },
+    {
+      "name": "International Labour Organization",
+      "title": "Viet Nam advances enterprise workforce development with new training fund framework",
+      "url": "https://www.ilo.org/resource/news/viet-nam-advances-enterprise-workforce-development-new-training-fund",
+      "date": "30 September 2026"
+    },
+    {
+      "name": "Doanh nghiep va Hoi nhap",
+      "title": "Report on enterprise training funds that gives 6 October as the effective date (in Vietnamese)",
+      "url": "https://doanhnghiephoinhap.vn/khuyen-khich-doanh-nghiep-lap-quy-dao-tao-nhan-luc-tu-ngay-610-145466.html",
+      "date": "6 August 2026"
+    }
+  ],
+  "audience": [
+    "L&D Manager",
+    "HR Director",
+    "Finance Lead"
+  ],
+  "tags": [
+    "Decree 308",
+    "Training fund",
+    "Training budget",
+    "Vocational education",
+    "Upskilling"
+  ],
+  "seoTitle": "Vietnam Training Fund: What Decree 308/2026 Says",
+  "seoDescription": "Vietnam's Decree 308/2026 lets companies set up a training fund from after-tax profit. Who may use it, the 1% limit for state firms and open questions.",
+  "publishAt": "2026-12-29T15:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-enterprise-training-fund-decree-308.jpg"
+}

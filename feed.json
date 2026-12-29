@@ -1,7 +1,360 @@
 {
-  "generatedAt": "2026-12-28T15:14:26+08:00",
+  "generatedAt": "2026-12-29T08:50:25+08:00",
   "site": "VRIAcademy Review",
   "articles": [
+    {
+      "slug": "cover-vacant-post-30-day-plan-team-leads",
+      "title": "Covering a Vacant Post: A 30-Day Plan That Shares the Work Without Overloading the Team",
+      "category": "Managers",
+      "countries": [],
+      "articleType": "guide",
+      "dek": "When someone leaves, their work usually moves to whoever says yes first. This guide gives team leads a simple plan for the first 30 days: list the work, stop some of it, share the rest with an end date, and check the load every week.",
+      "summaryHtml": "<ul><li>Turn the vacant post into a list of tasks, not a job title.</li><li>Decide what stops or waits before you give anything to a colleague.</li><li>Ask each person with a clear task, time and end date, and agree on what they can put down.</li><li>Check the load weekly and decide on day 30 what happens next.</li></ul>",
+      "analysisHtml": "<h3>1. Days 1 to 3: list the work, not the job</h3><p>A job title is too large to share. A task is not. Sit down with the person who is leaving, or with their calendar, inbox folders and last month's files, and write every task on one page. Use five columns: task, how often, hours a month, who receives the result, and what happens if it is late.</p><p>Example: “Monthly attendance report. Once a month. Four hours. Goes to payroll. If late, overtime is paid wrongly.” Another line may read: “Weekly summary of applications. Three hours a month. Goes to a shared folder. If late, nobody has asked.” The last column already tells you where to look first. Do not estimate hours alone. The person who did the work knows which task takes twice as long as it seems.</p><h3>2. Days 4 to 5: decide what stops</h3><p>Most teams skip this step, and it is the one that prevents overload. If a full post is shared among four people who were already busy, the hours have to come from somewhere. Mark each task with one of four letters:</p><ul><li><strong>K, keep:</strong> it must continue as it is.</li><li><strong>L, less:</strong> it continues in a shorter form or less often.</li><li><strong>W, wait:</strong> it stops until the post is filled.</li><li><strong>S, stop:</strong> nobody needs it any more.</li></ul><p>Then tell the people who receive the results. Example: “Until the post is filled, the weekly summary will come once a month. If this causes a problem for you, please tell me by Friday.” Take the list to your own manager as well, because some of these choices are not yours alone: “I have marked three tasks as waiting. Do you agree, or should something else wait instead?”</p><h3>3. Days 6 to 10: ask, with an end date</h3><p>Share the K and L tasks by skill and by free time, not by who is most helpful. The person who always agrees is often the one with the longest list. Speak to each person alone and cover four points: the task, the hours, the end date and what they can put down.</p><p>Example: “I would like you to take the attendance report until 31 March. It is about four hours a month, in the last week. To make room, the archive project can wait. What would make this difficult?” The last question matters. “Is that OK?” invites a yes. “What would make this difficult?” invites the truth.</p><p>If the extra work is large, or includes responsibility for people or money, ask HR before you promise anything about title, pay or overtime. The answer depends on the contract and on local rules.</p><h3>4. Days 11 to 29: check the load every week</h3><p>Use ten minutes in the weekly team meeting and three questions: What took longer than we planned? What was late? What should we move from keep to wait? Write the answers on the same page as the task list, so that everyone sees one version.</p><p>Look for quiet signs too: messages sent late in the evening, leave that is cancelled, small errors from a careful person. When you see one, do not ask “Are you coping?” Say what you noticed and offer a change: “You have sent the report after eight in the evening twice. Let us move the supplier calls to someone else this month.”</p><h3>5. Day 30: make a decision, not an extension</h3><p>Temporary cover becomes permanent when nobody ends it. Put a meeting in the calendar on day 1. On day 30, bring the task list and choose one of three results for each task: it goes to the new person, it stays with a colleague as part of their real job, or it ends. If the post is not yet filled, set a new end date and say so openly.</p><p>The list has one more use. It shows what the post really contains now. If a third of the tasks were stopped and nobody missed them, the job description for the new person should be different from the old one.</p>",
+      "actionHtml": "<h3>For team leads</h3><ol><li>Take one post, vacant or not, and write its tasks in the five columns. It takes about an hour and shows where the team depends on one person.</li><li>Mark at least two tasks as less, wait or stop, and check them with the people who receive the results.</li></ol><h3>For HR managers</h3><ol><li>Add the task list to the leaving process, so that it is written before the last working day.</li><li>Give team leads a short note on when extra duties need HR approval, for example for acting roles, allowances or overtime.</li></ol><h3>For department heads</h3><ol><li>Ask for the list of tasks that wait or stop, and confirm it in writing. The team needs to know that you accept the choice.</li></ol>",
+      "faqHtml": "<h3>How do you share the work when an employee leaves?</h3><p>List the tasks with their hours, decide which can stop or wait, and give the rest to colleagues by skill and free time, each with an end date.</p><h3>How long should temporary cover last?</h3><p>Set a fixed review, for example after 30 days, and decide task by task what happens next. If cover has to continue, agree on a new date with the person who does the work.</p><h3>Should employees be paid more for covering a vacant post?</h3><p>It depends on the contract, company policy, the size of the extra work and local rules on overtime. Ask HR before making any promise.</p>",
+      "sources": [],
+      "audience": [
+        "Team Lead",
+        "HR Manager",
+        "Department Head"
+      ],
+      "tags": [
+        "Vacancy",
+        "Workload",
+        "Delegation",
+        "Team planning",
+        "Templates"
+      ],
+      "seoTitle": "Covering a Vacant Post: A 30-Day Plan for Team Leads",
+      "seoDescription": "How to cover a vacant post without overloading the team: list the tasks, decide what stops, ask with an end date and review the load every week.",
+      "publishAt": "2026-12-29T17:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/cover-vacant-post-30-day-plan-team-leads.jpg"
+    },
+    {
+      "slug": "vietnam-enterprise-training-fund-decree-308",
+      "title": "Vietnam's Decree 308 Lets Companies Set Up Their Own Training Fund: What the 2026 Rules Say",
+      "category": "Training",
+      "countries": [
+        "Vietnam"
+      ],
+      "articleType": "explainer",
+      "dek": "Decree 308/2026/ND-CP gives Vietnamese-law companies a legal basis for a training fund paid from after-tax profit. The fund is optional, and private companies choose the yearly amount themselves. For HR teams that are closing their 2026 budgets, the first question is whether a fund adds anything to an ordinary training budget.",
+      "summaryHtml": "<ul><li>The government issued Decree 308/2026/ND-CP on 5 August 2026, under the Law on Vocational Education No. 124/2025/QH15. The Ministry of Justice gives the same day as its effective date.</li><li>Any enterprise established under Vietnamese law may decide to set up a training fund. It is a choice and not a duty.</li><li>The money comes from after-tax profit and from lawful sponsorship. The enterprise decides the yearly amount, but state enterprises are limited to 1% of after-tax profit.</li><li>The decree also provides for free training of company employees in priority trades at vocational institutions. Meals, living costs and travel are not included.</li></ul>",
+      "analysisHtml": "<h3>Why a fund, if training costs can already be deducted</h3><p>The Ministry of Justice explains in its summary that spending on vocational training for employees is already deductible when a company calculates corporate income tax. A fund is different, because it is built from profit after tax. The documents we read do not explain how spending from the fund is treated for tax. A finance team is likely to ask this first, and it is a question for the tax adviser. The stated reason for the fund is stability: the ministry describes it as a steady, long-term source of money for training. The benefit is therefore not a tax saving that anyone has announced. It is a budget that does not disappear in a weak year.</p><h3>Who might find it useful</h3><p>Training budgets are often the first to be cut when orders fall. A fund that was approved in a good year can carry a programme that needs two or three years, such as technicians who move to new equipment. For a company with a small and regular training plan, a normal budget line may do the same work with less administration. The decree expects the money to be used for its purpose, economically and openly, so someone has to manage the plan, the records and the accounts.</p><h3>The rules differ for state enterprises</h3><p>For private and foreign-invested companies established in Vietnam, the decree leaves the yearly amount to the enterprise, in line with its training needs and plan. State enterprises have the 1% limit, which includes money left over from the year before. The decree also mentions public recognition for companies that make a strong contribution. One of the criteria is to use at least 70% of the fund each year for education and training. A fund that only grows on paper would not meet it.</p><h3>Points that need care</h3><p>One business newspaper gave 6 October 2026 as the effective date. We follow the Ministry of Justice, which states 5 August 2026. The free training in priority trades is not open to every company at once: provincial People's Committees decide the list of trades supported in their area, and it covers only employees who have signed a contract with the enterprise. Lists may differ between provinces, so a company with several sites should not expect one answer.</p>",
+      "actionHtml": "<h3>For L&D Managers</h3><ol><li>Write down the training that needs more than one year, with a cost for each year. If the list is empty, a fund may not be needed.</li><li>Record what was spent on training in 2025 and 2026, and what was cancelled for lack of budget. This is the strongest argument for or against a fund.</li></ol><h3>For HR Directors</h3><ol><li>Raise the question with finance before the 2026 profit is allocated, because the money comes from after-tax profit.</li><li>Ask who would approve the plan, keep the records and report on use.</li></ol><h3>For Finance and Payroll Leads</h3><ol><li>Ask the tax adviser to compare two cases: training paid as a normal cost, and training paid from the fund.</li><li>Read Articles 7 and 8 of the decree, which cover the sources, the permitted spending and the accounting.</li></ol>",
+      "faqHtml": "<h3>Is a training fund compulsory for companies in Vietnam?</h3><p>No. Under Article 7 of Decree 308/2026/ND-CP, the enterprise chooses and decides whether to set one up, according to its needs.</p><h3>How much must a company put into the fund?</h3><p>There is no fixed rate for private companies, which decide the yearly amount themselves. For state enterprises the limit is 1% of after-tax profit a year.</p><h3>Can a foreign-invested company set up a training fund?</h3><p>The decree refers to enterprises established under Vietnamese law. A foreign-invested company that is a Vietnamese legal entity appears to fall within this wording; a foreign company without one should ask counsel.</p>",
+      "dataFigure": "5 Aug 2026",
+      "dataLabel": "Effective date of the decree on company training funds",
+      "dataSource": "Ministry of Justice of Vietnam, press release, 10 September 2026",
+      "sources": [
+        {
+          "name": "Ministry of Justice of Vietnam",
+          "title": "Press release No. 7073/TCBC-BTP on legal documents issued in August 2026, section on Decree 308/2026/ND-CP",
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/tcbcvbqpplthang8.2026.bantrinh.signed.pdf",
+          "date": "10 September 2026"
+        },
+        {
+          "name": "LuatVietnam",
+          "title": "Decree 308/2026/ND-CP: text (in Vietnamese)",
+          "url": "https://luatvietnam.vn/giao-duc/nghi-dinh-308-2026-nd-cp-chinh-sach-ho-tro-doanh-nghiep-va-quy-dao-tao-nhan-luc-442905-d1.html",
+          "date": "6 August 2026"
+        },
+        {
+          "name": "International Labour Organization",
+          "title": "Viet Nam advances enterprise workforce development with new training fund framework",
+          "url": "https://www.ilo.org/resource/news/viet-nam-advances-enterprise-workforce-development-new-training-fund",
+          "date": "30 September 2026"
+        },
+        {
+          "name": "Doanh nghiep va Hoi nhap",
+          "title": "Report on enterprise training funds that gives 6 October as the effective date (in Vietnamese)",
+          "url": "https://doanhnghiephoinhap.vn/khuyen-khich-doanh-nghiep-lap-quy-dao-tao-nhan-luc-tu-ngay-610-145466.html",
+          "date": "6 August 2026"
+        }
+      ],
+      "audience": [
+        "L&D Manager",
+        "HR Director",
+        "Finance Lead"
+      ],
+      "tags": [
+        "Decree 308",
+        "Training fund",
+        "Training budget",
+        "Vocational education",
+        "Upskilling"
+      ],
+      "seoTitle": "Vietnam Training Fund: What Decree 308/2026 Says",
+      "seoDescription": "Vietnam's Decree 308/2026 lets companies set up a training fund from after-tax profit. Who may use it, the 1% limit for state firms and open questions.",
+      "publishAt": "2026-12-29T15:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-enterprise-training-fund-decree-308.jpg"
+    },
+    {
+      "slug": "vietnam-tet-bonus-2027-average-vnd8-91-million",
+      "title": "Vietnam: Planned Tet 2027 Bonuses Average VND8.91 Million, Up 4%, While Average Wages Rose 12%",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Vietnam"
+      ],
+      "articleType": "analysis",
+      "dek": "Companies in Vietnam that have reported their plans expect to pay an average Lunar New Year bonus of VND8.91 million per person, up 4% on the year. Wages grew three times as fast in 2026, so the bonus is now worth a smaller part of a month's pay.",
+      "summaryHtml": "<ul><li>The preliminary figures come from 33 provinces and cities and 63,705 businesses, and were presented at a government press conference in December 2026. Plans for the Lunar New Year (Tet) cover 4 million workers.</li><li>The average planned Tet bonus is VND8.91 million, compared with VND8.53 million for Tet 2026.</li><li>By ownership, the average is VND9.37 million at wholly state-owned companies (down 1%), VND9.36 million at foreign-invested companies (up 2%) and VND8.09 million at private companies (up 12%).</li><li>The average bonus for the 1 January New Year is VND1.39 million, up 21%.</li><li>The average monthly wage in 2026 is put at VND10.85 million, up 12% from VND9.69 million.</li></ul>",
+      "analysisHtml": "<h3>The bonus is falling behind the wage</h3><p>Set against the average monthly wage, the planned Tet bonus equals about 0.82 of a month's pay. A year earlier the same calculation gives about 0.88. These are our calculations from the published averages, and the groups of workers behind the two figures are not identical, so they show a direction and not an exact measure. The direction is still useful. Many employees think of the Tet bonus as a thirteenth month. An amount that rises by 4% may feel like a step back to someone whose wage rose by 12%.</p><h3>Private companies are closing the gap</h3><p>The most interesting line is the private sector. Its average is still the lowest of the three groups in money, but it grew by 12%, while the foreign-invested average moved by 2%. Compared with the average wage in each group, private and foreign-invested companies are now almost level, at about 0.83 and 0.82 of a month. The figure for state-owned companies is about 0.65, because their average wage is much higher, at VND14.33 million. A foreign-invested employer that is used to being the generous one in its area may want to check whether this is still true.</p><h3>Read the averages with care</h3><p>The highest planned bonus is about VND1.84 billion, at a foreign-invested business in Ho Chi Minh City. Headlines like this one say nothing about what a typical worker receives, and a few very large amounts pull an average up. The figures were also collected earlier than in other years. Vietnamnet reports that many businesses had not yet made their Tet plans when they replied, so the final average may differ. The businesses in the survey employ 5.8 million people, and the Tet plans cover 4 million of them.</p><h3>Arrears are small in number, but watched closely</h3><p>At 30 November 2026, 32 businesses in 11 provinces and cities owed VND20.08 billion in wages to 1,374 workers, an average of VND14.6 million each. The Ministry of Home Affairs has asked local authorities to strengthen inspections and wants the companies to pay before Tet. For other employers the lesson is about timing. Late payment close to the holiday attracts more attention than at any other time of the year.</p>",
+      "actionHtml": "<h3>For C&B Leads</h3><ol><li>Calculate your own ratio: planned Tet bonus divided by average monthly wage, for this year and last year. Compare it with the averages above for your type of company.</li><li>Look at the median as well as the average, and at the lowest amount that a full-year employee would receive.</li></ol><h3>For HR Directors</h3><ol><li>Check what the labour contracts, the collective agreement and the bonus regulation promise. Tuoi Tre News notes that the Tet bonus is not compulsory by law and depends on the company and on individual performance. A written promise may change that position.</li><li>Tet falls on 6 February 2027. Fix the payment date early and tell employees what it is.</li></ol><h3>For Team Leads</h3><ol><li>Prepare a short explanation of how the amount was decided. If wages rose more than the bonus, show both figures together.</li></ol>",
+      "faqHtml": "<h3>What is the average Tet bonus in Vietnam for 2027?</h3><p>Businesses that reported their plans expect an average of VND8.91 million per person. The figure is preliminary.</p><h3>Is the Tet bonus compulsory in Vietnam?</h3><p>Tuoi Tre News reports that it is not required by law and depends on company results and individual performance. A company's own contracts and regulations can still contain a commitment, so check them.</p><h3>When is Tet in 2027?</h3><p>The first day of the Lunar New Year is 6 February 2027.</p>",
+      "dataFigure": "VND8.91m",
+      "dataLabel": "Average planned Tet 2027 bonus per person, up 4%",
+      "dataSource": "Ministry of Home Affairs, preliminary figures, December 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Private",
+            "value": 8.09,
+            "display": "8.09m"
+          },
+          {
+            "label": "Foreign",
+            "value": 9.36,
+            "display": "9.36m"
+          },
+          {
+            "label": "State",
+            "value": 9.37,
+            "display": "9.37m"
+          },
+          {
+            "label": "Average",
+            "value": 8.91,
+            "display": "8.91m"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VietNamNet",
+          "title": "Highest pay tops VND1.54 billion/month, Tet bonus exceeds VND1.84 billion",
+          "url": "https://vietnamnet.vn/en/tet-bonus-hits-vnd1-84-billion-highest-pay-vnd1-54-billion-2582037.html",
+          "date": "14 December 2026"
+        },
+        {
+          "name": "Tuoi Tre News",
+          "title": "Ho Chi Minh City worker set to pocket $70,500 in Tet bonus",
+          "url": "https://news.tuoitre.vn/ho-chi-minh-city-worker-set-to-pocket-70500-in-tet-bonus-10326120214383392.htm",
+          "date": "2 December 2026"
+        }
+      ],
+      "audience": [
+        "HR Director",
+        "C&B Manager",
+        "Payroll Lead"
+      ],
+      "tags": [
+        "Tet bonus",
+        "Lunar New Year",
+        "Wages",
+        "Ministry of Home Affairs",
+        "Wage arrears"
+      ],
+      "seoTitle": "Vietnam Tet Bonus 2027: Average VND8.91 Million, Up 4%",
+      "seoDescription": "Vietnam's planned Tet 2027 bonus averages VND8.91 million, up 4%, while wages rose 12%. Figures by company type and what HR teams can compare.",
+      "publishAt": "2026-12-29T14:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-tet-bonus-2027-average-vnd8-91-million.jpg"
+    },
+    {
+      "slug": "malaysia-minimum-wage-rm2000-june-2027",
+      "title": "Malaysia Plans to Raise the Minimum Wage to RM2,000 From June 2027, With Firms Below RM50 Million Exempt",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Malaysia"
+      ],
+      "articleType": "explainer",
+      "dek": "Budget 2027 plans to lift Malaysia's monthly minimum wage from RM1,700 to RM2,000 from June 2027. Micro, small and medium enterprises with annual sales below RM50 million would be exempt. We found no report that the Minimum Wages Order that would give the new rate legal effect has been published, and several details are open.",
+      "summaryHtml": "<ul><li>The Budget 2027 speech, given on 9 October 2026, sets a minimum wage of RM2,000 a month from June 2027, up from RM1,700.</li><li>Micro, small and medium enterprises (MSMEs) with sales below RM50 million are exempt, to give them room to adjust. The government says more than four million workers would be covered by the new rate.</li><li>The speech also announces a minimum of RM2,500 a month for semi-skilled jobs and graduates as a start, without a date.</li><li>From the 2028 year of assessment, companies other than MSMEs could deduct wage costs from taxable income only if wages are paid through financial institutions or cashless instruments. This is a proposal in the budget's tax annex.</li></ul>",
+      "analysisHtml": "<h3>A rise of 17.6%, and more for those just above it</h3><p>The step from RM1,700 to RM2,000 is RM300, or 17.6% by our calculation. The direct cost is easy to find: count the employees between the two figures. The harder part is the group just above RM2,000. A supervisor who now earns RM2,100 leads people on RM1,700. After the change the gap would shrink from RM400 to RM100. No rule obliges a company to restore that gap, but it often decides whether experienced staff stay. Payments linked to wages, such as employer contributions and overtime, would rise too.</p><h3>Two wage floors in one labour market</h3><p>The exemption splits employers by sales. HRD Asia reported on 10 December that exempt firms must still pay at least RM1,700 and are encouraged to adopt the new rate. It also reported the Human Resources Minister as saying that turnover is assessed at group level. If this is confirmed in the final rules, a small subsidiary of a large group should not assume that it is exempt. The Malaysian Employers Federation has asked for clarity on how the threshold would be measured. Exempt firms also face a practical question: they will recruit from the same workers as companies that offer RM300 more.</p><h3>The RM2,500 figure is not ready for a payroll table</h3><p>The speech calls it a minimum wage for semi-skilled work and graduates. Bernama reported that the Ministry of Human Resources would explain how it will be implemented. HRD Asia quotes an adviser who sees it as guidance and not as a compulsory floor. There is no start date and no definition of a semi-skilled job. For now it is best treated as a signal for salary structures and not as a rate to load.</p><h3>What has to happen before June</h3><p>A budget speech announces a policy. Press reports say that the rate would be enforced through a Minimum Wages Order under the National Wages Consultative Council Act 2011. HRD Asia wrote that it could not find a published order for 2027 in early December. The speech says June without naming a day, and the length of the exemption is not stated. These points, with the method for measuring sales, are the ones to look for when the order appears.</p>",
+      "actionHtml": "<h3>For Payroll and C&B Leads</h3><ol><li>List all employees with basic pay below RM2,000 and, separately, those between RM2,000 and RM2,500. Use basic pay, because one law firm notes that the minimum refers to basic pay without allowances.</li><li>Prepare two budgets for June to December 2027: one that only lifts people to RM2,000, and one that also protects the gap for supervisors.</li><li>If any wages are still paid in cash, plan the move to bank or cashless payment and ask the tax adviser about the 2028 proposal.</li></ol><h3>For HR Directors</h3><ol><li>Ask finance for annual sales at both company and group level, and hold back any decision on the exemption until the order defines it.</li><li>Do not announce RM2,500 for graduates as a legal requirement. If you raise graduate pay, present it as a company decision.</li></ol><h3>For Hiring Managers</h3><ol><li>Check open offers and fixed-term contracts that run past June 2027 at a wage below RM2,000.</li></ol>",
+      "faqHtml": "<h3>What is the minimum wage in Malaysia now?</h3><p>It is RM1,700 a month, and it has applied to employers of all sizes since 1 August 2025, according to HRD Asia.</p><h3>When does the RM2,000 minimum wage start?</h3><p>The Budget 2027 speech says June 2027 and does not give a day. The final date depends on the Minimum Wages Order.</p><h3>Are small companies exempt from the RM2,000 minimum wage?</h3><p>The plan exempts MSMEs with annual sales below RM50 million. How sales will be measured, and how long the exemption lasts, still needs to be confirmed in the final rules.</p>",
+      "dataFigure": "RM2,000",
+      "dataLabel": "Planned monthly minimum wage from June 2027",
+      "dataSource": "Budget 2027 speech, Ministry of Finance Malaysia, 9 October 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Now",
+            "value": 1700,
+            "display": "RM1,700"
+          },
+          {
+            "label": "June 2027",
+            "value": 2000,
+            "display": "RM2,000"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Ministry of Finance Malaysia",
+          "title": "Budget 2027 speech (Ucapan Belanjawan 2027), paragraphs 32 and 33",
+          "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/ub27.pdf",
+          "date": "9 October 2026"
+        },
+        {
+          "name": "Ministry of Finance Malaysia",
+          "title": "Budget 2027 tax measures, Annex 14: deduction for wage payments",
+          "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/langkah-cukai.pdf",
+          "date": "9 October 2026"
+        },
+        {
+          "name": "Bernama",
+          "title": "Over Four Million Workers To Benefit From RM2,000 Minimum Wage From June 2027",
+          "url": "https://bernama.com/en/news.php?id=2618156",
+          "date": "10 October 2026"
+        },
+        {
+          "name": "HRD Asia",
+          "title": "5 payroll checks Malaysian HR teams should run before June 2027",
+          "url": "https://www.hcamag.com/asia/specialisation/payroll/5-payroll-checks-malaysian-hr-teams-should-run-before-june-2027/600566",
+          "date": "10 December 2026"
+        },
+        {
+          "name": "Conventus Law",
+          "title": "Malaysia: Employment and Industrial Relations Update, Budget 2027",
+          "url": "https://conventuslaw.com/report/malaysia-employment-and-industrial-relations-update-budget-2027-higher-minimum-wages-and-a-new-tax-condition-for-employers/",
+          "date": "30 October 2026"
+        }
+      ],
+      "audience": [
+        "HR Director",
+        "Payroll Lead",
+        "C&B Manager"
+      ],
+      "tags": [
+        "Minimum wage",
+        "Budget 2027",
+        "MSME",
+        "Payroll",
+        "KESUMA",
+        "Graduate pay"
+      ],
+      "seoTitle": "Malaysia Minimum Wage RM2,000: The June 2027 Plan",
+      "seoDescription": "Malaysia plans a RM2,000 minimum wage from June 2027, with firms below RM50 million in sales exempt. What is decided, what is open and what to prepare.",
+      "publishAt": "2026-12-29T12:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/malaysia-minimum-wage-rm2000-june-2027.jpg"
+    },
+    {
+      "slug": "singapore-one-pass-ai-tech-track-28-january-2027",
+      "title": "Singapore: ONE Pass Opens an AI and Tech Track on 28 January 2027 as Tech.Pass Applications End",
+      "category": "Hiring & Retention",
+      "countries": [
+        "Singapore"
+      ],
+      "articleType": "explainer",
+      "dek": "From 28 January 2027, senior AI and technology specialists may apply for Singapore's ONE Pass, its work pass for top talent, under a new track. On the same date the authorities stop accepting new and renewal applications for the Tech.Pass, which the track replaces.",
+      "summaryHtml": "<ul><li>Candidates may apply under the AI and Tech track of the Overseas Networks & Expertise (ONE) Pass from 28 January 2027, the Ministry of Manpower (MOM) says.</li><li>They need earnings of at least S$30,000 a month for the 12 consecutive months before applying, of which at least S$22,500 is fixed monthly salary. Vested share-based pay may count towards the rest, subject to assessment.</li><li>They also need at least five cumulative years, within the past ten, as a founder, in a C-suite role or in a technical role.</li><li>New and renewal Tech.Pass applications will not be accepted from 28 January 2027. Current holders may keep their pass until it expires.</li></ul>",
+      "analysisHtml": "<h3>Longer validity, but a different test</h3><p>The Tech.Pass is valid for two years and can be renewed for another two. The ONE Pass runs for up to five years at first and up to five years at each renewal. In return, the entry test is not the same. The Tech.Pass asks for a last drawn fixed monthly salary of at least S$22,500 and a leading role. The new track keeps S$22,500 as the minimum fixed part and adds a total of S$30,000. A person who qualifies for a Tech.Pass on salary alone will therefore not automatically qualify for the new track.</p><h3>Technical specialists come into view</h3><p>The experience rule is wider in one respect. It accepts technical roles, and MOM gives the example of a senior software engineer, alongside founders and top executives. Share-based pay matters for the same group, because equity is often a large part of the package at technology firms. The word that needs attention is vested: options that have been granted but have not yet vested are not the same thing, and MOM says the non-cash part is subject to assessment. The salary must also come from one employer. Two jobs that add up to S$30,000 do not meet the test.</p><h3>The employer's size counts too</h3><p>The current or last job must be in a technology company, a technology division of a company, or a technology venture capital firm. The firm must have a valuation or market capitalisation of at least US$500 million, annual revenue of at least US$200 million, or at least US$500 million in assets under management. Technology start-ups may instead show at least US$30 million in funds raised. A strong candidate from a smaller, self-funded company may fall outside the track, whatever the salary. The Employment Pass remains a separate route, with its own salary rules that change on 1 January 2027.</p><h3>For employers, a pass that they do not control</h3><p>A ONE Pass belongs to the person. Holders may start, run and work for several companies at the same time and need no new pass when they change jobs, subject to their employment contracts. The pass is also exempt from the COMPASS points system and from the job advertising rule of the Fair Consideration Framework. This makes hiring faster, and it also removes one reason for a specialist to stay. Retention will depend on the work, the pay and the contract terms on outside activities. The pages we read do not describe any special conversion from Tech.Pass to the new track; they say only that eligible holders can consider applying.</p>",
+      "actionHtml": "<h3>For Global Mobility Leads</h3><ol><li>List all Tech.Pass holders with their expiry dates. Those who wish to renew under the present rules need to do so before 28 January 2027, so check their position with the Economic Development Board now.</li><li>For each holder, compare the last 12 months of pay with both amounts: S$22,500 fixed and S$30,000 in total.</li></ol><h3>For Talent Acquisition Managers</h3><ol><li>Ask senior technology candidates early which pass they hold or plan to use, and whether their equity has vested.</li><li>Keep evidence of the previous employer's valuation, revenue or funding in the candidate file.</li></ol><h3>For HR Directors</h3><ol><li>Review the contract clauses on outside work and conflicts of interest for staff whose pass allows several jobs. Whether a clause is suitable depends on the contract, so involve counsel.</li></ol>",
+      "faqHtml": "<h3>Can I still renew a Tech.Pass in 2027?</h3><p>Only for a short time. MOM and the Economic Development Board will not accept new or renewal applications from 28 January 2027. Existing holders can stay on their pass until it expires.</p><h3>What salary is needed for the ONE Pass AI and Tech track?</h3><p>At least S$30,000 a month for 12 consecutive months before the application, with a fixed monthly salary of at least S$22,500. It must come from one employer.</p><h3>Can the spouse of a ONE Pass holder work in Singapore?</h3><p>MOM says that a spouse will be able to apply to work on a Letter of Consent.</p>",
+      "dataFigure": "28 Jan 2027",
+      "dataLabel": "AI and Tech track opens; Tech.Pass applications end",
+      "dataSource": "Ministry of Manpower and Economic Development Board, 2026",
+      "sources": [
+        {
+          "name": "Ministry of Manpower",
+          "title": "Eligibility for Overseas Networks & Expertise Pass",
+          "url": "https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass/eligibility",
+          "date": "14 September 2026"
+        },
+        {
+          "name": "Ministry of Manpower",
+          "title": "Key facts on Overseas Networks & Expertise Pass",
+          "url": "https://www.mom.gov.sg/passes-and-permits/overseas-networks-expertise-pass/key-facts",
+          "date": "11 November 2026"
+        },
+        {
+          "name": "Ministry of Manpower",
+          "title": "Factsheet: Foreign Workforce Policy Announcements at COS 2026",
+          "url": "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2026/factsheet-on-foreign-workforce-policies-03032026.pdf",
+          "date": "3 March 2026"
+        },
+        {
+          "name": "Singapore Economic Development Board",
+          "title": "Tech.Pass",
+          "url": "https://www.edb.gov.sg/en/how-we-help/incentives-and-facilitation/tech-pass",
+          "date": "28 December 2026"
+        }
+      ],
+      "audience": [
+        "HR Director",
+        "Talent Acquisition Manager",
+        "Global Mobility Lead"
+      ],
+      "tags": [
+        "ONE Pass",
+        "Tech.Pass",
+        "Ministry of Manpower",
+        "AI",
+        "Work passes",
+        "Deadline"
+      ],
+      "seoTitle": "Singapore ONE Pass AI and Tech Track: 28 January 2027 Rules",
+      "seoDescription": "Singapore opens the ONE Pass AI and Tech track on 28 January 2027 and ends Tech.Pass applications. Salary test, experience rule and employer checks.",
+      "publishAt": "2026-12-29T11:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/singapore-one-pass-ai-tech-track-28-january-2027.jpg"
+    },
+    {
+      "slug": "philippines-heat-stress-reporting-dole-labor-advisory-20",
+      "title": "Philippines: DOLE Opens Online Heat Stress Reporting for Private Employers Under Labor Advisory No. 20",
+      "category": "Labour Law",
+      "countries": [
+        "Philippines"
+      ],
+      "articleType": "analysis",
+      "dek": "The Department of Labor and Employment has added a Heat Stress Reporting Module to its Online Compliance Portal, according to a report of 29 December 2026. Private employers can use it to submit the heat measures they take under Labor Advisory No. 20, issued in October as the country prepares for a projected Super El Niño.",
+      "summaryHtml": "<ul><li>The new module is part of the Online Compliance Portal of the Department of Labor and Employment (DOLE) and is open to private establishments, BusinessMirror reported on 29 December 2026.</li><li>Employers and their safety and health officers enter the heat index category observed, the control measures used, the period of the measures and the number of affected workers by sex.</li><li>The module supports Labor Advisory No. 20, Series of 2026, which was issued on 27 October 2026 and sets out guidelines on preventing heat stress.</li><li>The advisory uses four heat index categories: Caution (27 to 32°C), Extreme Caution (33 to 41°C), Danger (42 to 51°C) and Extreme Danger (52°C and above).</li></ul>",
+      "analysisHtml": "<h3>The report follows the measures, so the measures come first</h3><p>The form asks what was done and for how long. An employer that has no written heat plan will have little to enter. According to the Daily Tribune's report on the advisory, employers are to conduct and document a hazard identification, risk assessment and control exercise for heat stress, together with their safety personnel and committee and in consultation with workers. They are also to review it as new information comes from PAGASA, the state weather bureau. That document is the natural source for the online entry.</p><h3>What changes from one category to the next</h3><p>At Caution level the measures are basic: drinking water, shaded or ventilated areas, light clothing, reminders to drink and training on early symptoms. At Extreme Caution the advisory moves to structured cycles of work, rest and hydration, cool-down areas, peer monitoring and heavy tasks at cooler hours. At Danger level it points to flexible work arrangements or telecommuting. At Extreme Danger, employers may be required to suspend, move, reschedule or change the work. The step that needs the most preparation is therefore the one between 41°C and 42°C, where the question changes from how people work to whether they should be on site at all. That decision needs a named person before the hot months, not on the day.</p><h3>Indoor work is included</h3><p>It is easy to read a heat rule as a rule for construction sites and farms. The advisory covers indoor as well as outdoor workplaces, according to the Daily Tribune. Its risk factors include humidity, ventilation, the reliability of cooling and power interruptions. Warehouses, kitchens, factories and offices that depend on air-conditioning during a power cut are all worth a look.</p><h3>What the reports do not say</h3><p>Neither report gives a deadline or a frequency for the online report, says whether every establishment must file, or mentions a penalty linked to the module. They also do not state how long rest breaks should be. The text of the advisory was not available to us at the time of writing, so this article relies on two press reports, which agree on the advisory's number and on the four categories. Employers should read the advisory itself, or ask their DOLE regional office, before they fix an internal deadline.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>Name one person for each site who follows the heat index and one who can decide to change or stop work.</li><li>Ask whether flexible work or telecommuting rules already allow a quick change at Danger level, and for which jobs.</li></ol><h3>For Safety and Health Officers</h3><ol><li>Obtain the text of Labor Advisory No. 20 and compare it with the site's current risk assessment.</li><li>Start a simple log with the fields the module asks for: category observed, measure, start and end date, and affected workers by sex.</li><li>Check that the company's access to the Online Compliance Portal works.</li></ol><h3>For Team Leads</h3><ol><li>Agree on the cooler hours for heavy tasks, and on pairs of colleagues who watch each other for early symptoms.</li></ol>",
+      "faqHtml": "<h3>What is the DOLE Heat Stress Reporting Module?</h3><p>It is a section of the DOLE Online Compliance Portal in which private establishments submit information about their measures against heat stress at work.</p><h3>What is the deadline for the heat stress report?</h3><p>The press reports we read give no deadline or frequency. Check the text of Labor Advisory No. 20 or ask the DOLE regional office.</p><h3>Do the guidelines cover indoor workplaces?</h3><p>Yes. The advisory covers workers exposed to high temperatures in indoor and outdoor workplaces, according to the Daily Tribune.</p>",
+      "dataFigure": "42–51°C",
+      "dataLabel": "Danger category, where flexible work or telecommuting comes in",
+      "dataSource": "DOLE Labor Advisory No. 20 (2026), as reported by the Daily Tribune",
+      "sources": [
+        {
+          "name": "BusinessMirror",
+          "title": "DOLE launches online heat stress reporting for employers",
+          "url": "https://businessmirror.com.ph/2026/12/29/dole-launches-online-heat-stress-reporting-for-employers/",
+          "date": "29 December 2026"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "DOLE issues workplace heat stress guidelines",
+          "url": "https://tribune.net.ph/2026/10/27/dole-issues-workplace-heat-stress-guidelines",
+          "date": "27 October 2026"
+        }
+      ],
+      "audience": [
+        "HR Director",
+        "Safety and Health Officer",
+        "Team Lead"
+      ],
+      "tags": [
+        "DOLE",
+        "Heat stress",
+        "Labor Advisory No. 20",
+        "Occupational safety",
+        "El Niño",
+        "Compliance report"
+      ],
+      "seoTitle": "Philippines Heat Stress Reporting: DOLE Advisory No. 20",
+      "seoDescription": "DOLE has opened online heat stress reporting for private employers in the Philippines. What to record, the four heat levels and what is still unclear.",
+      "publishAt": "2026-12-29T09:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-heat-stress-reporting-dole-labor-advisory-20.jpg"
+    },
     {
       "slug": "pointing-and-calling-payroll-check-routine-office-teams",
       "title": "Pointing and Calling for Payroll Checks: A Ten-Minute Routine to Use Before You Press Release",

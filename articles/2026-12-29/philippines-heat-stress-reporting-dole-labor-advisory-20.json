@@ -1,0 +1,49 @@
+{
+  "slug": "philippines-heat-stress-reporting-dole-labor-advisory-20",
+  "title": "Philippines: DOLE Opens Online Heat Stress Reporting for Private Employers Under Labor Advisory No. 20",
+  "category": "Labour Law",
+  "countries": [
+    "Philippines"
+  ],
+  "articleType": "analysis",
+  "dek": "The Department of Labor and Employment has added a Heat Stress Reporting Module to its Online Compliance Portal, according to a report of 29 December 2026. Private employers can use it to submit the heat measures they take under Labor Advisory No. 20, issued in October as the country prepares for a projected Super El Niño.",
+  "summaryHtml": "<ul><li>The new module is part of the Online Compliance Portal of the Department of Labor and Employment (DOLE) and is open to private establishments, BusinessMirror reported on 29 December 2026.</li><li>Employers and their safety and health officers enter the heat index category observed, the control measures used, the period of the measures and the number of affected workers by sex.</li><li>The module supports Labor Advisory No. 20, Series of 2026, which was issued on 27 October 2026 and sets out guidelines on preventing heat stress.</li><li>The advisory uses four heat index categories: Caution (27 to 32°C), Extreme Caution (33 to 41°C), Danger (42 to 51°C) and Extreme Danger (52°C and above).</li></ul>",
+  "analysisHtml": "<h3>The report follows the measures, so the measures come first</h3><p>The form asks what was done and for how long. An employer that has no written heat plan will have little to enter. According to the Daily Tribune's report on the advisory, employers are to conduct and document a hazard identification, risk assessment and control exercise for heat stress, together with their safety personnel and committee and in consultation with workers. They are also to review it as new information comes from PAGASA, the state weather bureau. That document is the natural source for the online entry.</p><h3>What changes from one category to the next</h3><p>At Caution level the measures are basic: drinking water, shaded or ventilated areas, light clothing, reminders to drink and training on early symptoms. At Extreme Caution the advisory moves to structured cycles of work, rest and hydration, cool-down areas, peer monitoring and heavy tasks at cooler hours. At Danger level it points to flexible work arrangements or telecommuting. At Extreme Danger, employers may be required to suspend, move, reschedule or change the work. The step that needs the most preparation is therefore the one between 41°C and 42°C, where the question changes from how people work to whether they should be on site at all. That decision needs a named person before the hot months, not on the day.</p><h3>Indoor work is included</h3><p>It is easy to read a heat rule as a rule for construction sites and farms. The advisory covers indoor as well as outdoor workplaces, according to the Daily Tribune. Its risk factors include humidity, ventilation, the reliability of cooling and power interruptions. Warehouses, kitchens, factories and offices that depend on air-conditioning during a power cut are all worth a look.</p><h3>What the reports do not say</h3><p>Neither report gives a deadline or a frequency for the online report, says whether every establishment must file, or mentions a penalty linked to the module. They also do not state how long rest breaks should be. The text of the advisory was not available to us at the time of writing, so this article relies on two press reports, which agree on the advisory's number and on the four categories. Employers should read the advisory itself, or ask their DOLE regional office, before they fix an internal deadline.</p>",
+  "actionHtml": "<h3>For HR Directors</h3><ol><li>Name one person for each site who follows the heat index and one who can decide to change or stop work.</li><li>Ask whether flexible work or telecommuting rules already allow a quick change at Danger level, and for which jobs.</li></ol><h3>For Safety and Health Officers</h3><ol><li>Obtain the text of Labor Advisory No. 20 and compare it with the site's current risk assessment.</li><li>Start a simple log with the fields the module asks for: category observed, measure, start and end date, and affected workers by sex.</li><li>Check that the company's access to the Online Compliance Portal works.</li></ol><h3>For Team Leads</h3><ol><li>Agree on the cooler hours for heavy tasks, and on pairs of colleagues who watch each other for early symptoms.</li></ol>",
+  "faqHtml": "<h3>What is the DOLE Heat Stress Reporting Module?</h3><p>It is a section of the DOLE Online Compliance Portal in which private establishments submit information about their measures against heat stress at work.</p><h3>What is the deadline for the heat stress report?</h3><p>The press reports we read give no deadline or frequency. Check the text of Labor Advisory No. 20 or ask the DOLE regional office.</p><h3>Do the guidelines cover indoor workplaces?</h3><p>Yes. The advisory covers workers exposed to high temperatures in indoor and outdoor workplaces, according to the Daily Tribune.</p>",
+  "dataFigure": "42–51°C",
+  "dataLabel": "Danger category, where flexible work or telecommuting comes in",
+  "dataSource": "DOLE Labor Advisory No. 20 (2026), as reported by the Daily Tribune",
+  "sources": [
+    {
+      "name": "BusinessMirror",
+      "title": "DOLE launches online heat stress reporting for employers",
+      "url": "https://businessmirror.com.ph/2026/12/29/dole-launches-online-heat-stress-reporting-for-employers/",
+      "date": "29 December 2026"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "DOLE issues workplace heat stress guidelines",
+      "url": "https://tribune.net.ph/2026/10/27/dole-issues-workplace-heat-stress-guidelines",
+      "date": "27 October 2026"
+    }
+  ],
+  "audience": [
+    "HR Director",
+    "Safety and Health Officer",
+    "Team Lead"
+  ],
+  "tags": [
+    "DOLE",
+    "Heat stress",
+    "Labor Advisory No. 20",
+    "Occupational safety",
+    "El Niño",
+    "Compliance report"
+  ],
+  "seoTitle": "Philippines Heat Stress Reporting: DOLE Advisory No. 20",
+  "seoDescription": "DOLE has opened online heat stress reporting for private employers in the Philippines. What to record, the four heat levels and what is still unclear.",
+  "publishAt": "2026-12-29T09:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-heat-stress-reporting-dole-labor-advisory-20.jpg"
+}

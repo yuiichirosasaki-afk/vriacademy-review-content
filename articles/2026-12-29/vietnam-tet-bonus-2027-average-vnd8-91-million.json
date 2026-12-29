@@ -1,0 +1,72 @@
+{
+  "slug": "vietnam-tet-bonus-2027-average-vnd8-91-million",
+  "title": "Vietnam: Planned Tet 2027 Bonuses Average VND8.91 Million, Up 4%, While Average Wages Rose 12%",
+  "category": "Pay & Benefits",
+  "countries": [
+    "Vietnam"
+  ],
+  "articleType": "analysis",
+  "dek": "Companies in Vietnam that have reported their plans expect to pay an average Lunar New Year bonus of VND8.91 million per person, up 4% on the year. Wages grew three times as fast in 2026, so the bonus is now worth a smaller part of a month's pay.",
+  "summaryHtml": "<ul><li>The preliminary figures come from 33 provinces and cities and 63,705 businesses, and were presented at a government press conference in December 2026. Plans for the Lunar New Year (Tet) cover 4 million workers.</li><li>The average planned Tet bonus is VND8.91 million, compared with VND8.53 million for Tet 2026.</li><li>By ownership, the average is VND9.37 million at wholly state-owned companies (down 1%), VND9.36 million at foreign-invested companies (up 2%) and VND8.09 million at private companies (up 12%).</li><li>The average bonus for the 1 January New Year is VND1.39 million, up 21%.</li><li>The average monthly wage in 2026 is put at VND10.85 million, up 12% from VND9.69 million.</li></ul>",
+  "analysisHtml": "<h3>The bonus is falling behind the wage</h3><p>Set against the average monthly wage, the planned Tet bonus equals about 0.82 of a month's pay. A year earlier the same calculation gives about 0.88. These are our calculations from the published averages, and the groups of workers behind the two figures are not identical, so they show a direction and not an exact measure. The direction is still useful. Many employees think of the Tet bonus as a thirteenth month. An amount that rises by 4% may feel like a step back to someone whose wage rose by 12%.</p><h3>Private companies are closing the gap</h3><p>The most interesting line is the private sector. Its average is still the lowest of the three groups in money, but it grew by 12%, while the foreign-invested average moved by 2%. Compared with the average wage in each group, private and foreign-invested companies are now almost level, at about 0.83 and 0.82 of a month. The figure for state-owned companies is about 0.65, because their average wage is much higher, at VND14.33 million. A foreign-invested employer that is used to being the generous one in its area may want to check whether this is still true.</p><h3>Read the averages with care</h3><p>The highest planned bonus is about VND1.84 billion, at a foreign-invested business in Ho Chi Minh City. Headlines like this one say nothing about what a typical worker receives, and a few very large amounts pull an average up. The figures were also collected earlier than in other years. Vietnamnet reports that many businesses had not yet made their Tet plans when they replied, so the final average may differ. The businesses in the survey employ 5.8 million people, and the Tet plans cover 4 million of them.</p><h3>Arrears are small in number, but watched closely</h3><p>At 30 November 2026, 32 businesses in 11 provinces and cities owed VND20.08 billion in wages to 1,374 workers, an average of VND14.6 million each. The Ministry of Home Affairs has asked local authorities to strengthen inspections and wants the companies to pay before Tet. For other employers the lesson is about timing. Late payment close to the holiday attracts more attention than at any other time of the year.</p>",
+  "actionHtml": "<h3>For C&B Leads</h3><ol><li>Calculate your own ratio: planned Tet bonus divided by average monthly wage, for this year and last year. Compare it with the averages above for your type of company.</li><li>Look at the median as well as the average, and at the lowest amount that a full-year employee would receive.</li></ol><h3>For HR Directors</h3><ol><li>Check what the labour contracts, the collective agreement and the bonus regulation promise. Tuoi Tre News notes that the Tet bonus is not compulsory by law and depends on the company and on individual performance. A written promise may change that position.</li><li>Tet falls on 6 February 2027. Fix the payment date early and tell employees what it is.</li></ol><h3>For Team Leads</h3><ol><li>Prepare a short explanation of how the amount was decided. If wages rose more than the bonus, show both figures together.</li></ol>",
+  "faqHtml": "<h3>What is the average Tet bonus in Vietnam for 2027?</h3><p>Businesses that reported their plans expect an average of VND8.91 million per person. The figure is preliminary.</p><h3>Is the Tet bonus compulsory in Vietnam?</h3><p>Tuoi Tre News reports that it is not required by law and depends on company results and individual performance. A company's own contracts and regulations can still contain a commitment, so check them.</p><h3>When is Tet in 2027?</h3><p>The first day of the Lunar New Year is 6 February 2027.</p>",
+  "dataFigure": "VND8.91m",
+  "dataLabel": "Average planned Tet 2027 bonus per person, up 4%",
+  "dataSource": "Ministry of Home Affairs, preliminary figures, December 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Private",
+        "value": 8.09,
+        "display": "8.09m"
+      },
+      {
+        "label": "Foreign",
+        "value": 9.36,
+        "display": "9.36m"
+      },
+      {
+        "label": "State",
+        "value": 9.37,
+        "display": "9.37m"
+      },
+      {
+        "label": "Average",
+        "value": 8.91,
+        "display": "8.91m"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VietNamNet",
+      "title": "Highest pay tops VND1.54 billion/month, Tet bonus exceeds VND1.84 billion",
+      "url": "https://vietnamnet.vn/en/tet-bonus-hits-vnd1-84-billion-highest-pay-vnd1-54-billion-2582037.html",
+      "date": "14 December 2026"
+    },
+    {
+      "name": "Tuoi Tre News",
+      "title": "Ho Chi Minh City worker set to pocket $70,500 in Tet bonus",
+      "url": "https://news.tuoitre.vn/ho-chi-minh-city-worker-set-to-pocket-70500-in-tet-bonus-10326120214383392.htm",
+      "date": "2 December 2026"
+    }
+  ],
+  "audience": [
+    "HR Director",
+    "C&B Manager",
+    "Payroll Lead"
+  ],
+  "tags": [
+    "Tet bonus",
+    "Lunar New Year",
+    "Wages",
+    "Ministry of Home Affairs",
+    "Wage arrears"
+  ],
+  "seoTitle": "Vietnam Tet Bonus 2027: Average VND8.91 Million, Up 4%",
+  "seoDescription": "Vietnam's planned Tet 2027 bonus averages VND8.91 million, up 4%, while wages rose 12%. Figures by company type and what HR teams can compare.",
+  "publishAt": "2026-12-29T14:00:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-tet-bonus-2027-average-vnd8-91-million.jpg"
+}

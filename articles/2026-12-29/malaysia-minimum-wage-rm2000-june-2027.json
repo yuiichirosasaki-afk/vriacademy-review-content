@@ -1,0 +1,81 @@
+{
+  "slug": "malaysia-minimum-wage-rm2000-june-2027",
+  "title": "Malaysia Plans to Raise the Minimum Wage to RM2,000 From June 2027, With Firms Below RM50 Million Exempt",
+  "category": "Pay & Benefits",
+  "countries": [
+    "Malaysia"
+  ],
+  "articleType": "explainer",
+  "dek": "Budget 2027 plans to lift Malaysia's monthly minimum wage from RM1,700 to RM2,000 from June 2027. Micro, small and medium enterprises with annual sales below RM50 million would be exempt. We found no report that the Minimum Wages Order that would give the new rate legal effect has been published, and several details are open.",
+  "summaryHtml": "<ul><li>The Budget 2027 speech, given on 9 October 2026, sets a minimum wage of RM2,000 a month from June 2027, up from RM1,700.</li><li>Micro, small and medium enterprises (MSMEs) with sales below RM50 million are exempt, to give them room to adjust. The government says more than four million workers would be covered by the new rate.</li><li>The speech also announces a minimum of RM2,500 a month for semi-skilled jobs and graduates as a start, without a date.</li><li>From the 2028 year of assessment, companies other than MSMEs could deduct wage costs from taxable income only if wages are paid through financial institutions or cashless instruments. This is a proposal in the budget's tax annex.</li></ul>",
+  "analysisHtml": "<h3>A rise of 17.6%, and more for those just above it</h3><p>The step from RM1,700 to RM2,000 is RM300, or 17.6% by our calculation. The direct cost is easy to find: count the employees between the two figures. The harder part is the group just above RM2,000. A supervisor who now earns RM2,100 leads people on RM1,700. After the change the gap would shrink from RM400 to RM100. No rule obliges a company to restore that gap, but it often decides whether experienced staff stay. Payments linked to wages, such as employer contributions and overtime, would rise too.</p><h3>Two wage floors in one labour market</h3><p>The exemption splits employers by sales. HRD Asia reported on 10 December that exempt firms must still pay at least RM1,700 and are encouraged to adopt the new rate. It also reported the Human Resources Minister as saying that turnover is assessed at group level. If this is confirmed in the final rules, a small subsidiary of a large group should not assume that it is exempt. The Malaysian Employers Federation has asked for clarity on how the threshold would be measured. Exempt firms also face a practical question: they will recruit from the same workers as companies that offer RM300 more.</p><h3>The RM2,500 figure is not ready for a payroll table</h3><p>The speech calls it a minimum wage for semi-skilled work and graduates. Bernama reported that the Ministry of Human Resources would explain how it will be implemented. HRD Asia quotes an adviser who sees it as guidance and not as a compulsory floor. There is no start date and no definition of a semi-skilled job. For now it is best treated as a signal for salary structures and not as a rate to load.</p><h3>What has to happen before June</h3><p>A budget speech announces a policy. Press reports say that the rate would be enforced through a Minimum Wages Order under the National Wages Consultative Council Act 2011. HRD Asia wrote that it could not find a published order for 2027 in early December. The speech says June without naming a day, and the length of the exemption is not stated. These points, with the method for measuring sales, are the ones to look for when the order appears.</p>",
+  "actionHtml": "<h3>For Payroll and C&B Leads</h3><ol><li>List all employees with basic pay below RM2,000 and, separately, those between RM2,000 and RM2,500. Use basic pay, because one law firm notes that the minimum refers to basic pay without allowances.</li><li>Prepare two budgets for June to December 2027: one that only lifts people to RM2,000, and one that also protects the gap for supervisors.</li><li>If any wages are still paid in cash, plan the move to bank or cashless payment and ask the tax adviser about the 2028 proposal.</li></ol><h3>For HR Directors</h3><ol><li>Ask finance for annual sales at both company and group level, and hold back any decision on the exemption until the order defines it.</li><li>Do not announce RM2,500 for graduates as a legal requirement. If you raise graduate pay, present it as a company decision.</li></ol><h3>For Hiring Managers</h3><ol><li>Check open offers and fixed-term contracts that run past June 2027 at a wage below RM2,000.</li></ol>",
+  "faqHtml": "<h3>What is the minimum wage in Malaysia now?</h3><p>It is RM1,700 a month, and it has applied to employers of all sizes since 1 August 2025, according to HRD Asia.</p><h3>When does the RM2,000 minimum wage start?</h3><p>The Budget 2027 speech says June 2027 and does not give a day. The final date depends on the Minimum Wages Order.</p><h3>Are small companies exempt from the RM2,000 minimum wage?</h3><p>The plan exempts MSMEs with annual sales below RM50 million. How sales will be measured, and how long the exemption lasts, still needs to be confirmed in the final rules.</p>",
+  "dataFigure": "RM2,000",
+  "dataLabel": "Planned monthly minimum wage from June 2027",
+  "dataSource": "Budget 2027 speech, Ministry of Finance Malaysia, 9 October 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Now",
+        "value": 1700,
+        "display": "RM1,700"
+      },
+      {
+        "label": "June 2027",
+        "value": 2000,
+        "display": "RM2,000"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ministry of Finance Malaysia",
+      "title": "Budget 2027 speech (Ucapan Belanjawan 2027), paragraphs 32 and 33",
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/ub27.pdf",
+      "date": "9 October 2026"
+    },
+    {
+      "name": "Ministry of Finance Malaysia",
+      "title": "Budget 2027 tax measures, Annex 14: deduction for wage payments",
+      "url": "https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/langkah-cukai.pdf",
+      "date": "9 October 2026"
+    },
+    {
+      "name": "Bernama",
+      "title": "Over Four Million Workers To Benefit From RM2,000 Minimum Wage From June 2027",
+      "url": "https://bernama.com/en/news.php?id=2618156",
+      "date": "10 October 2026"
+    },
+    {
+      "name": "HRD Asia",
+      "title": "5 payroll checks Malaysian HR teams should run before June 2027",
+      "url": "https://www.hcamag.com/asia/specialisation/payroll/5-payroll-checks-malaysian-hr-teams-should-run-before-june-2027/600566",
+      "date": "10 December 2026"
+    },
+    {
+      "name": "Conventus Law",
+      "title": "Malaysia: Employment and Industrial Relations Update, Budget 2027",
+      "url": "https://conventuslaw.com/report/malaysia-employment-and-industrial-relations-update-budget-2027-higher-minimum-wages-and-a-new-tax-condition-for-employers/",
+      "date": "30 October 2026"
+    }
+  ],
+  "audience": [
+    "HR Director",
+    "Payroll Lead",
+    "C&B Manager"
+  ],
+  "tags": [
+    "Minimum wage",
+    "Budget 2027",
+    "MSME",
+    "Payroll",
+    "KESUMA",
+    "Graduate pay"
+  ],
+  "seoTitle": "Malaysia Minimum Wage RM2,000: The June 2027 Plan",
+  "seoDescription": "Malaysia plans a RM2,000 minimum wage from June 2027, with firms below RM50 million in sales exempt. What is decided, what is open and what to prepare.",
+  "publishAt": "2026-12-29T12:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/malaysia-minimum-wage-rm2000-june-2027.jpg"
+}
