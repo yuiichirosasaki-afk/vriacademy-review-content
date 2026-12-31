@@ -1,0 +1,74 @@
+{
+  "slug": "malaysia-hrd-corp-training-scheme-review-rm2-1-billion-levy-2026",
+  "title": "Malaysia: HRD Corp Reviews Its Training Schemes as RM2.1 Billion of the 2026 Levy Is Approved for Courses",
+  "category": "Training",
+  "countries": [
+    "Malaysia"
+  ],
+  "articleType": "explainer",
+  "dek": "HRD Corp proposes to realign the training schemes that Malaysian employers fund through the levy, and its consultation sessions run until the end of 2026. The plan points to courses with recognised certificates and job-specific skills, but no new rules or start date have been announced.",
+  "summaryHtml": "<ul><li>HRD Corp is asking employers, training providers and industry associations for comments on a proposed review of its training schemes, Bernama reported on 4 November 2026.</li><li>Engagement sessions began in August 2026 and were planned to continue until the end of the year. More than 500 stakeholders had taken part by early November.</li><li>HRD Corp collected RM2.223 billion in levies in 2026 and approved RM2.099 billion, or 94.4%, for training, the deputy human resources minister told Parliament on 23 November.</li><li>Under Budget 2027, RM3 billion from the levy fund is planned for three million training opportunities.</li></ul>",
+  "analysisHtml": "<h3>What the review wants to change</h3><p>Bernama describes two aims: better quality and relevance of levy-funded training, and access for more employees. The first aim favours programmes that lead to recognised professional qualifications or industry certificates, and training that builds skills for a specific job. The second includes scholarships for career advancement and training schemes linked to employment.</p><p>HRD Corp also plans to look at how existing schemes can be improved or regrouped. For training managers this is the part to watch. If schemes are merged or renamed, budget codes, internal approval forms and yearly plans that follow the present structure have to change too. So far this is a proposal. The report names no scheme that will close.</p><h3>A high approval rate says little about results</h3><p>The figure of 94.4% shows that almost all of the money collected has been approved for training. It does not show how much was paid out, how many courses were completed or what people did differently afterwards. The deputy minister made a similar point in Parliament: the effect on competence, productivity and employability counts as well as the amounts.</p><p>The same question can be asked inside a company. A department that used its whole training budget has shown that it can book courses. A stronger report names the skill that was missing, the people who learned it and the change at work.</p><h3>The 2027 target means about RM1,000 per place</h3><p>RM3 billion for three million opportunities is an average of RM1,000 each, by our calculation. The plan is larger than the RM2.223 billion collected in 2026 up to the November statement. The reports do not explain whether the difference comes from earlier balances, higher collections or a longer period.</p><p>An average of RM1,000 suggests many short courses together with a smaller number of longer programmes. That may pull against the wish for more professional qualifications, which usually take more time and money. How HRD Corp balances reach and depth is likely to be the central question of the review.</p><h3>What is not known yet</h3><p>The reports give no closing date for written comments, no date for a decision and no draft of the new schemes. We could not open HRD Corp’s own website at the time of writing, so the description of the review relies on Bernama’s report of its statement. Training plans for the first quarter of 2027 should therefore follow the rules that are published now, with room for a change later in the year.</p>",
+  "actionHtml": "<h3>For L&D Managers</h3><ol><li>Sort the 2027 training plan into three groups: courses with a recognised certificate, courses for a specific job skill and general courses. This shows how your plan compares with the direction of the review.</li><li>For each larger programme, write one sentence on the problem at work it should solve and one on how you will check it after three months.</li></ol><h3>For HR Directors</h3><ol><li>Decide whether the company wants to comment, alone or through an industry association. Bernama names the HRD Corp Training Framework Review page on HRD Corp’s website as the channel. Check there whether comments are still accepted.</li><li>Keep part of the budget for the second half of 2027 open until the outcome is known.</li></ol><h3>For Finance and Payroll</h3><ol><li>Compare the levy your company paid in 2026 with the training it approved, and report both figures together with the number of people trained.</li></ol>",
+  "faqHtml": "<h3>Is HRD Corp changing its training schemes in 2027?</h3><p>It has proposed a review and realignment and asked for comments. The reports we read give no approved new scheme and no start date.</p><h3>How much levy did HRD Corp collect in 2026?</h3><p>RM2.223 billion, according to the figures given in Parliament on 23 November 2026. RM2.099 billion of it was approved for training.</p><h3>What kind of training does the review favour?</h3><p>Programmes that lead to recognised qualifications or industry certificates, and job-specific training with practical skills.</p>",
+  "dataFigure": "94.4%",
+  "dataLabel": "Share of the 2026 levy approved for training",
+  "dataSource": "Deputy human resources minister, Parliament, 23 November 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Collected",
+        "value": 2.223,
+        "display": "RM2.22bn"
+      },
+      {
+        "label": "Approved",
+        "value": 2.099,
+        "display": "RM2.10bn"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Bernama",
+      "title": "HRD Corp Seeks Stakeholder Feedback On Training Framework Review",
+      "url": "https://www.bernama.com/en/general/news.php?id=2629893",
+      "date": "4 November 2026"
+    },
+    {
+      "name": "Malay Mail / Bernama (via Newswav)",
+      "title": "HRD Corp approves RM2.1b for worker training from this year’s levy collection, says deputy minister",
+      "url": "https://newswav.com/article/hrd-corp-approves-rm2-1b-for-worker-training-from-this-year-s-levy-collecti-A2611_GELWtH",
+      "date": "23 November 2026"
+    },
+    {
+      "name": "The Star",
+      "title": "RM2.1bil in HRD Corp levies approved for worker training programmes",
+      "url": "https://www.thestar.com.my/news/nation/2026/11/23/rm21bil-in-hrd-corp-levies-approved-for-worker-training-programmes",
+      "date": "23 November 2026"
+    },
+    {
+      "name": "Bernama",
+      "title": "HRD Corp To Use RM3 Bln Levy Fund For 3 Mln Training Opportunities",
+      "url": "https://bernama.com/en/news.php?id=2618168",
+      "date": "10 October 2026"
+    }
+  ],
+  "seoTitle": "Malaysia: HRD Corp Training Scheme Review and 2027 Plans",
+  "seoDescription": "HRD Corp is reviewing its training schemes in Malaysia. What the proposal says, how RM2.1 billion in levies was approved and what L&D teams can prepare.",
+  "audience": [
+    "L&D Manager",
+    "HR Director",
+    "Training Lead"
+  ],
+  "tags": [
+    "HRD Corp",
+    "Training levy",
+    "Training plan",
+    "Budget 2027",
+    "Certification"
+  ],
+  "publishAt": "2026-12-31T20:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/malaysia-hrd-corp-training-scheme-review-rm2-1-billion-levy-2026.jpg"
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "vietnam-circular-58-employee-health-records-first-aid-15-january-2027",
+  "title": "Vietnam: Circular 58 Changes Employee Health Records, First Aid and Annual Reporting From 15 January 2027",
+  "category": "Labour Law",
+  "countries": [
+    "Vietnam"
+  ],
+  "articleType": "explainer",
+  "dek": "Circular No. 58/2026/TT-BYT of the Ministry of Health replaces the ten-year-old rules on occupational hygiene and employee health on 15 January 2027. Employers get a duty to hand over health records when people leave, minimum numbers of first-aiders and one annual report to the provincial health authority.",
+  "summaryHtml": "<ul><li>The Ministry of Health issued Circular No. 58/2026/TT-BYT on 30 November 2026. It takes effect on 15 January 2027 and replaces Circular No. 19/2016/TT-BYT.</li><li>Employers keep a health record for each worker during the whole employment and provide it when the worker resigns, retires or moves to another employer.</li><li>Workplaces outside a list of higher-risk industries need at least one first-aider per workshop or department when they have fewer than 200 workers, and one more for every additional 150.</li><li>A place where 300 or more people work together on one site needs a first-aid area.</li><li>An annual report goes to the provincial health authority before 15 January of the following year.</li></ul>",
+  "analysisHtml": "<h3>Leaving staff take their health record with them</h3><p>Under Article 7 the record contains the health certificate and periodic check results, the pre-placement check where the law requires one, occupational disease papers where they apply, and hospital discharge or sick-leave certificates. LuatVietnam’s comparison with the 2016 circular lists the duty to provide the record at departure as new.</p><p>The article refers to other regulations for the details and gives no number of days. It also does not say whether the employer may keep a copy. Health data is sensitive, so HR teams have reason to settle both points in their own procedure and to ask their adviser about data protection rules.</p><h3>First-aid numbers depend on the industry and the shift plan</h3><p>Article 8 has two scales. Seafood processing, mining, textiles, garments, leather and footwear, chemicals, rubber and plastics, metals, shipbuilding, building materials, scrap recycling and similar fields are on the stricter one: at least one first-aider per workshop or department below 100 workers, and one more for each additional 100. All other businesses use the scale of 200 and 150.</p><p>A further paragraph is easy to miss. If departments work in separate areas or in shifts, each department or shift needs at least one first-aider. An office of 90 people on one floor may need one person. A service centre of the same size with three shifts needs at least three, before holidays and sick leave are counted.</p><p>First-aiders are either the company’s health staff or trained volunteers who are fit and can reach the place of an accident quickly. Their first course lasts 16 hours, followed by 8 hours a year. For other workers it is 4 hours and then 2 hours a year, unless they already hold proof of occupational safety training.</p><h3>One report in place of two</h3><p>According to LuatVietnam, the 2016 circular asked for a half-year report before 5 July and an annual report before 10 January, sent to the district health centre in many cases. The new circular has one yearly report, on Form 01 of Appendix VII, sent to the health authority under the provincial People’s Committee.</p><p>The change of year creates a question. The old rules still apply until 14 January 2027, so the old annual date falls just before the change. The circular has no separate rule for the report on 2026. The advisory firm Alitium expects the first report under the new form on 15 January 2028 but marks the date as still to be confirmed.</p><h3>What stays the same</h3><p>Files opened under the 2016 circular remain valid and do not have to be written again. From 15 January 2027 new information is added in line with Appendix II. The circular itself does not state fines. These are set in other instruments that we did not review.</p>",
+  "actionHtml": "<h3>For HR Directors</h3><ol><li>Name one owner for the change. Health records often sit with HR, first aid with safety and the report with administration.</li><li>Add employee health and hygiene to the 2027 occupational safety plan. Article 17 asks for this every year.</li></ol><h3>For HR Managers</h3><ol><li>Add a line to the exit checklist: health record provided, date, signature of the employee.</li><li>Check a sample of ten files against the list in Article 7 and note which papers are missing.</li><li>Ask the provincial health department how it wants to receive the report on 2026.</li></ol><h3>For safety officers and site managers</h3><ol><li>Count first-aiders per department and per shift, not per company, and plan a deputy for each.</li><li>Compare first-aid bags with Appendix III: at least one bag of type A for up to 25 workers, type B for 26 to 50 and type C for 51 to 150.</li><li>Post the names and telephone numbers of first-aiders next to the bags.</li></ol>",
+  "faqHtml": "<h3>When does Circular 58/2026/TT-BYT take effect?</h3><p>On 15 January 2027. Circular 19/2016/TT-BYT ends on the same day.</p><h3>Do employers have to give employees their health records when they leave?</h3><p>Yes. Article 7 says the employer provides the health record when the worker resigns, retires or transfers to another employer. It does not give a number of days.</p><h3>How many first-aiders does an office need?</h3><p>For fields outside the higher-risk list, at least one per workshop or department below 200 workers, plus one for each additional 150. Separate areas and shifts each need at least one.</p>",
+  "dataFigure": "15 Jan 2027",
+  "dataLabel": "Start of new employee health rules in Vietnam",
+  "dataSource": "Ministry of Health, Circular 58/2026/TT-BYT, 30 November 2026",
+  "sources": [
+    {
+      "name": "LuatVietnam (legal database)",
+      "title": "Circular No. 58/2026/TT-BYT: guidance on occupational hygiene and employee health (full text in Vietnamese)",
+      "url": "https://luatvietnam.vn/lao-dong/thong-tu-58-2026-tt-byt-huong-dan-quan-ly-ve-sinh-lao-dong-va-suc-khoe-nguoi-lao-dong-458539-d1.html",
+      "date": "30 November 2026"
+    },
+    {
+      "name": "LuatVietnam",
+      "title": "Three new points in Circular 58/2026/TT-BYT on employee health (in Vietnamese)",
+      "url": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-thong-tu-58-2026-tt-byt-ve-quan-ly-suc-khoe-nguoi-lao-dong-562-116627-article.html",
+      "date": "3 December 2026"
+    },
+    {
+      "name": "Lao Dong",
+      "title": "Businesses must provide health records to employees when they quit",
+      "url": "https://news.laodong.vn/suc-khoe/doanh-nghiep-phai-cung-cap-ho-so-suc-khoe-cho-nguoi-lao-dong-khi-thoi-viec-1810657.ldo",
+      "date": "3 December 2026"
+    },
+    {
+      "name": "Alitium",
+      "title": "Vietnam Payroll & HR Compliance Update December 2026",
+      "url": "https://www.alitium.com/vietnam-payroll-hr-compliance-update-december-2026",
+      "date": "28 December 2026"
+    }
+  ],
+  "seoTitle": "Vietnam Circular 58: Employee Health Records From 2027",
+  "seoDescription": "Vietnam’s Circular 58/2026/TT-BYT applies from 15 January 2027. What employers must know about health records, first-aiders and the annual report.",
+  "audience": [
+    "HR Director",
+    "HR Manager",
+    "Safety Officer"
+  ],
+  "tags": [
+    "Circular 58",
+    "Occupational health",
+    "First aid",
+    "Health records",
+    "Ministry of Health",
+    "Deadline"
+  ],
+  "publishAt": "2026-12-31T18:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-circular-58-employee-health-records-first-aid-15-january-2027.jpg"
+}

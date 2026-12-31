@@ -1,7 +1,378 @@
 {
-  "generatedAt": "2026-12-30T05:52:57+08:00",
+  "generatedAt": "2026-12-31T15:49:52+08:00",
   "site": "VRIAcademy Review",
   "articles": [
+    {
+      "slug": "reply-time-agreement-hybrid-team-messages-one-page",
+      "title": "Which Messages Need an Answer Now? A One-Page Reply-Time Agreement for Hybrid Teams",
+      "category": "Managers",
+      "countries": [],
+      "articleType": "guide",
+      "dek": "When nobody knows how fast an answer is expected, people either watch their messages all day or miss the one that mattered. This guide helps a team lead agree on channels, reply times and an emergency route in one 30-minute meeting.",
+      "summaryHtml": "<ul><li>Sort messages by what happens if nobody answers, not by who sent them.</li><li>Give each channel one purpose and one normal reply time.</li><li>Write requests so that the reader sees the action and the time in the first line.</li><li>Protect quiet hours with one clear route for real emergencies.</li><li>Test the page for two weeks and change it once.</li></ul>",
+      "analysisHtml": "<h3>1. Collect ten real messages</h3><p>Do not start with a rule. Start with what your team already sends. Before the meeting, ask each person to bring two messages from the last two weeks: one that arrived at a bad moment and one that was answered too late. Remove names and private details.</p><p>Put the messages on a shared page and ask one question for each: “What would have happened if the answer had come the next morning?” For most of them the honest reply is “nothing”. For a few it is “the salary file would have missed the bank’s closing time”. That difference is the base of your agreement. It takes the discussion away from who is quick and who is slow.</p><h3>2. Make three groups, not seven</h3><p>Three groups are enough, because people have to remember them without looking.</p><p><strong>Now:</strong> work stops, money is lost or a person is at risk if nobody reacts within the hour. Example: “The payroll upload is rejected and the bank closes at 16:00.”</p><p><strong>Same day:</strong> somebody is waiting and cannot continue. Example: “Which of the two job titles should go into the offer letter?”</p><p><strong>By an agreed date:</strong> everything else, including ideas, information and drafts. Example: “Please read the training plan and comment by Thursday noon.”</p><p>If the team argues about an example, ask who is waiting and what that person cannot do. If nobody is waiting, it belongs to the third group.</p><h3>3. Give each group one channel</h3><p>The trouble often starts when one chat window carries jokes, files and emergencies together. Then every sound could be urgent, so people look at every sound. Write a table with three lines that fits on half a page.</p><p>Example: “Now: phone call. If there is no answer, call the deputy. Same day: team chat, reply within three working hours. By a date: email or task board, with the date in the first line.”</p><p>The times are samples. A team that serves customers needs shorter ones, and a team that writes reports can live with longer ones. Choose times that people can keep on a normal busy day. A rule that is broken every afternoon teaches the team to ignore the page. Add when people are not expected to look at all, for example during leave, in training or in the first two hours of the morning. Working hours and on-call duty may also be regulated by law, contract or company policy, so ask HR before you write anything about evenings and weekends.</p><h3>4. Write the first line for the reader</h3><p>A reply-time agreement works only if the reader can see which group a message belongs to. Agree on a first line with three parts: what you need, from whom and by when.</p><p>Before: “Hi, are you there? I have a question about the contract.” After: “I need your yes or no on the contract start date by 15:00, because the candidate signs at 16:00. Details below.” The second message can be answered in ten seconds, and the reader does not have to guess.</p><p>Agree on a short answer for busy moments as well: “Seen. I will answer by 14:00.” It costs five seconds and stops the second and third reminder. If you are the team lead, add one more habit. When you write late in the evening because it suits you, use delayed sending, or begin with “For tomorrow”. Many people read a message from their manager as urgent, whatever the page says.</p><h3>5. Test it for two weeks and change it once</h3><p>Put the page where everyone can find it and set a date for a ten-minute check. Ask three questions: Which message reached us too late? Which one interrupted us without need? Which line on the page did nobody follow?</p><p>Change one line, not the whole page. If somebody uses the phone for a question that could wait, speak with that person privately and with an example: “Yesterday’s call about the room booking could have been a chat message. What made it feel urgent?” The answer may show a real gap, such as a deputy whom nobody knows.</p>",
+      "actionHtml": "<h3>For team leads</h3><ol><li>Send the request for two sample messages now and book 30 minutes in the second week of January.</li><li>Write your own three-line table first, but show it only after the team has sorted the examples.</li><li>For one week, put the action and the time in the first line of every message you send.</li></ol><h3>For HR managers</h3><ol><li>Check which rules on working hours, overtime and on-call duty apply to messages outside working time in your country and in your contracts.</li><li>Offer one blank half-page template so that every department uses the same three groups.</li></ol><h3>For team members</h3><ol><li>Choose one message you plan to send this week and rewrite its first line: what, from whom, by when.</li></ol>",
+      "faqHtml": "<h3>What is a good reply time for work messages?</h3><p>There is no single correct time. A practical start is a phone call for emergencies, a few working hours for questions that stop someone’s work and an agreed date for the rest.</p><h3>Should a team agreement cover evenings and weekends?</h3><p>It should say how a real emergency is reported and that other messages can wait. Check the law, contracts and company policy with HR first, because on-call time may have its own rules.</p><h3>What if the manager is the one who sends everything as urgent?</h3><p>Use the three groups as a question: “Is this for now, for the same day or for a date?” It is polite, and it helps the manager to choose.</p>",
+      "sources": [],
+      "seoTitle": "Reply-Time Agreement for Hybrid Teams: One-Page Guide",
+      "seoDescription": "How to agree on channels and reply times in a hybrid team: three message groups, a sample table, first-line examples and a two-week test.",
+      "audience": [
+        "Team Lead",
+        "HR Manager",
+        "HR Business Partner"
+      ],
+      "tags": [
+        "Hybrid work",
+        "Team communication",
+        "Response time",
+        "Team agreement",
+        "Templates"
+      ],
+      "publishAt": "2026-12-31T21:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/reply-time-agreement-hybrid-team-messages-one-page.jpg"
+    },
+    {
+      "slug": "malaysia-hrd-corp-training-scheme-review-rm2-1-billion-levy-2026",
+      "title": "Malaysia: HRD Corp Reviews Its Training Schemes as RM2.1 Billion of the 2026 Levy Is Approved for Courses",
+      "category": "Training",
+      "countries": [
+        "Malaysia"
+      ],
+      "articleType": "explainer",
+      "dek": "HRD Corp proposes to realign the training schemes that Malaysian employers fund through the levy, and its consultation sessions run until the end of 2026. The plan points to courses with recognised certificates and job-specific skills, but no new rules or start date have been announced.",
+      "summaryHtml": "<ul><li>HRD Corp is asking employers, training providers and industry associations for comments on a proposed review of its training schemes, Bernama reported on 4 November 2026.</li><li>Engagement sessions began in August 2026 and were planned to continue until the end of the year. More than 500 stakeholders had taken part by early November.</li><li>HRD Corp collected RM2.223 billion in levies in 2026 and approved RM2.099 billion, or 94.4%, for training, the deputy human resources minister told Parliament on 23 November.</li><li>Under Budget 2027, RM3 billion from the levy fund is planned for three million training opportunities.</li></ul>",
+      "analysisHtml": "<h3>What the review wants to change</h3><p>Bernama describes two aims: better quality and relevance of levy-funded training, and access for more employees. The first aim favours programmes that lead to recognised professional qualifications or industry certificates, and training that builds skills for a specific job. The second includes scholarships for career advancement and training schemes linked to employment.</p><p>HRD Corp also plans to look at how existing schemes can be improved or regrouped. For training managers this is the part to watch. If schemes are merged or renamed, budget codes, internal approval forms and yearly plans that follow the present structure have to change too. So far this is a proposal. The report names no scheme that will close.</p><h3>A high approval rate says little about results</h3><p>The figure of 94.4% shows that almost all of the money collected has been approved for training. It does not show how much was paid out, how many courses were completed or what people did differently afterwards. The deputy minister made a similar point in Parliament: the effect on competence, productivity and employability counts as well as the amounts.</p><p>The same question can be asked inside a company. A department that used its whole training budget has shown that it can book courses. A stronger report names the skill that was missing, the people who learned it and the change at work.</p><h3>The 2027 target means about RM1,000 per place</h3><p>RM3 billion for three million opportunities is an average of RM1,000 each, by our calculation. The plan is larger than the RM2.223 billion collected in 2026 up to the November statement. The reports do not explain whether the difference comes from earlier balances, higher collections or a longer period.</p><p>An average of RM1,000 suggests many short courses together with a smaller number of longer programmes. That may pull against the wish for more professional qualifications, which usually take more time and money. How HRD Corp balances reach and depth is likely to be the central question of the review.</p><h3>What is not known yet</h3><p>The reports give no closing date for written comments, no date for a decision and no draft of the new schemes. We could not open HRD Corp’s own website at the time of writing, so the description of the review relies on Bernama’s report of its statement. Training plans for the first quarter of 2027 should therefore follow the rules that are published now, with room for a change later in the year.</p>",
+      "actionHtml": "<h3>For L&D Managers</h3><ol><li>Sort the 2027 training plan into three groups: courses with a recognised certificate, courses for a specific job skill and general courses. This shows how your plan compares with the direction of the review.</li><li>For each larger programme, write one sentence on the problem at work it should solve and one on how you will check it after three months.</li></ol><h3>For HR Directors</h3><ol><li>Decide whether the company wants to comment, alone or through an industry association. Bernama names the HRD Corp Training Framework Review page on HRD Corp’s website as the channel. Check there whether comments are still accepted.</li><li>Keep part of the budget for the second half of 2027 open until the outcome is known.</li></ol><h3>For Finance and Payroll</h3><ol><li>Compare the levy your company paid in 2026 with the training it approved, and report both figures together with the number of people trained.</li></ol>",
+      "faqHtml": "<h3>Is HRD Corp changing its training schemes in 2027?</h3><p>It has proposed a review and realignment and asked for comments. The reports we read give no approved new scheme and no start date.</p><h3>How much levy did HRD Corp collect in 2026?</h3><p>RM2.223 billion, according to the figures given in Parliament on 23 November 2026. RM2.099 billion of it was approved for training.</p><h3>What kind of training does the review favour?</h3><p>Programmes that lead to recognised qualifications or industry certificates, and job-specific training with practical skills.</p>",
+      "dataFigure": "94.4%",
+      "dataLabel": "Share of the 2026 levy approved for training",
+      "dataSource": "Deputy human resources minister, Parliament, 23 November 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Collected",
+            "value": 2.223,
+            "display": "RM2.22bn"
+          },
+          {
+            "label": "Approved",
+            "value": 2.099,
+            "display": "RM2.10bn"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "HRD Corp Seeks Stakeholder Feedback On Training Framework Review",
+          "url": "https://www.bernama.com/en/general/news.php?id=2629893",
+          "date": "4 November 2026"
+        },
+        {
+          "name": "Malay Mail / Bernama (via Newswav)",
+          "title": "HRD Corp approves RM2.1b for worker training from this year’s levy collection, says deputy minister",
+          "url": "https://newswav.com/article/hrd-corp-approves-rm2-1b-for-worker-training-from-this-year-s-levy-collecti-A2611_GELWtH",
+          "date": "23 November 2026"
+        },
+        {
+          "name": "The Star",
+          "title": "RM2.1bil in HRD Corp levies approved for worker training programmes",
+          "url": "https://www.thestar.com.my/news/nation/2026/11/23/rm21bil-in-hrd-corp-levies-approved-for-worker-training-programmes",
+          "date": "23 November 2026"
+        },
+        {
+          "name": "Bernama",
+          "title": "HRD Corp To Use RM3 Bln Levy Fund For 3 Mln Training Opportunities",
+          "url": "https://bernama.com/en/news.php?id=2618168",
+          "date": "10 October 2026"
+        }
+      ],
+      "seoTitle": "Malaysia: HRD Corp Training Scheme Review and 2027 Plans",
+      "seoDescription": "HRD Corp is reviewing its training schemes in Malaysia. What the proposal says, how RM2.1 billion in levies was approved and what L&D teams can prepare.",
+      "audience": [
+        "L&D Manager",
+        "HR Director",
+        "Training Lead"
+      ],
+      "tags": [
+        "HRD Corp",
+        "Training levy",
+        "Training plan",
+        "Budget 2027",
+        "Certification"
+      ],
+      "publishAt": "2026-12-31T20:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/malaysia-hrd-corp-training-scheme-review-rm2-1-billion-levy-2026.jpg"
+    },
+    {
+      "slug": "vietnam-retirement-age-2027-men-61-years-9-months-women-57-years-4-months",
+      "title": "Vietnam: Retirement Age Rises on 1 January 2027 to 61 Years 9 Months for Men and 57 Years 4 Months for Women",
+      "category": "Hiring & Retention",
+      "countries": [
+        "Vietnam"
+      ],
+      "articleType": "explainer",
+      "dek": "Vietnam’s normal retirement age goes up by three months for men and four months for women in 2027. Because the age moves as people approach it, almost nobody in normal working conditions reaches it early in the year, which changes when HR has to plan successors.",
+      "summaryHtml": "<ul><li>In 2027 the retirement age in normal working conditions is 61 years and 9 months for men and 57 years and 4 months for women. In 2026 it was 61 years and 6 months, and 57 years.</li><li>The steps come from Article 169 of the 2019 Labour Code and Article 4 of Decree No. 135/2020/ND-CP.</li><li>Men reach the final age of 62 in 2028. Women reach 60 in 2035.</li><li>Some groups may retire up to five years earlier, for example after 15 years in listed heavy or hazardous work. For them the lowest age in 2027 is 56 years and 9 months for men and 52 years and 4 months for women.</li></ul>",
+      "analysisHtml": "<h3>A quiet period, then a steady flow</h3><p>The government’s table links each month of birth to a pension date. Men born in June 1965 and women born in December 1969 retire under the 2026 ages, with a pension from January 2027. The next group of men, born in July 1965, receives a pension from May 2027. The next group of women, born in January 1970, follows in June 2027.</p><p>So in normal working conditions there are no new pension starts for men from February to April, or for women from February to May. After that, one month of birth follows another until the end of the year. A company that spreads its retirement forecast evenly over twelve months will expect departures that do not come in spring and may be short of people in the second half.</p><h3>Which employees are affected in 2027</h3><p>The 2027 ages apply to men born from July 1965 to March 1966 and to women born from January to August 1970. Their pensions start between May 2027 and January 2028 for men, and between June 2027 and January 2028 for women. A woman born in September 1970 already falls under the 2028 age of 57 years and 8 months, so her date is June 2028. One month of difference in the date of birth can move retirement by five months.</p><p>A pension also depends on the period of social insurance contributions. A person can reach retirement age without qualifying for a pension, and that conversation is easier a year before than a week before.</p><h3>The end of the contract is not automatic</h3><p>Reaching the age does not by itself close the employment. In the English translation of the 2019 Labour Code, retirement age is a ground on which either side may end the contract, unless they have agreed otherwise. The employee needs no notice. The employer does: 45 days for an indefinite-term contract and 30 days for a fixed term of 12 to 36 months.</p><p>The Code also makes it simple to continue. Under Article 149 the two sides may agree on several fixed-term contracts in a row, which is an exception to the usual limit. Article 148 allows them to agree on shorter days or part-time work. Heavy, hazardous or dangerous jobs are not open to older workers unless safe conditions are guaranteed.</p><h3>What to keep in mind</h3><p>The gap between men and women is still 4 years and 5 months in 2027, and it closes slowly to two years by 2035. Succession plans based on age alone will therefore look different for teams with many women, such as administration or assembly. We read the Labour Code in its original 2019 version. Law No. 52/2026/QH16, which amends the Code from 1 March 2027, does not list the articles named here among those it rewrites, but it also replaces some terms. Check the current text before you use a clause in a letter.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>Ask for a list of employees with month and year of birth for men born in 1965 and 1966 and women born in 1969 to 1971. Add the pension date from the government table.</li><li>Compare the list with key posts and choose for each person: retire, continue part-time or continue on a fixed term.</li></ol><h3>For HR Business Partners</h3><ol><li>Speak with each employee six to twelve months before the date. Ask what they would like to do before you present a plan.</li><li>Ask them to check their social insurance contribution period early.</li></ol><h3>For Payroll and contract administrators</h3><ol><li>Replace a fixed retirement age in templates and HR systems with a table by year and sex.</li><li>Put the notice date in the calendar as well as the retirement date.</li></ol>",
+      "faqHtml": "<h3>What is the retirement age in Vietnam in 2027?</h3><p>It is 61 years and 9 months for men and 57 years and 4 months for women in normal working conditions.</p><h3>When will the retirement age stop rising?</h3><p>For men it stops at 62 in 2028. For women it stops at 60 in 2035.</p><h3>Can a company employ someone after retirement age in Vietnam?</h3><p>Yes. The 2019 Labour Code allows several fixed-term contracts with an older worker and shorter hours by agreement, with limits for heavy and hazardous work.</p>",
+      "dataFigure": "61y 9m",
+      "dataLabel": "Retirement age for men in Vietnam in 2027 (women: 57y 4m)",
+      "dataSource": "Government News, Vietnam, 31 December 2026",
+      "sources": [
+        {
+          "name": "Government News, Vietnam (Policy portal)",
+          "title": "Look up retirement age and retirement date (in Vietnamese)",
+          "url": "https://xaydungchinhsach.chinhphu.vn/tra-cuu-tuoi-nghi-huu-thoi-diem-nghi-huu-cua-nguoi-lao-dong-theo-nam-sinh-119241029170451525.htm",
+          "date": "31 December 2026"
+        },
+        {
+          "name": "LuatVietnam (legal database)",
+          "title": "Labor Code, Law No. 45/2019/QH14 (English translation)",
+          "url": "https://english.luatvietnam.vn/labor-code-no-45-2019-qh14-dated-november-20-2019-of-the-national-assembly-179015-doc1.html",
+          "date": "20 November 2019"
+        },
+        {
+          "name": "LuatVietnam (legal database)",
+          "title": "Law No. 52/2026/QH16 amending the Labour Code and four other laws (in Vietnamese)",
+          "url": "https://luatvietnam.vn/lao-dong/luat-so-52-2026-qh16-sua-doi-bo-luat-lao-dong-luat-luu-tru-luat-binh-dang-gioi-luat-chu-thap-do-luat-viec-lam-459088-d1.html",
+          "date": "4 December 2026"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Who may retire before the normal age? (in Vietnamese)",
+          "url": "https://vnexpress.net/ai-duoc-nghi-huu-truoc-tuoi-5152813.html",
+          "date": "6 December 2026"
+        }
+      ],
+      "seoTitle": "Vietnam Retirement Age 2027: 61y9m Men, 57y4m Women",
+      "seoDescription": "Vietnam’s retirement age rises on 1 January 2027. See which birth months are affected, when pensions start and what HR should prepare.",
+      "audience": [
+        "HR Director",
+        "HR Business Partner",
+        "Payroll Lead"
+      ],
+      "tags": [
+        "Retirement age",
+        "Decree 135",
+        "Labour Code",
+        "Older workers",
+        "Succession planning"
+      ],
+      "publishAt": "2026-12-31T19:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-retirement-age-2027-men-61-years-9-months-women-57-years-4-months.jpg"
+    },
+    {
+      "slug": "vietnam-circular-58-employee-health-records-first-aid-15-january-2027",
+      "title": "Vietnam: Circular 58 Changes Employee Health Records, First Aid and Annual Reporting From 15 January 2027",
+      "category": "Labour Law",
+      "countries": [
+        "Vietnam"
+      ],
+      "articleType": "explainer",
+      "dek": "Circular No. 58/2026/TT-BYT of the Ministry of Health replaces the ten-year-old rules on occupational hygiene and employee health on 15 January 2027. Employers get a duty to hand over health records when people leave, minimum numbers of first-aiders and one annual report to the provincial health authority.",
+      "summaryHtml": "<ul><li>The Ministry of Health issued Circular No. 58/2026/TT-BYT on 30 November 2026. It takes effect on 15 January 2027 and replaces Circular No. 19/2016/TT-BYT.</li><li>Employers keep a health record for each worker during the whole employment and provide it when the worker resigns, retires or moves to another employer.</li><li>Workplaces outside a list of higher-risk industries need at least one first-aider per workshop or department when they have fewer than 200 workers, and one more for every additional 150.</li><li>A place where 300 or more people work together on one site needs a first-aid area.</li><li>An annual report goes to the provincial health authority before 15 January of the following year.</li></ul>",
+      "analysisHtml": "<h3>Leaving staff take their health record with them</h3><p>Under Article 7 the record contains the health certificate and periodic check results, the pre-placement check where the law requires one, occupational disease papers where they apply, and hospital discharge or sick-leave certificates. LuatVietnam’s comparison with the 2016 circular lists the duty to provide the record at departure as new.</p><p>The article refers to other regulations for the details and gives no number of days. It also does not say whether the employer may keep a copy. Health data is sensitive, so HR teams have reason to settle both points in their own procedure and to ask their adviser about data protection rules.</p><h3>First-aid numbers depend on the industry and the shift plan</h3><p>Article 8 has two scales. Seafood processing, mining, textiles, garments, leather and footwear, chemicals, rubber and plastics, metals, shipbuilding, building materials, scrap recycling and similar fields are on the stricter one: at least one first-aider per workshop or department below 100 workers, and one more for each additional 100. All other businesses use the scale of 200 and 150.</p><p>A further paragraph is easy to miss. If departments work in separate areas or in shifts, each department or shift needs at least one first-aider. An office of 90 people on one floor may need one person. A service centre of the same size with three shifts needs at least three, before holidays and sick leave are counted.</p><p>First-aiders are either the company’s health staff or trained volunteers who are fit and can reach the place of an accident quickly. Their first course lasts 16 hours, followed by 8 hours a year. For other workers it is 4 hours and then 2 hours a year, unless they already hold proof of occupational safety training.</p><h3>One report in place of two</h3><p>According to LuatVietnam, the 2016 circular asked for a half-year report before 5 July and an annual report before 10 January, sent to the district health centre in many cases. The new circular has one yearly report, on Form 01 of Appendix VII, sent to the health authority under the provincial People’s Committee.</p><p>The change of year creates a question. The old rules still apply until 14 January 2027, so the old annual date falls just before the change. The circular has no separate rule for the report on 2026. The advisory firm Alitium expects the first report under the new form on 15 January 2028 but marks the date as still to be confirmed.</p><h3>What stays the same</h3><p>Files opened under the 2016 circular remain valid and do not have to be written again. From 15 January 2027 new information is added in line with Appendix II. The circular itself does not state fines. These are set in other instruments that we did not review.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>Name one owner for the change. Health records often sit with HR, first aid with safety and the report with administration.</li><li>Add employee health and hygiene to the 2027 occupational safety plan. Article 17 asks for this every year.</li></ol><h3>For HR Managers</h3><ol><li>Add a line to the exit checklist: health record provided, date, signature of the employee.</li><li>Check a sample of ten files against the list in Article 7 and note which papers are missing.</li><li>Ask the provincial health department how it wants to receive the report on 2026.</li></ol><h3>For safety officers and site managers</h3><ol><li>Count first-aiders per department and per shift, not per company, and plan a deputy for each.</li><li>Compare first-aid bags with Appendix III: at least one bag of type A for up to 25 workers, type B for 26 to 50 and type C for 51 to 150.</li><li>Post the names and telephone numbers of first-aiders next to the bags.</li></ol>",
+      "faqHtml": "<h3>When does Circular 58/2026/TT-BYT take effect?</h3><p>On 15 January 2027. Circular 19/2016/TT-BYT ends on the same day.</p><h3>Do employers have to give employees their health records when they leave?</h3><p>Yes. Article 7 says the employer provides the health record when the worker resigns, retires or transfers to another employer. It does not give a number of days.</p><h3>How many first-aiders does an office need?</h3><p>For fields outside the higher-risk list, at least one per workshop or department below 200 workers, plus one for each additional 150. Separate areas and shifts each need at least one.</p>",
+      "dataFigure": "15 Jan 2027",
+      "dataLabel": "Start of new employee health rules in Vietnam",
+      "dataSource": "Ministry of Health, Circular 58/2026/TT-BYT, 30 November 2026",
+      "sources": [
+        {
+          "name": "LuatVietnam (legal database)",
+          "title": "Circular No. 58/2026/TT-BYT: guidance on occupational hygiene and employee health (full text in Vietnamese)",
+          "url": "https://luatvietnam.vn/lao-dong/thong-tu-58-2026-tt-byt-huong-dan-quan-ly-ve-sinh-lao-dong-va-suc-khoe-nguoi-lao-dong-458539-d1.html",
+          "date": "30 November 2026"
+        },
+        {
+          "name": "LuatVietnam",
+          "title": "Three new points in Circular 58/2026/TT-BYT on employee health (in Vietnamese)",
+          "url": "https://luatvietnam.vn/lao-dong-tien-luong/diem-moi-thong-tu-58-2026-tt-byt-ve-quan-ly-suc-khoe-nguoi-lao-dong-562-116627-article.html",
+          "date": "3 December 2026"
+        },
+        {
+          "name": "Lao Dong",
+          "title": "Businesses must provide health records to employees when they quit",
+          "url": "https://news.laodong.vn/suc-khoe/doanh-nghiep-phai-cung-cap-ho-so-suc-khoe-cho-nguoi-lao-dong-khi-thoi-viec-1810657.ldo",
+          "date": "3 December 2026"
+        },
+        {
+          "name": "Alitium",
+          "title": "Vietnam Payroll & HR Compliance Update December 2026",
+          "url": "https://www.alitium.com/vietnam-payroll-hr-compliance-update-december-2026",
+          "date": "28 December 2026"
+        }
+      ],
+      "seoTitle": "Vietnam Circular 58: Employee Health Records From 2027",
+      "seoDescription": "Vietnam’s Circular 58/2026/TT-BYT applies from 15 January 2027. What employers must know about health records, first-aiders and the annual report.",
+      "audience": [
+        "HR Director",
+        "HR Manager",
+        "Safety Officer"
+      ],
+      "tags": [
+        "Circular 58",
+        "Occupational health",
+        "First aid",
+        "Health records",
+        "Ministry of Health",
+        "Deadline"
+      ],
+      "publishAt": "2026-12-31T18:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/vietnam-circular-58-employee-health-records-first-aid-15-january-2027.jpg"
+    },
+    {
+      "slug": "indonesia-west-java-minimum-wage-2027-bekasi-rp6-48-million",
+      "title": "Indonesia: West Java City and Regency Minimum Wages Start on 1 January 2027, With Bekasi City at Rp6,480,058",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Indonesia"
+      ],
+      "articleType": "analysis",
+      "dek": "West Java’s governor has set 2027 minimum wages for 25 cities and regencies, payable from 1 January 2027. Three industrial areas are now above Jakarta, and increases range from 5.82% to 31.69%, so one province-wide adjustment does not fit every site.",
+      "summaryHtml": "<ul><li>Governor’s Decree No. 561/Kep.740-Kesra/2026 was signed on 24 November 2026. The new amounts are payable from 1 January 2027.</li><li>Bekasi City has the highest amount, Rp6,480,058 a month, followed by Bekasi Regency at Rp6,427,656 and Karawang Regency at Rp6,296,284.</li><li>Garut and Pangandaran regencies have the lowest amount in the decree, Rp3,096,369.</li><li>Ciamis Regency and Banjar City have no amount of their own. The provincial minimum wage, reported as Rp3,000,000, applies there.</li><li>CNBC Indonesia calculates an average increase of 10.95% across the areas listed.</li></ul>",
+      "analysisHtml": "<h3>The factory belt is now more expensive than Jakarta</h3><p>Jakarta’s provincial minimum wage for 2027 is Rp6,136,941. Bekasi City, Bekasi Regency and Karawang are all higher. The gap between Jakarta and Bekasi City is Rp343,117 a month. For a company with an office in Jakarta and a plant in Bekasi, the common assumption that the capital sets the top of the pay scale no longer holds.</p><p>Industry.co.id lists 18 industrial areas in four provinces, and the same three West Java areas lead. Surabaya stands at Rp5,659,011 and Semarang City at Rp4,011,616. The difference between Bekasi City and Semarang City is more than Rp2.4 million a month for each entry-level worker.</p><h3>Small percentages in the industrial areas, large ones elsewhere</h3><p>The highest amounts did not rise the most. According to CNBC Indonesia, Karawang rose by 6.96%, Bekasi City by 8.01% and Bekasi Regency by 8.23%. The large increases are in areas with low wages: Pangandaran 31.69%, Kuningan 30.78%, Majalengka 25.39% and Garut 25.25%.</p><p>One likely reason is the floor set by the provincial minimum. A city or regency amount cannot be below it, so areas that were far under Rp3,000,000 had to move up in one step. Companies that moved sewing, footwear or packing work to these areas because of lower wages have the larger budget change this year, although the amounts are still only about half of Bekasi’s.</p><h3>The decree covers workers in their first year</h3><p>The third clause says the minimum applies only to workers with less than one year of service. For those with more than one year, the fifth clause tells employers to set pay through a wage structure and scale. The minimum wage is therefore a floor for new staff and not the pay level for everybody.</p><p>This is where many companies meet pressure. If a new operator starts on Rp6,480,058 and a colleague with three years earns Rp6,600,000, the reward for experience is Rp119,942. The decree does not say how large the difference should be. It only requires the structure. Clause four adds that a new worker with qualifications required for the post may be paid more than the minimum.</p><h3>What the decree leaves open</h3><p>The decree says a company that cannot yet pay the minimum may apply to the governor for an exemption, but it gives no criteria, form or deadline. It also does not mention micro and small businesses. Industry.co.id reports that they are exempt under national rules, so smaller firms should check their status. Finally, detikJabar reported in November that sectoral minimum wages would be discussed after this decree. We found no sectoral amounts in the sources we read, and a sector in your area may have its own, higher figure.</p>",
+      "actionHtml": "<h3>For Payroll Leads</h3><ol><li>List every work site in West Java by city or regency. Bekasi City and Bekasi Regency have different amounts, and so do Bogor, Bandung, Sukabumi, Cirebon and Tasikmalaya.</li><li>Compare the January base pay of all workers with less than one year of service with the amount for their site.</li><li>Read the decree’s own table before you change the payroll master. News lists show a difference of one rupiah for Kuningan: the decree says Rp3,098,745.</li></ol><h3>For C&B Managers</h3><ol><li>Draw the pay of first-year and longer-serving workers on one page for each site and mark where the difference has become very small.</li><li>Check that the written wage structure and scale matches what is paid in January. The decree also forbids employers who already pay above the minimum to reduce wages.</li></ol><h3>For HR Directors and CFOs</h3><ol><li>Recalculate overtime and social security costs from the new base, not only the basic wage.</li><li>Ask the provincial or local manpower office whether a sectoral minimum wage applies to your business line.</li></ol>",
+      "faqHtml": "<h3>What is the 2027 minimum wage in Bekasi?</h3><p>It is Rp6,480,058 a month in Bekasi City and Rp6,427,656 in Bekasi Regency, payable from 1 January 2027.</p><h3>Does the minimum wage apply to workers with more than one year of service?</h3><p>The decree limits the minimum to workers with less than one year of service. Pay for those with longer service follows the company’s wage structure and scale.</p><h3>What applies in Ciamis and Banjar?</h3><p>They did not set their own amount for 2027. The decree refers to the West Java provincial minimum wage, which news reports give as Rp3,000,000.</p>",
+      "dataFigure": "Rp6,480,058",
+      "dataLabel": "Monthly minimum wage in Bekasi City, 2027",
+      "dataSource": "Governor of West Java, 24 November 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Surabaya",
+            "value": 5.659011,
+            "display": "Rp5.66m"
+          },
+          {
+            "label": "Jakarta",
+            "value": 6.136941,
+            "display": "Rp6.14m"
+          },
+          {
+            "label": "Bekasi City",
+            "value": 6.480058,
+            "display": "Rp6.48m"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Governor of West Java",
+          "title": "Decree No. 561/Kep.740-Kesra/2026 on City and Regency Minimum Wages for 2027 (in Indonesian; copy published by a union in Bekasi)",
+          "url": "http://spsibekasi.org/wp-content/uploads/2026/11/SK-UMK-JAWA-BARAT-2027.pdf",
+          "date": "24 November 2026"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "West Java approves 2027 minimum wages, with some up 30% (in Indonesian)",
+          "url": "https://www.cnbcindonesia.com/news/20261125120204-4-788276/tok-kdm-sahkan-umk-2027-di-seluruh-jawa-barat-ada-yang-naik-30",
+          "date": "25 November 2026"
+        },
+        {
+          "name": "detikJabar",
+          "title": "Dedi Mulyadi sets 2027 minimum wages in West Java, Bekasi City highest (in Indonesian)",
+          "url": "https://www.detik.com/jabar/bisnis/d-8767767/dedi-mulyadi-tetapkan-umk-2027-di-jabar-kota-bekasi-tertinggi-rp6-4-juta",
+          "date": "24 November 2026"
+        },
+        {
+          "name": "Industry.co.id",
+          "title": "2027 minimum wages in 18 industrial areas: Bekasi highest, Batang lowest (in Indonesian)",
+          "url": "https://www.industry.co.id/read/160948/umk-2027-di-18-daerah-industri-bekasi-tertinggi-batang-terendah",
+          "date": "19 December 2026"
+        }
+      ],
+      "seoTitle": "Indonesia: West Java Minimum Wage 2027 by City",
+      "seoDescription": "West Java’s 2027 minimum wages apply from 1 January 2027. Bekasi City is highest at Rp6,480,058. Who is covered and what payroll teams should check.",
+      "audience": [
+        "Payroll Lead",
+        "C&B Manager",
+        "HR Director"
+      ],
+      "tags": [
+        "Minimum wage",
+        "UMK 2027",
+        "West Java",
+        "Bekasi",
+        "Wage structure",
+        "Deadline"
+      ],
+      "publishAt": "2026-12-31T17:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/indonesia-west-java-minimum-wage-2027-bekasi-rp6-48-million.jpg"
+    },
+    {
+      "slug": "thailand-work-permit-renewal-2-37-million-workers-february-2029",
+      "title": "Thailand: Cabinet Approves Work Permit Renewal to February 2029 for 2.37 Million Workers From Three Countries",
+      "category": "Labour Law",
+      "countries": [
+        "Thailand"
+      ],
+      "articleType": "analysis",
+      "dek": "On 29 December 2026 the Thai Cabinet approved a renewal route for more than 2.37 million workers from Myanmar, Laos and Vietnam whose permission ends on 13 February or 31 March 2027. Renewal is not automatic, and applications can start only after two ministries issue their announcements.",
+      "summaryHtml": "<ul><li>The Cabinet decision covers workers from Myanmar, Laos and Vietnam who already have permission to stay and work. The government stressed that it is not a new intake.</li><li>One group has permission until 13 February 2027 and the other until 31 March 2027. After renewal, both may stay and work until 13 February 2029.</li><li>The cost is THB1,900 per worker: THB100 for the application and THB1,800 for the permit.</li><li>Workers need a health check, and either health cover or registration as an insured person with social security, under the conditions set.</li><li>The Department of Employment says the process can begin only when announcements by the Ministry of Interior and the Ministry of Labour take effect.</li></ul>",
+      "analysisHtml": "<h3>The first deadline is six weeks away, and the application window is not open</h3><p>The permission of the first group ends on 13 February 2027, 44 days after the end of 2026. The application has to be filed before the current permit expires, through the electronic system or at places named by the Department of Employment. Yet the department gave no opening date in its statement of 30 December. It asked employers to prepare documents in advance.</p><p>For HR teams this is the main point. The period between the opening of the system and 13 February may be short, and many employers are likely to apply at the same moment. A company that waits for the announcement before it collects passports and health certificates gives away the only time it can control.</p><h3>Who is covered and who is not</h3><p>The decision is tied to two earlier Cabinet resolutions, of 8 July and 2 December 2025. It applies to people already registered under them, so nationality alone does not decide. A worker from Myanmar who entered under a different scheme may have a different expiry date and a different procedure.</p><p>Workers from Cambodia are not included, as The Thaiger also points out. Their number has fallen sharply: Department of Employment figures reported by The Nation show 254,079 registered Cambodian workers in November 2026, against 396,930 a year earlier, a fall of 36%. The Nation notes that the 2025 figure left out some electronic permit records, so the comparison is not exact.</p><h3>Why the decision matters for labour supply</h3><p>Thailand had 4,198,249 registered foreign workers in November 2026, and 3,282,685 of them, or 78%, came from Myanmar. By our calculation, the 2.37 million people in this decision equal more than half of the total, although the two figures are not counted on the same basis.</p><p>The new end date is about two years after the present ones. That gives factories, building firms and food processors a longer planning period than a one-year extension would. It also places many permits on one common expiry date, 13 February 2029, so the same rush may return then.</p><h3>What the announcement does not say</h3><p>The department’s statement does not say what happens to a worker whose application is filed on time but not decided by the expiry date. It does not name the documents that employers must upload, and it does not explain the exact conditions for choosing between health cover and social security. These points may appear in the ministerial announcements. The text of the Cabinet resolution was not available to us at the time of writing, so this article relies on the department’s own statement and on press reports that agree with it.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>Ask for a list of all foreign workers with nationality, permit type, the resolution they are registered under and the expiry date. Separate 13 February from 31 March.</li><li>Set aside THB1,900 per worker for the official fee, plus the cost of health checks and cover. For 100 workers the fee alone is THB190,000. Agree with your adviser who pays which part.</li></ol><h3>For HR Managers and permit officers</h3><ol><li>Check passports first. For workers whose passport or travel document has expired, the new document and visa steps have to be finished by 30 June 2027.</li><li>Check the department’s website, www.doe.go.th, every working day for the two announcements, and test your login to the electronic system. The department’s hotline is 1506, then 2.</li><li>Contact clinics about capacity for health checks, but confirm the accepted form and date range when the announcement is published.</li></ol><h3>For line managers</h3><ol><li>Tell workers in their own language that renewal is not automatic, who in the company is handling it and which papers they should bring.</li></ol>",
+      "faqHtml": "<h3>Can employers apply for the renewal now?</h3><p>Not according to the Department of Employment’s statement of 30 December 2026. The process starts after the Interior and Labour ministry announcements take effect.</p><h3>How much does the work permit renewal cost in Thailand?</h3><p>The official fee in this round is THB1,900 per worker: THB100 for the application and THB1,800 for the permit. Health checks and health cover are separate.</p><h3>Are Cambodian workers included?</h3><p>No. The decision names workers from Myanmar, Laos and Vietnam only.</p>",
+      "dataFigure": "2.37 million",
+      "dataLabel": "Workers covered by Thailand’s permit renewal decision",
+      "dataSource": "Department of Employment, 30 December 2026",
+      "sources": [
+        {
+          "name": "Department of Employment, Thailand",
+          "title": "Cabinet allows workers of three nationalities to continue working until 13 February 2029 (in Thai)",
+          "url": "https://www.doe.go.th/prd/main/news/param/site/1/cat/7/sub/0/pull/detail/view/detail/object_id/108411",
+          "date": "30 December 2026"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "Cabinet approves permit renewal for over 2.37 million workers from Myanmar, Laos and Vietnam (in Thai)",
+          "url": "https://www.infoquest.co.th/2026/700260",
+          "date": "29 December 2026"
+        },
+        {
+          "name": "Thai PBS",
+          "title": "Cabinet approves work permit renewal for foreign workers of three nationalities (in Thai)",
+          "url": "https://www.thaipbs.or.th/news/content/574951",
+          "date": "29 December 2026"
+        },
+        {
+          "name": "The Thaiger",
+          "title": "Thailand extends work permits for 2.37 million migrant workers to 2029",
+          "url": "https://thethaiger.com/news/business/thailand-work-permits-2-37-million-migrant-workers-2029",
+          "date": "29 December 2026"
+        },
+        {
+          "name": "The Nation (via Jiji Press)",
+          "title": "Myanmar nationals hold nearly 80% of Thai work permits as Cambodian numbers fall 36% year on year",
+          "url": "https://jen.jiji.com/partners/nation/20261226NATION-40075077/",
+          "date": "26 December 2026"
+        }
+      ],
+      "seoTitle": "Thailand Work Permit Renewal to 2029: 2.37 Million Workers",
+      "seoDescription": "Thailand’s Cabinet approved permit renewal to 13 February 2029 for workers from Myanmar, Laos and Vietnam. Fees, deadlines and what is still open.",
+      "audience": [
+        "HR Director",
+        "HR Manager",
+        "Plant Manager"
+      ],
+      "tags": [
+        "Work permits",
+        "Migrant workers",
+        "Department of Employment",
+        "Cabinet resolution",
+        "Deadline"
+      ],
+      "publishAt": "2026-12-31T16:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-work-permit-renewal-2-37-million-workers-february-2029.jpg"
+    },
     {
       "slug": "hansei-team-reflection-45-minute-year-end-meeting",
       "title": "Hansei for Office Teams: A 45-Minute Reflection Meeting to Close the Year and Change One Habit",

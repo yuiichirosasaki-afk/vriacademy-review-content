@@ -1,0 +1,80 @@
+{
+  "slug": "indonesia-west-java-minimum-wage-2027-bekasi-rp6-48-million",
+  "title": "Indonesia: West Java City and Regency Minimum Wages Start on 1 January 2027, With Bekasi City at Rp6,480,058",
+  "category": "Pay & Benefits",
+  "countries": [
+    "Indonesia"
+  ],
+  "articleType": "analysis",
+  "dek": "West Java’s governor has set 2027 minimum wages for 25 cities and regencies, payable from 1 January 2027. Three industrial areas are now above Jakarta, and increases range from 5.82% to 31.69%, so one province-wide adjustment does not fit every site.",
+  "summaryHtml": "<ul><li>Governor’s Decree No. 561/Kep.740-Kesra/2026 was signed on 24 November 2026. The new amounts are payable from 1 January 2027.</li><li>Bekasi City has the highest amount, Rp6,480,058 a month, followed by Bekasi Regency at Rp6,427,656 and Karawang Regency at Rp6,296,284.</li><li>Garut and Pangandaran regencies have the lowest amount in the decree, Rp3,096,369.</li><li>Ciamis Regency and Banjar City have no amount of their own. The provincial minimum wage, reported as Rp3,000,000, applies there.</li><li>CNBC Indonesia calculates an average increase of 10.95% across the areas listed.</li></ul>",
+  "analysisHtml": "<h3>The factory belt is now more expensive than Jakarta</h3><p>Jakarta’s provincial minimum wage for 2027 is Rp6,136,941. Bekasi City, Bekasi Regency and Karawang are all higher. The gap between Jakarta and Bekasi City is Rp343,117 a month. For a company with an office in Jakarta and a plant in Bekasi, the common assumption that the capital sets the top of the pay scale no longer holds.</p><p>Industry.co.id lists 18 industrial areas in four provinces, and the same three West Java areas lead. Surabaya stands at Rp5,659,011 and Semarang City at Rp4,011,616. The difference between Bekasi City and Semarang City is more than Rp2.4 million a month for each entry-level worker.</p><h3>Small percentages in the industrial areas, large ones elsewhere</h3><p>The highest amounts did not rise the most. According to CNBC Indonesia, Karawang rose by 6.96%, Bekasi City by 8.01% and Bekasi Regency by 8.23%. The large increases are in areas with low wages: Pangandaran 31.69%, Kuningan 30.78%, Majalengka 25.39% and Garut 25.25%.</p><p>One likely reason is the floor set by the provincial minimum. A city or regency amount cannot be below it, so areas that were far under Rp3,000,000 had to move up in one step. Companies that moved sewing, footwear or packing work to these areas because of lower wages have the larger budget change this year, although the amounts are still only about half of Bekasi’s.</p><h3>The decree covers workers in their first year</h3><p>The third clause says the minimum applies only to workers with less than one year of service. For those with more than one year, the fifth clause tells employers to set pay through a wage structure and scale. The minimum wage is therefore a floor for new staff and not the pay level for everybody.</p><p>This is where many companies meet pressure. If a new operator starts on Rp6,480,058 and a colleague with three years earns Rp6,600,000, the reward for experience is Rp119,942. The decree does not say how large the difference should be. It only requires the structure. Clause four adds that a new worker with qualifications required for the post may be paid more than the minimum.</p><h3>What the decree leaves open</h3><p>The decree says a company that cannot yet pay the minimum may apply to the governor for an exemption, but it gives no criteria, form or deadline. It also does not mention micro and small businesses. Industry.co.id reports that they are exempt under national rules, so smaller firms should check their status. Finally, detikJabar reported in November that sectoral minimum wages would be discussed after this decree. We found no sectoral amounts in the sources we read, and a sector in your area may have its own, higher figure.</p>",
+  "actionHtml": "<h3>For Payroll Leads</h3><ol><li>List every work site in West Java by city or regency. Bekasi City and Bekasi Regency have different amounts, and so do Bogor, Bandung, Sukabumi, Cirebon and Tasikmalaya.</li><li>Compare the January base pay of all workers with less than one year of service with the amount for their site.</li><li>Read the decree’s own table before you change the payroll master. News lists show a difference of one rupiah for Kuningan: the decree says Rp3,098,745.</li></ol><h3>For C&B Managers</h3><ol><li>Draw the pay of first-year and longer-serving workers on one page for each site and mark where the difference has become very small.</li><li>Check that the written wage structure and scale matches what is paid in January. The decree also forbids employers who already pay above the minimum to reduce wages.</li></ol><h3>For HR Directors and CFOs</h3><ol><li>Recalculate overtime and social security costs from the new base, not only the basic wage.</li><li>Ask the provincial or local manpower office whether a sectoral minimum wage applies to your business line.</li></ol>",
+  "faqHtml": "<h3>What is the 2027 minimum wage in Bekasi?</h3><p>It is Rp6,480,058 a month in Bekasi City and Rp6,427,656 in Bekasi Regency, payable from 1 January 2027.</p><h3>Does the minimum wage apply to workers with more than one year of service?</h3><p>The decree limits the minimum to workers with less than one year of service. Pay for those with longer service follows the company’s wage structure and scale.</p><h3>What applies in Ciamis and Banjar?</h3><p>They did not set their own amount for 2027. The decree refers to the West Java provincial minimum wage, which news reports give as Rp3,000,000.</p>",
+  "dataFigure": "Rp6,480,058",
+  "dataLabel": "Monthly minimum wage in Bekasi City, 2027",
+  "dataSource": "Governor of West Java, 24 November 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Surabaya",
+        "value": 5.659011,
+        "display": "Rp5.66m"
+      },
+      {
+        "label": "Jakarta",
+        "value": 6.136941,
+        "display": "Rp6.14m"
+      },
+      {
+        "label": "Bekasi City",
+        "value": 6.480058,
+        "display": "Rp6.48m"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Governor of West Java",
+      "title": "Decree No. 561/Kep.740-Kesra/2026 on City and Regency Minimum Wages for 2027 (in Indonesian; copy published by a union in Bekasi)",
+      "url": "http://spsibekasi.org/wp-content/uploads/2026/11/SK-UMK-JAWA-BARAT-2027.pdf",
+      "date": "24 November 2026"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "West Java approves 2027 minimum wages, with some up 30% (in Indonesian)",
+      "url": "https://www.cnbcindonesia.com/news/20261125120204-4-788276/tok-kdm-sahkan-umk-2027-di-seluruh-jawa-barat-ada-yang-naik-30",
+      "date": "25 November 2026"
+    },
+    {
+      "name": "detikJabar",
+      "title": "Dedi Mulyadi sets 2027 minimum wages in West Java, Bekasi City highest (in Indonesian)",
+      "url": "https://www.detik.com/jabar/bisnis/d-8767767/dedi-mulyadi-tetapkan-umk-2027-di-jabar-kota-bekasi-tertinggi-rp6-4-juta",
+      "date": "24 November 2026"
+    },
+    {
+      "name": "Industry.co.id",
+      "title": "2027 minimum wages in 18 industrial areas: Bekasi highest, Batang lowest (in Indonesian)",
+      "url": "https://www.industry.co.id/read/160948/umk-2027-di-18-daerah-industri-bekasi-tertinggi-batang-terendah",
+      "date": "19 December 2026"
+    }
+  ],
+  "seoTitle": "Indonesia: West Java Minimum Wage 2027 by City",
+  "seoDescription": "West Java’s 2027 minimum wages apply from 1 January 2027. Bekasi City is highest at Rp6,480,058. Who is covered and what payroll teams should check.",
+  "audience": [
+    "Payroll Lead",
+    "C&B Manager",
+    "HR Director"
+  ],
+  "tags": [
+    "Minimum wage",
+    "UMK 2027",
+    "West Java",
+    "Bekasi",
+    "Wage structure",
+    "Deadline"
+  ],
+  "publishAt": "2026-12-31T17:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/indonesia-west-java-minimum-wage-2027-bekasi-rp6-48-million.jpg"
+}
