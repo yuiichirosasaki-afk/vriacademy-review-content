@@ -1,0 +1,74 @@
+{
+  "slug": "malaysia-rm2500-graduate-starting-salary-guideline-june-2027",
+  "title": "Malaysia Plans RM2,500 Starting Salary Guidelines for June 2027: What Is Advice and What May Become Law",
+  "category": "Pay & Benefits",
+  "countries": [
+    "Malaysia"
+  ],
+  "articleType": "explainer",
+  "dek": "Malaysia’s Ministry of Human Resources plans to publish starting salary guidelines of RM2,500 a month for graduates in June 2027, at the same time as a planned RM2,000 minimum wage. The first is guidance and the second is a legal floor, so employers need two separate plans.",
+  "summaryHtml": "<ul><li>Human Resources Minister R. Ramanan outlined the framework on 16 October 2026, after the Budget 2027 announcement.</li><li>Graduates in levels 1 to 3 of the Malaysia Standard Classification of Occupations (MASCO) come first. A skills-based structure is to extend to level 8.</li><li>Rates are to be updated with data from the Department of Statistics Malaysia and shown on the e-MASCO portal.</li><li>The ministry plans to amend the National Wages Consultative Council Act 2011 (Act 732) so that minimum salaries for graduates can be made compulsory.</li><li>The Malaysian Employers Federation opposes another compulsory wage level and warns about wage compression.</li></ul>",
+  "analysisHtml": "<h3>Two numbers that are easy to mix up</h3><p>Both figures are planned for June 2027 and both are described in news headlines as a minimum. They work differently. The minimum wage is set by an order under the law, and the plan is to raise it from RM1,700 to RM2,000. The RM2,500 figure would begin as a guideline, a reference for what a starting salary could be.</p><p>The minister has said that the present law does not allow minimum wages to differ by educational qualification. This is the reason for starting with guidance. A company that pays a graduate RM2,300 after June 2027 would be below the guideline but above the planned legal floor, as long as the amendment has not been made.</p><h3>The reports disagree on when it could become compulsory</h3><p>The Star and Human Resources Online describe a guideline first and a law later, without a date. People Matters reports that the ministry is aiming for the legal changes before June 2027, which would make the requirement mandatory much sooner. We found no published bill and no later statement that settles the difference. Until there is one, a budget should show both cases.</p><p>Another open point is the exemption. Micro, small and medium enterprises with annual sales below RM50 million are to be exempt from the RM2,000 minimum wage for a time. The sources do not say whether the same line would apply to a compulsory RM2,500.</p><h3>The pressure is on the people hired two years ago</h3><p>If new graduates start at RM2,500, the first problem is often not the new graduate. It is the colleague who joined in 2025 at RM2,300 and now earns RM2,550. The difference for two years of experience would be RM50. This is what the employers’ federation means by wage compression.</p><p>The same happens from below. A rise in the minimum wage lifts operators and clerks towards the pay of junior supervisors. Companies that correct only the entry level are likely to move the complaint one step up, and may lose the people who have just become productive.</p><h3>Jobs matter more than certificates</h3><p>The framework is linked to occupational classes, not only to degrees. So the title and content of a job will matter. A graduate working in a clerical post may not be in the same group as a graduate in a professional post, and the sources do not explain how such cases would be treated. The SME Association of Malaysia has also said that qualifications alone should not decide pay. Employers with unclear job titles have work to do before the guideline is published, whatever its legal force.</p>",
+  "actionHtml": "<h3>For C&B Managers</h3><ol><li>List all jobs filled by people with a degree, diploma or skills certificate, with the current starting pay and the MASCO group that seems to fit.</li><li>Draw the pay of staff with zero to four years of service on one page. Mark every place where a starting salary of RM2,500 would pass an experienced colleague.</li></ol><h3>For HR Directors and CFOs</h3><ol><li>Prepare two cost cases for June 2027: the RM2,000 minimum wage only, and the minimum wage plus RM2,500 for graduate posts.</li><li>Include the effect on overtime and statutory contributions, which are calculated from wages.</li></ol><h3>For Talent Leads</h3><ol><li>Check offers for graduate intakes that start around June 2027. Avoid promising a later adjustment in writing before finance has agreed.</li><li>Prepare a short answer for candidates who believe that RM2,500 is already the law.</li></ol>",
+  "faqHtml": "<h3>Is RM2,500 the minimum wage for graduates in Malaysia?</h3><p>No. It is a planned guideline for June 2027. The government intends to change the law so that it can be made compulsory, but we found no published bill.</p><h3>What is the minimum wage in Malaysia now?</h3><p>It is RM1,700 a month. The government plans RM2,000 from June 2027, with an exemption for smaller companies with annual sales below RM50 million.</p><h3>Which jobs would the guideline cover?</h3><p>It is to start with graduates in MASCO levels 1 to 3. A skills-based structure would later extend to level 8.</p>",
+  "dataFigure": "RM2,500",
+  "dataLabel": "Planned monthly starting salary guideline for graduates, June 2027",
+  "dataSource": "Ministry of Human Resources, Malaysia, October 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Wage now",
+        "value": 1700,
+        "display": "RM1,700"
+      },
+      {
+        "label": "Planned wage",
+        "value": 2000,
+        "display": "RM2,000"
+      },
+      {
+        "label": "Guideline",
+        "value": 2500,
+        "display": "RM2,500"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Bosses: RM2,500 pay should be a guide",
+      "url": "https://www.thestar.com.my/news/nation/2026/10/17/bosses-rm2500-pay-should-be-a-guide",
+      "date": "17 October 2026"
+    },
+    {
+      "name": "Human Resources Online",
+      "title": "Malaysia targets RM2,500 basic salary framework for graduates and semi-professional workers from June 2027",
+      "url": "https://www.humanresourcesonline.net/malaysia-targets-rm2-500-basic-salary-framework-for-graduates-and-semi-professional-workers-from-june-2027",
+      "date": "21 October 2026"
+    },
+    {
+      "name": "People Matters",
+      "title": "Malaysia targets RM2,500 minimum starting salary for graduates from June 2027",
+      "url": "https://sea.peoplemattersglobal.com/news/economy-policy/malaysia-targets-rm2500-minimum-starting-salary-for-graduates-from-june-2027-52887",
+      "date": "22 October 2026"
+    }
+  ],
+  "seoTitle": "Malaysia RM2,500 Graduate Starting Salary: 2027 Plan",
+  "seoDescription": "Malaysia plans RM2,500 starting salary guidelines for June 2027. How they differ from the RM2,000 minimum wage and what pay teams can prepare.",
+  "audience": [
+    "C&B Manager",
+    "HR Director",
+    "Talent Lead"
+  ],
+  "tags": [
+    "Starting salary",
+    "Graduates",
+    "MASCO",
+    "Act 732",
+    "Wage compression",
+    "Budget 2027"
+  ],
+  "publishAt": "2027-01-01T15:45:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/malaysia-rm2500-graduate-starting-salary-guideline-june-2027.jpg"
+}

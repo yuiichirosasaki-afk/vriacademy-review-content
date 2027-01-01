@@ -1,0 +1,67 @@
+{
+  "slug": "philippines-dole-halts-airasia-retrenchment-235-jobs-article-278",
+  "title": "Philippines: Labour Secretary Halts AirAsia Job Cuts Planned for 1 January 2027 and Bars a Strike",
+  "category": "Labour Law",
+  "countries": [
+    "Philippines"
+  ],
+  "articleType": "analysis",
+  "dek": "The Department of Labor and Employment took over the dispute between Philippines AirAsia and its pilots’ union on 29 December 2026. Job cuts planned for 1 January 2027 are suspended for staff who have not accepted the company’s offer, and a strike is barred. The order does not decide who is right.",
+  "summaryHtml": "<ul><li>Labour Secretary Francis Tolentino issued an Assumption of Jurisdiction Order on 29 December 2026, citing Article 278 of the Labor Code.</li><li>The airline’s termination report listed 235 of its 1,370 employees, including 96 pilots, for retrenchment from 1 January 2027.</li><li>The suspension covers pilots and other employees who have not accepted the retrenchment offer. Any strike or lockout is also barred.</li><li>Six conciliation meetings between 27 November and 28 December ended without agreement. In the strike vote, 92 of the 94 members who voted were in favour.</li><li>Both sides must attend a first conference with the Secretary on 7 January 2027.</li></ul>",
+  "analysisHtml": "<h3>One power, two effects</h3><p>An assumption order is often described as a way to stop strikes. This case shows that it can also stop an employer’s plan. The Labor Code allows the Secretary to step in when a dispute is likely to cause a strike or lockout in an industry that is indispensable to the national interest. The Secretary can then decide the dispute or send it to the National Labor Relations Commission for compulsory arbitration.</p><p>The law says that the order automatically stops an intended strike or lockout. The terms of this order go further in practice: management and union must keep the situation as it was, and DOLE wants crew and pilots restored to their earlier working relationship. For an employer, this means that a date written in a termination notice can lose its effect a few days before it arrives.</p><h3>The order does not say the job cuts are invalid</h3><p>DOLE stated that it is not judging the retrenchment itself or the union’s claims of unfair labour practice. Each side’s position remains open. The company attributes the cuts to high fuel prices and an unfavourable exchange rate, and says it respects the department’s authority. The union says the cuts include its officers and amount to union busting.</p><p>So three questions are now separate: whether the business reasons are sufficient, how the affected people were selected, and whether the selection had any link to union activity. A company can have a strong answer to the first and still need to answer the other two.</p><h3>Who is outside the suspension</h3><p>Reports say the order protects employees who have not accepted the retrenchment offer. Those who accepted appear to be outside it. We found no figure for how many accepted, and the coverage does not explain what happens to a person who accepted but has not left. This is a practical gap for the company’s payroll as much as for the workers.</p><p>It is also not clear how the pilots will return to work. Philstar reports that the company’s statement did not say whether the 96 would go back to flight duty.</p><h3>Will this apply to other sectors?</h3><p>Most employers will not meet the national-interest test that an airline meets. However, the normal rules on retrenchment apply much more widely. The Labor Code asks for written notice to the workers and the labour department at least one month before the date. For retrenchment to prevent losses, separation pay is one month’s pay or half a month’s pay for each year of service, whichever is higher. Those steps are the minimum. This dispute suggests that timing, selection and communication with a union can decide whether the plan can be carried out on the day.</p>",
+  "actionHtml": "<h3>For HR Directors</h3><ol><li>If a retrenchment plan is under discussion, write down the selection criteria before any names are listed, and keep the dated record.</li><li>Check whether union officers or members in an open representation process are on the list, and take legal advice before notices go out.</li><li>Prepare a second version of the plan in which the effective date moves by one or two months.</li></ol><h3>For Payroll Leads</h3><ol><li>Keep affected employees active in the payroll system until the termination date has actually passed and HR has confirmed it in writing.</li><li>Separate those who accepted an offer from those who did not. Final pay, benefits and tax may follow different dates.</li></ol><h3>For HR Business Partners</h3><ol><li>Give managers one short, neutral statement for staff questions. It should say what is known, what is not decided and when the next update is expected.</li><li>Watch for the result of the 7 January 2027 conference before drawing conclusions from this case.</li></ol>",
+  "faqHtml": "<h3>What is assumption of jurisdiction in the Philippines?</h3><p>It is the Labour Secretary’s power to take over a dispute in an industry indispensable to the national interest. The Secretary may decide it or send it to compulsory arbitration, and an intended strike or lockout is automatically stopped.</p><h3>Does the order cancel the AirAsia retrenchment?</h3><p>No. It suspends the planned terminations while the dispute is handled. DOLE says it has not judged whether the retrenchment is valid.</p><h3>How much notice does retrenchment need in the Philippines?</h3><p>The Labor Code requires written notice to the workers and to the labour department at least one month before the intended date. Contracts or collective agreements may ask for more.</p>",
+  "dataFigure": "235",
+  "dataLabel": "AirAsia jobs on the list for 1 January 2027; cuts halted for staff who did not accept",
+  "dataSource": "Company termination report, cited by Philstar, 29 Dec 2026",
+  "sources": [
+    {
+      "name": "Philstar.com",
+      "title": "DOLE halts AirAsia Philippines job cuts, bars pilots’ strike",
+      "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike",
+      "date": "29 December 2026"
+    },
+    {
+      "name": "PhilSTAR Life",
+      "title": "DOLE steps in on AirAsia labor dispute, assures workers they can keep jobs",
+      "url": "https://philstarlife.com/news-and-views/856079-dole-airasia-retrenchment-dispute",
+      "date": "29 December 2026"
+    },
+    {
+      "name": "People Matters",
+      "title": "Philippines suspends AirAsia worker terminations amid labour dispute involving 96 pilots",
+      "url": "https://sea.peoplemattersglobal.com/news/employee-relations/philippines-suspends-airasia-worker-terminations-amid-labour-dispute-involving-96-pilots-54199",
+      "date": "30 December 2026"
+    },
+    {
+      "name": "Labor Code of the Philippines (ChanRobles copy)",
+      "title": "Book Five, Article 263(g), the clause now numbered 278",
+      "url": "https://chanrobles.com/legal4labor5.htm",
+      "date": "Presidential Decree No. 442, as amended"
+    },
+    {
+      "name": "Labor Code of the Philippines (ChanRobles copy)",
+      "title": "Book Six, Article 283, closure of establishment and reduction of personnel (older numbering)",
+      "url": "https://chanrobles.com/legal4labor6.htm",
+      "date": "Presidential Decree No. 442, as amended"
+    }
+  ],
+  "seoTitle": "Philippines: DOLE Halts AirAsia Job Cuts, Bars Strike",
+  "seoDescription": "DOLE suspended AirAsia job cuts in the Philippines and barred a strike on 29 December 2026. What Article 278 does and what HR should check.",
+  "audience": [
+    "HR Director",
+    "HR Business Partner",
+    "Payroll Lead"
+  ],
+  "tags": [
+    "DOLE",
+    "Retrenchment",
+    "Article 278",
+    "Labour dispute",
+    "Separation pay",
+    "Aviation"
+  ],
+  "publishAt": "2027-01-01T10:45:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-dole-halts-airasia-retrenchment-235-jobs-article-278.jpg"
+}

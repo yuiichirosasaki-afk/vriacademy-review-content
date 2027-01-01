@@ -1,0 +1,66 @@
+{
+  "slug": "thailand-skill-development-fund-sor-tor-2-filing-31-march-2027",
+  "title": "Thailand: Employers With 100 or More Staff Have Until 31 March 2027 to File Their 2026 Training Results",
+  "category": "Training",
+  "countries": [
+    "Thailand"
+  ],
+  "articleType": "explainer",
+  "dek": "The 2026 training year has closed for Thai employers under the Skill Development Promotion Act. Companies with 100 or more employees now count how many people they trained against a 50% target, and file form SorTor.2 with the Department of Skill Development by 31 March 2027.",
+  "summaryHtml": "<ul><li>The Department of Skill Development gives 31 March 2027 as the date for filing form SorTor.2 for 2026.</li><li>The form sets the target at 50% of the average number of employees in the year. Fractions are dropped.</li><li>The Skill Development Promotion Act B.E. 2545 (2002), amended in 2014, requires covered employers that do not meet the training conditions to pay into the Skill Development Fund.</li><li>Late or incomplete payment carries a surcharge of 1.5% a month under Section 31.</li><li>Trained staff, staff who passed a national skill standard test and staff with a certified competence can all be counted on the form.</li></ul>",
+  "analysisHtml": "<h3>The result is already fixed, but the count is not</h3><p>No course held in January 2027 can change the 2026 ratio. What HR can still influence is whether the count is correct and supported by papers. The form asks for copies of approved training certificates, skill test certificates and proof of the number of employees, for example the monthly social security forms. A course that took place but was never approved by the registrar is a common risk in this kind of system, because internal attendance lists alone are not among the documents named.</p><h3>How the 50% is calculated</h3><p>The starting point is the number of employees at the end of each month. Counting begins in the first month with 100 or more employees. The monthly numbers are added and divided by the number of months counted.</p><p>Example: a company passes 100 employees in July and has month-end numbers that add up to 642 for July to December. The average is 107. Half of that is 53.5, so the target is 53 people. A company that grew during the year may therefore have a duty that nobody noticed in the January budget. A company whose average fell below 100 has its own box on the form, so it should check its position with the department and not assume that nothing is due.</p><h3>What a shortfall costs</h3><p>The Act limits the contribution rate to 1% of wages and leaves the details to ministry announcements. TRAINIAC, a Thai training firm, explains the current method as 1% of a base of 30 days at the minimum wage, for each missing person and each month. On its figures for 2025, with a daily wage of THB337, this is THB1,213.20 per person for a full year. We did not read the announcement itself, and the base for 2026 may differ, so use the department’s calculation sheet.</p><p>The sum is small compared with the price of most courses. This explains why some companies may treat it as a fee. The more useful reading is the opposite: a shortfall shows how many people received no recognised training in twelve months, and which departments they work in.</p><h3>What the sources do not settle</h3><p>Two Thai advisory firms disagree on whether training given before employment starts can be counted. The department’s form lists upgrading skills and changing occupation under training, and does not show a separate line for preparation before work. Ask the provincial skill development office if your number depends on this. We found no announcement that changes the 50% target or the 100-employee threshold for 2027.</p>",
+  "actionHtml": "<h3>For L&D Managers</h3><ol><li>Make one list of every person trained in 2026 with the course, the date and the approval document. TRAINIAC notes that a person is counted once a year, even after several courses.</li><li>Mark the courses without an approval or certificate, and ask now whether a document is missing or was never requested.</li><li>For 2027, put the approval step into the course calendar. The department’s guidance for 2027 shows lead times of 15 or 30 days before training, depending on the type.</li></ol><h3>For Payroll Leads</h3><ol><li>Take the month-end headcount for each month of 2026 and add all branches together. Check it against the social security forms.</li><li>Reserve cash for a possible contribution in March, and plan to pay before the deadline so that no surcharge starts.</li></ol><h3>For HR Directors</h3><ol><li>Ask for the result by department, not only the company total. Use it to choose who is trained first in 2027.</li></ol>",
+  "faqHtml": "<h3>Which employers file SorTor.2 in Thailand?</h3><p>The form is for employers with 100 or more employees, counted from the first month in which they reach that number. Some activities may be exempt under ministry announcements, so check with the local office.</p><h3>What is the deadline for the 2026 form?</h3><p>The Department of Skill Development gives 31 March 2027 for the form covering 2026 (B.E. 2569).</p><h3>What happens if a company pays late?</h3><p>Section 31 of the Act sets a surcharge of 1.5% a month on the unpaid amount. Fifteen days or more count as a full month.</p>",
+  "dataFigure": "31 Mar 2027",
+  "dataLabel": "Date to file 2026 training results on form SorTor.2",
+  "dataSource": "Department of Skill Development, Thailand, 2026",
+  "sources": [
+    {
+      "name": "Department of Skill Development",
+      "title": "Notice on filing SorTor.2 and paying the contribution (in Thai)",
+      "url": "https://www.dsd.go.th/DSD/Activity/ShowDetails/134997?category_id=2",
+      "date": "2026"
+    },
+    {
+      "name": "Department of Skill Development",
+      "title": "Form SorTor.2 for the year B.E. 2569 (in Thai, PDF)",
+      "url": "https://www.dsd.go.th/sdpaa/Region/Download_Doc/48140",
+      "date": "2026"
+    },
+    {
+      "name": "Department of Skill Development",
+      "title": "Skill Development Promotion Act B.E. 2545, as amended (in Thai, PDF)",
+      "url": "https://www.dsd.go.th/sdpaa/Region/Download_Doc/48149",
+      "date": "Act of 22 September 2002, amended 2014"
+    },
+    {
+      "name": "TRAINIAC",
+      "title": "Skill Development Fund contributions: how many employees must be trained (in Thai)",
+      "url": "https://www.trainiac.ai/blog/skill-development-fund-employer-duty",
+      "date": "18 October 2026 (updated)"
+    },
+    {
+      "name": "Thitaram Group",
+      "title": "What is the Skill Development Promotion Act? (in Thai)",
+      "url": "https://thitaramgroup.com/skill-development-act-employee-training/",
+      "date": "27 July 2026"
+    }
+  ],
+  "seoTitle": "Thailand SorTor.2: File 2026 Training by 31 March 2027",
+  "seoDescription": "Thai employers with 100 or more staff file form SorTor.2 by 31 March 2027. How the 50% training target is counted and what a shortfall means.",
+  "audience": [
+    "L&D Manager",
+    "Payroll Lead",
+    "HR Director"
+  ],
+  "tags": [
+    "Skill Development Fund",
+    "SorTor.2",
+    "Department of Skill Development",
+    "Training records",
+    "Deadline"
+  ],
+  "publishAt": "2027-01-01T14:30:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-skill-development-fund-sor-tor-2-filing-31-march-2027.jpg"
+}

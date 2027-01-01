@@ -1,7 +1,378 @@
 {
-  "generatedAt": "2026-12-31T15:49:52+08:00",
+  "generatedAt": "2027-01-01T09:46:46+08:00",
   "site": "VRIAcademy Review",
   "articles": [
+    {
+      "slug": "go-and-see-office-process-40-minute-observation-genba",
+      "title": "Go and See Before You Change a Process: A 40-Minute Observation Routine for Office Teams",
+      "category": "Japanese Work Methods",
+      "countries": [],
+      "articleType": "guide",
+      "dek": "Many office processes are redesigned in a meeting room by people who have not watched the work for years. This guide shows how to observe one real case for 40 minutes, write down facts and choose one small change together with the person who does the job.",
+      "summaryHtml": "<ul><li>Choose one process and one question before you go.</li><li>Explain the visit so that nobody feels inspected.</li><li>Follow one real case from start to finish and record facts, waiting time and workarounds.</li><li>Check your notes with the person who does the work.</li><li>Agree on one small change and a date to look again.</li></ul>",
+      "analysisHtml": "<h3>1. Choose one process and one question</h3><p>Japanese companies use the word “genba” for the place where the work really happens. In a factory it is easy to find. In an office it is a screen, an inbox, a counter or a shared folder. The idea is the same: look at the work there before you discuss it somewhere else.</p><p>Do not go to “see how things are”. Choose something small that repeats, such as entering a new employee, approving an expense claim or answering a leave question. Then write one question. Example: “Why does a new employee’s laptop request take six days?” A clear question tells you where to stand and when to stop.</p><h3>2. Ask for permission and explain the purpose</h3><p>A manager with a notebook can look like an inspector. If people feel judged, they will show you the official way and not the real way. Send a short message the day before.</p><p>Example: “I would like to sit with you for 40 minutes on Tuesday while you handle laptop requests. I am looking at the process, not at your speed. You will see my notes first. If the time is bad, please suggest another one.” Keep the promise about the notes. Choose a normal day, not the quietest one. If personal data will be on the screen, check first that you are allowed to see it, or ask for a case with the names hidden.</p><h3>3. Watch one case and write only facts</h3><p>Divide the time simply: 5 minutes to start, 25 to watch, 10 to review. During the 25 minutes, follow one real case. Draw three columns on your page: time, what happened, what was needed.</p><p>Example: “10:04, opens request, cost centre is empty. 10:06, looks for last month’s list in email. 10:11, asks a colleague in chat. 10:19, answer arrives.” These lines are facts. “The form is badly designed” is an opinion, so leave it for later.</p><p>Look especially for four things: waiting, searching, typing the same information twice, and private tools such as a personal spreadsheet or a note on the monitor. A private tool is rarely disobedience. It usually shows that the official process has a hole and somebody has repaired it.</p><p>Do not offer solutions while you watch. If you must speak, ask: “What are you checking now?” or “What happens when this field is empty?”</p><h3>4. Read the notes back</h3><p>Use the last ten minutes to read your notes aloud. Ask three questions: “What did I misunderstand? Was this case normal? Which part costs you the most time in a usual week?”</p><p>This step prevents a common mistake. One case may be unusual, and a visitor cannot know it. If the person says “This happens once a month”, write that down too. When the answer is “every day”, you have found something worth a second look. For an important change, watch two more cases with different people before you decide.</p><h3>5. Change one thing and go back</h3><p>Choose one change that the team can make itself in a week. Example: “From Monday, the request form cannot be sent without a cost centre, and the current list is linked beside the field.” Write who does it and when you will look again.</p><p>The second visit is the part most teams forget. Sit down for 15 minutes two weeks later and watch the same step. If the searching has stopped, keep the change. If people have built a new workaround, the change did not fit the work, and that is useful to know while it is still small.</p>",
+      "actionHtml": "<h3>For team leads</h3><ol><li>Pick one process that people complained about in December and write one question about it.</li><li>Book one 40-minute visit in the next ten days and send the message from step 2.</li><li>Prepare one page with three columns: time, what happened, what was needed.</li></ol><h3>For HR managers</h3><ol><li>Follow one new employee’s paperwork from the signed offer to the first payslip, and count how often the same information is typed.</li><li>Before you buy or change an HR system, ask the project team to attach notes from at least three observations.</li></ol><h3>For L&D managers</h3><ol><li>Watch a task before you design training for it. If the cause is a missing list or field, a course will not remove it.</li></ol>",
+      "faqHtml": "<h3>What does genba mean?</h3><p>It is a Japanese word for the actual place where work happens. In an office, this can be a desk, a system screen or a service counter.</p><h3>Can I observe a remote team?</h3><p>Yes. Ask the person to share the screen while handling one real case, and use the same three columns. Agree first on what may be shown, and do not record without permission.</p><h3>How is this different from an audit?</h3><p>An audit checks whether rules were followed. This visit tries to understand why the work takes the path it takes, and the person doing the work sees the notes first.</p>",
+      "sources": [],
+      "seoTitle": "Genba for Offices: A 40-Minute Go-and-See Routine",
+      "seoDescription": "How to observe an office process before changing it: one question, a sample message, a three-column note page and a follow-up visit.",
+      "audience": [
+        "Team Lead",
+        "HR Manager",
+        "L&D Manager"
+      ],
+      "tags": [
+        "Genba",
+        "Go and see",
+        "Process improvement",
+        "Observation",
+        "Templates"
+      ],
+      "publishAt": "2027-01-01T17:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/go-and-see-office-process-40-minute-observation-genba.jpg"
+    },
+    {
+      "slug": "malaysia-rm2500-graduate-starting-salary-guideline-june-2027",
+      "title": "Malaysia Plans RM2,500 Starting Salary Guidelines for June 2027: What Is Advice and What May Become Law",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Malaysia"
+      ],
+      "articleType": "explainer",
+      "dek": "Malaysia’s Ministry of Human Resources plans to publish starting salary guidelines of RM2,500 a month for graduates in June 2027, at the same time as a planned RM2,000 minimum wage. The first is guidance and the second is a legal floor, so employers need two separate plans.",
+      "summaryHtml": "<ul><li>Human Resources Minister R. Ramanan outlined the framework on 16 October 2026, after the Budget 2027 announcement.</li><li>Graduates in levels 1 to 3 of the Malaysia Standard Classification of Occupations (MASCO) come first. A skills-based structure is to extend to level 8.</li><li>Rates are to be updated with data from the Department of Statistics Malaysia and shown on the e-MASCO portal.</li><li>The ministry plans to amend the National Wages Consultative Council Act 2011 (Act 732) so that minimum salaries for graduates can be made compulsory.</li><li>The Malaysian Employers Federation opposes another compulsory wage level and warns about wage compression.</li></ul>",
+      "analysisHtml": "<h3>Two numbers that are easy to mix up</h3><p>Both figures are planned for June 2027 and both are described in news headlines as a minimum. They work differently. The minimum wage is set by an order under the law, and the plan is to raise it from RM1,700 to RM2,000. The RM2,500 figure would begin as a guideline, a reference for what a starting salary could be.</p><p>The minister has said that the present law does not allow minimum wages to differ by educational qualification. This is the reason for starting with guidance. A company that pays a graduate RM2,300 after June 2027 would be below the guideline but above the planned legal floor, as long as the amendment has not been made.</p><h3>The reports disagree on when it could become compulsory</h3><p>The Star and Human Resources Online describe a guideline first and a law later, without a date. People Matters reports that the ministry is aiming for the legal changes before June 2027, which would make the requirement mandatory much sooner. We found no published bill and no later statement that settles the difference. Until there is one, a budget should show both cases.</p><p>Another open point is the exemption. Micro, small and medium enterprises with annual sales below RM50 million are to be exempt from the RM2,000 minimum wage for a time. The sources do not say whether the same line would apply to a compulsory RM2,500.</p><h3>The pressure is on the people hired two years ago</h3><p>If new graduates start at RM2,500, the first problem is often not the new graduate. It is the colleague who joined in 2025 at RM2,300 and now earns RM2,550. The difference for two years of experience would be RM50. This is what the employers’ federation means by wage compression.</p><p>The same happens from below. A rise in the minimum wage lifts operators and clerks towards the pay of junior supervisors. Companies that correct only the entry level are likely to move the complaint one step up, and may lose the people who have just become productive.</p><h3>Jobs matter more than certificates</h3><p>The framework is linked to occupational classes, not only to degrees. So the title and content of a job will matter. A graduate working in a clerical post may not be in the same group as a graduate in a professional post, and the sources do not explain how such cases would be treated. The SME Association of Malaysia has also said that qualifications alone should not decide pay. Employers with unclear job titles have work to do before the guideline is published, whatever its legal force.</p>",
+      "actionHtml": "<h3>For C&B Managers</h3><ol><li>List all jobs filled by people with a degree, diploma or skills certificate, with the current starting pay and the MASCO group that seems to fit.</li><li>Draw the pay of staff with zero to four years of service on one page. Mark every place where a starting salary of RM2,500 would pass an experienced colleague.</li></ol><h3>For HR Directors and CFOs</h3><ol><li>Prepare two cost cases for June 2027: the RM2,000 minimum wage only, and the minimum wage plus RM2,500 for graduate posts.</li><li>Include the effect on overtime and statutory contributions, which are calculated from wages.</li></ol><h3>For Talent Leads</h3><ol><li>Check offers for graduate intakes that start around June 2027. Avoid promising a later adjustment in writing before finance has agreed.</li><li>Prepare a short answer for candidates who believe that RM2,500 is already the law.</li></ol>",
+      "faqHtml": "<h3>Is RM2,500 the minimum wage for graduates in Malaysia?</h3><p>No. It is a planned guideline for June 2027. The government intends to change the law so that it can be made compulsory, but we found no published bill.</p><h3>What is the minimum wage in Malaysia now?</h3><p>It is RM1,700 a month. The government plans RM2,000 from June 2027, with an exemption for smaller companies with annual sales below RM50 million.</p><h3>Which jobs would the guideline cover?</h3><p>It is to start with graduates in MASCO levels 1 to 3. A skills-based structure would later extend to level 8.</p>",
+      "dataFigure": "RM2,500",
+      "dataLabel": "Planned monthly starting salary guideline for graduates, June 2027",
+      "dataSource": "Ministry of Human Resources, Malaysia, October 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Wage now",
+            "value": 1700,
+            "display": "RM1,700"
+          },
+          {
+            "label": "Planned wage",
+            "value": 2000,
+            "display": "RM2,000"
+          },
+          {
+            "label": "Guideline",
+            "value": 2500,
+            "display": "RM2,500"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Bosses: RM2,500 pay should be a guide",
+          "url": "https://www.thestar.com.my/news/nation/2026/10/17/bosses-rm2500-pay-should-be-a-guide",
+          "date": "17 October 2026"
+        },
+        {
+          "name": "Human Resources Online",
+          "title": "Malaysia targets RM2,500 basic salary framework for graduates and semi-professional workers from June 2027",
+          "url": "https://www.humanresourcesonline.net/malaysia-targets-rm2-500-basic-salary-framework-for-graduates-and-semi-professional-workers-from-june-2027",
+          "date": "21 October 2026"
+        },
+        {
+          "name": "People Matters",
+          "title": "Malaysia targets RM2,500 minimum starting salary for graduates from June 2027",
+          "url": "https://sea.peoplemattersglobal.com/news/economy-policy/malaysia-targets-rm2500-minimum-starting-salary-for-graduates-from-june-2027-52887",
+          "date": "22 October 2026"
+        }
+      ],
+      "seoTitle": "Malaysia RM2,500 Graduate Starting Salary: 2027 Plan",
+      "seoDescription": "Malaysia plans RM2,500 starting salary guidelines for June 2027. How they differ from the RM2,000 minimum wage and what pay teams can prepare.",
+      "audience": [
+        "C&B Manager",
+        "HR Director",
+        "Talent Lead"
+      ],
+      "tags": [
+        "Starting salary",
+        "Graduates",
+        "MASCO",
+        "Act 732",
+        "Wage compression",
+        "Budget 2027"
+      ],
+      "publishAt": "2027-01-01T15:45:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/malaysia-rm2500-graduate-starting-salary-guideline-june-2027.jpg"
+    },
+    {
+      "slug": "thailand-skill-development-fund-sor-tor-2-filing-31-march-2027",
+      "title": "Thailand: Employers With 100 or More Staff Have Until 31 March 2027 to File Their 2026 Training Results",
+      "category": "Training",
+      "countries": [
+        "Thailand"
+      ],
+      "articleType": "explainer",
+      "dek": "The 2026 training year has closed for Thai employers under the Skill Development Promotion Act. Companies with 100 or more employees now count how many people they trained against a 50% target, and file form SorTor.2 with the Department of Skill Development by 31 March 2027.",
+      "summaryHtml": "<ul><li>The Department of Skill Development gives 31 March 2027 as the date for filing form SorTor.2 for 2026.</li><li>The form sets the target at 50% of the average number of employees in the year. Fractions are dropped.</li><li>The Skill Development Promotion Act B.E. 2545 (2002), amended in 2014, requires covered employers that do not meet the training conditions to pay into the Skill Development Fund.</li><li>Late or incomplete payment carries a surcharge of 1.5% a month under Section 31.</li><li>Trained staff, staff who passed a national skill standard test and staff with a certified competence can all be counted on the form.</li></ul>",
+      "analysisHtml": "<h3>The result is already fixed, but the count is not</h3><p>No course held in January 2027 can change the 2026 ratio. What HR can still influence is whether the count is correct and supported by papers. The form asks for copies of approved training certificates, skill test certificates and proof of the number of employees, for example the monthly social security forms. A course that took place but was never approved by the registrar is a common risk in this kind of system, because internal attendance lists alone are not among the documents named.</p><h3>How the 50% is calculated</h3><p>The starting point is the number of employees at the end of each month. Counting begins in the first month with 100 or more employees. The monthly numbers are added and divided by the number of months counted.</p><p>Example: a company passes 100 employees in July and has month-end numbers that add up to 642 for July to December. The average is 107. Half of that is 53.5, so the target is 53 people. A company that grew during the year may therefore have a duty that nobody noticed in the January budget. A company whose average fell below 100 has its own box on the form, so it should check its position with the department and not assume that nothing is due.</p><h3>What a shortfall costs</h3><p>The Act limits the contribution rate to 1% of wages and leaves the details to ministry announcements. TRAINIAC, a Thai training firm, explains the current method as 1% of a base of 30 days at the minimum wage, for each missing person and each month. On its figures for 2025, with a daily wage of THB337, this is THB1,213.20 per person for a full year. We did not read the announcement itself, and the base for 2026 may differ, so use the department’s calculation sheet.</p><p>The sum is small compared with the price of most courses. This explains why some companies may treat it as a fee. The more useful reading is the opposite: a shortfall shows how many people received no recognised training in twelve months, and which departments they work in.</p><h3>What the sources do not settle</h3><p>Two Thai advisory firms disagree on whether training given before employment starts can be counted. The department’s form lists upgrading skills and changing occupation under training, and does not show a separate line for preparation before work. Ask the provincial skill development office if your number depends on this. We found no announcement that changes the 50% target or the 100-employee threshold for 2027.</p>",
+      "actionHtml": "<h3>For L&D Managers</h3><ol><li>Make one list of every person trained in 2026 with the course, the date and the approval document. TRAINIAC notes that a person is counted once a year, even after several courses.</li><li>Mark the courses without an approval or certificate, and ask now whether a document is missing or was never requested.</li><li>For 2027, put the approval step into the course calendar. The department’s guidance for 2027 shows lead times of 15 or 30 days before training, depending on the type.</li></ol><h3>For Payroll Leads</h3><ol><li>Take the month-end headcount for each month of 2026 and add all branches together. Check it against the social security forms.</li><li>Reserve cash for a possible contribution in March, and plan to pay before the deadline so that no surcharge starts.</li></ol><h3>For HR Directors</h3><ol><li>Ask for the result by department, not only the company total. Use it to choose who is trained first in 2027.</li></ol>",
+      "faqHtml": "<h3>Which employers file SorTor.2 in Thailand?</h3><p>The form is for employers with 100 or more employees, counted from the first month in which they reach that number. Some activities may be exempt under ministry announcements, so check with the local office.</p><h3>What is the deadline for the 2026 form?</h3><p>The Department of Skill Development gives 31 March 2027 for the form covering 2026 (B.E. 2569).</p><h3>What happens if a company pays late?</h3><p>Section 31 of the Act sets a surcharge of 1.5% a month on the unpaid amount. Fifteen days or more count as a full month.</p>",
+      "dataFigure": "31 Mar 2027",
+      "dataLabel": "Date to file 2026 training results on form SorTor.2",
+      "dataSource": "Department of Skill Development, Thailand, 2026",
+      "sources": [
+        {
+          "name": "Department of Skill Development",
+          "title": "Notice on filing SorTor.2 and paying the contribution (in Thai)",
+          "url": "https://www.dsd.go.th/DSD/Activity/ShowDetails/134997?category_id=2",
+          "date": "2026"
+        },
+        {
+          "name": "Department of Skill Development",
+          "title": "Form SorTor.2 for the year B.E. 2569 (in Thai, PDF)",
+          "url": "https://www.dsd.go.th/sdpaa/Region/Download_Doc/48140",
+          "date": "2026"
+        },
+        {
+          "name": "Department of Skill Development",
+          "title": "Skill Development Promotion Act B.E. 2545, as amended (in Thai, PDF)",
+          "url": "https://www.dsd.go.th/sdpaa/Region/Download_Doc/48149",
+          "date": "Act of 22 September 2002, amended 2014"
+        },
+        {
+          "name": "TRAINIAC",
+          "title": "Skill Development Fund contributions: how many employees must be trained (in Thai)",
+          "url": "https://www.trainiac.ai/blog/skill-development-fund-employer-duty",
+          "date": "18 October 2026 (updated)"
+        },
+        {
+          "name": "Thitaram Group",
+          "title": "What is the Skill Development Promotion Act? (in Thai)",
+          "url": "https://thitaramgroup.com/skill-development-act-employee-training/",
+          "date": "27 July 2026"
+        }
+      ],
+      "seoTitle": "Thailand SorTor.2: File 2026 Training by 31 March 2027",
+      "seoDescription": "Thai employers with 100 or more staff file form SorTor.2 by 31 March 2027. How the 50% training target is counted and what a shortfall means.",
+      "audience": [
+        "L&D Manager",
+        "Payroll Lead",
+        "HR Director"
+      ],
+      "tags": [
+        "Skill Development Fund",
+        "SorTor.2",
+        "Department of Skill Development",
+        "Training records",
+        "Deadline"
+      ],
+      "publishAt": "2027-01-01T14:30:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/thailand-skill-development-fund-sor-tor-2-filing-31-march-2027.jpg"
+    },
+    {
+      "slug": "singapore-53-percent-jobseekers-skip-applying-after-employer-check-2026",
+      "title": "Singapore: 53% of Jobseekers Dropped an Application After Checking the Employer, Indeed Survey Finds",
+      "category": "Hiring & Retention",
+      "countries": [
+        "Singapore"
+      ],
+      "articleType": "analysis",
+      "dek": "A poll of 1,200 Singapore residents by the job site Indeed suggests that many candidates leave before the company knows they exist. With only 5.7% of employed residents changing jobs in a year, the silent loss of passive candidates deserves as much attention as the number of applications.",
+      "summaryHtml": "<ul><li>Indeed polled 1,200 residents aged 21 to 65 in July. They worked in technology, financial services, professional services, healthcare, and consumer goods and retail. Results were released on 21 December 2026.</li><li>53% had decided not to apply after researching an employer. The share was 59% among passive jobseekers and 48% among active ones.</li><li>The main reasons were negative reviews of management or culture (55%), missing or vague salary information (52%) and little evidence of career growth (50%).</li><li>34% had used artificial intelligence (AI) tools to research employers in the previous three months.</li><li>Ministry of Manpower (MOM) data show that 5.7% of employed residents changed jobs in the past year, down from 6.2% in 2025.</li></ul>",
+      "analysisHtml": "<h3>A loss that the recruitment report does not show</h3><p>Most hiring reports begin when an application arrives. They show how many people applied, were interviewed and accepted. The person who read two reviews, found no salary range and closed the page does not appear anywhere. A weak response to an advertisement is then easily explained as a shortage of candidates, and the advertisement is simply posted again.</p><p>The survey does not prove that any one company loses half of its candidates. The report says that people decided against applying, but not how often. A careful reading is that checking the employer is now a normal step before applying, and that the result is often negative.</p><h3>Passive candidates are harder to win in a slow market</h3><p>The gap between passive and active jobseekers is 11 points. This is logical: a person who is not in a hurry to leave needs only one doubt to stay. MOM’s figures make this group more important. The share of residents who changed jobs fell again in 2026, and the ministry links this to lower turnover and softer hiring.</p><p>MOM also reports that about seven in ten full-time job switchers aged 25 to 64 had real income growth. Those who do move therefore often have a financial reason. An advertisement with no pay information hides the point that many of them check first.</p><h3>Two of the three reasons are under HR’s control</h3><p>Changing a company’s culture takes years. Writing a salary range and describing a real career step takes an afternoon, although pay information may need approval from leaders who worry about the reaction of current staff. That worry is fair, and it is a reason to check internal pay differences before publishing a range, not a reason to stay silent for ever.</p><p>Reviews need a different approach. Asked about an employer rated 3.2 stars, 89% said their view would improve if the company answered reviews and published a clear action plan. In a direct comparison, 46% would trust review sites and 5% the company’s own careers page. A better careers page alone is therefore unlikely to solve the problem.</p><h3>Be careful with the source</h3><p>Indeed runs a job site that carries employer reviews and sells recruitment services, so it has an interest in this subject. We read a media report of the release, not the original, and the report gives no margin of error. The poll also covered five sectors only. Use the numbers as a prompt to check your own process, not as a benchmark.</p>",
+      "actionHtml": "<h3>For Talent Leads</h3><ol><li>Open your three hardest vacancies on a phone as a candidate would. Note whether pay, the manager’s role and the next career step are visible within one minute.</li><li>Ask the next ten candidates what they checked before applying and what nearly stopped them. Record the answers in one shared list.</li><li>Ask two AI tools what it is like to work at your company. If an answer is wrong, find the public page it came from and correct what you control.</li></ol><h3>For HR Business Partners</h3><ol><li>Read the last 20 public reviews and group them by theme. Bring the largest theme to the department head with one proposed action.</li><li>Agree who answers reviews, within how many days, and what may not be mentioned, such as personal details.</li></ol><h3>For HR Directors</h3><ol><li>Before publishing salary ranges, compare them with the pay of current staff in the same job and prepare an answer for those below the middle.</li></ol>",
+      "faqHtml": "<h3>Why do jobseekers in Singapore decide not to apply?</h3><p>In Indeed’s survey the most common reasons were negative reviews about management or culture, unclear salary information and little evidence of career growth. People could choose more than one reason.</p><h3>How many residents change jobs in Singapore each year?</h3><p>MOM’s advance release puts the share at 5.7% of employed residents in 2026, compared with 6.2% in 2025.</p><h3>Should a company reply to negative employer reviews?</h3><p>The survey suggests that replies combined with a visible action plan improve how candidates see the company. A reply should be short, polite and free of personal information.</p>",
+      "dataFigure": "53%",
+      "dataLabel": "Singapore jobseekers who decided not to apply after researching an employer",
+      "dataSource": "Indeed survey, released 21 December 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Active",
+            "value": 48,
+            "display": "48%"
+          },
+          {
+            "label": "Passive",
+            "value": 59,
+            "display": "59%"
+          },
+          {
+            "label": "All",
+            "value": 53,
+            "display": "53%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "DANAMIC",
+          "title": "53% of Singapore Jobseekers Have Skipped Applying After Checking Out an Employer",
+          "url": "https://danamic.org/2026/12/30/53-of-singapore-jobseekers-have-skipped-applying-after-checking-out-an-employer/",
+          "date": "30 December 2026"
+        },
+        {
+          "name": "Ministry of Manpower, Singapore",
+          "title": "Labour Force in Singapore Advance Release 2026",
+          "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1127-labour-force-in-singapore-advance-release-2026",
+          "date": "27 November 2026"
+        }
+      ],
+      "seoTitle": "Singapore: 53% of Jobseekers Skip Firms After Research",
+      "seoDescription": "An Indeed survey in Singapore finds 53% of jobseekers dropped an application after checking the employer. The reasons, and what talent teams can check.",
+      "audience": [
+        "Talent Lead",
+        "HR Business Partner",
+        "HR Director"
+      ],
+      "tags": [
+        "Employer branding",
+        "Recruitment",
+        "Indeed",
+        "Salary transparency",
+        "Employer reviews",
+        "Ministry of Manpower"
+      ],
+      "publishAt": "2027-01-01T13:15:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/singapore-53-percent-jobseekers-skip-applying-after-employer-check-2026.jpg"
+    },
+    {
+      "slug": "indonesia-income-tax-borne-by-government-2027-rp10-million-plan",
+      "title": "Indonesia Plans to Cover Income Tax on Pay up to Rp10 Million in All Sectors in 2027, but the Rule Is Not Out",
+      "category": "Pay & Benefits",
+      "countries": [
+        "Indonesia"
+      ],
+      "articleType": "explainer",
+      "dek": "Indonesia’s government plans to extend its employee income tax incentive from a few labour-intensive sectors and tourism to every sector in 2027. Reports up to 30 December 2026 found no regulation, so payroll teams have a plan to prepare for and not yet a rule to apply.",
+      "summaryHtml": "<ul><li>The plan covers income tax under Article 21 (PPh 21) for workers paid up to Rp10 million a month, in all business sectors, from January to December 2027.</li><li>Coordinating Minister Airlangga Hartarto said the finance minister’s regulation would be signed before 1 January 2027, DDTCNews reported in October.</li><li>JournalArta reported on 30 December 2026 that the technical rules had not been issued.</li><li>The 2026 incentive, under Minister of Finance Regulation (PMK) No. 105 of 2025, covers footwear, textiles and clothing, furniture, leather goods and tourism for January to December 2026.</li><li>A rise in the non-taxable income threshold (PTKP), now Rp54 million a year, is also being considered. No amount has been announced.</li></ul>",
+      "analysisHtml": "<h3>“Borne by the government” is not the same as “no tax”</h3><p>The Indonesian term is PPh 21 DTP. The tax is still calculated and still exists on paper, but the state pays it. Under the 2026 rule, the employer gives the amount to the employee in cash together with the salary, and that cash is not counted as taxable income. The employer also issues the withholding slip and reports the incentive in its monthly return.</p><p>This matters for how the plan is explained. An employee who reads that salaries are “tax free” may expect a new, larger salary. In many cases the change would be modest, because tax on pay below Rp10 million is small after the non-taxable threshold. An employee already below the threshold would see no difference.</p><h3>From selected industries to every employer</h3><p>In 2026 an employer first had to check its business classification. DDTCNews counts 133 business codes in the annex to the regulation. If the 2027 plan is issued as described, that check would disappear and the pay level would become the main test. Banks, retailers, hospitals and technology firms that have never used the scheme would need to set it up for the first time.</p><p>The size is uncertain. Suara.com quotes the minister as saying that about 13 million people earn below Rp10 million, while KawanPajak and JournalArta report about 7.5 million workers as likely to benefit. The two figures may measure different groups, so neither should be used as a firm forecast.</p><h3>January is likely to be the important month</h3><p>Under the 2026 rule, a permanent employee qualified if fixed and regular gross pay was not more than Rp10 million in January 2026, or in the first month of work for new staff. Daily-paid workers had a limit of Rp500,000 a day on average.</p><p>If the 2027 rule keeps this design, the January 2027 payslip decides the whole year. That is an assumption and not a fact: the new text may choose another test. Still, January is also the month when new minimum wages start. Some employees in high-wage areas may move closer to the limit in the same month that could be used to measure them.</p><h3>What could still change</h3><p>KawanPajak reports that a tax office director said in November that the period and the scope were still being discussed and could depend on economic and fiscal conditions. Approval in principle was given on 20 October 2026, but this is not a legal basis for payroll. We did not find the text of a 2027 regulation, and we relied on news reports for the content of PMK 105/2025 because its full text was not available to us at the time of writing.</p>",
+      "actionHtml": "<h3>For Payroll Leads</h3><ol><li>Run January 2027 payroll on the rules in force, and do not pay a government-borne amount before the regulation is published and your tax adviser has read it.</li><li>Prepare a list of employees with fixed monthly gross pay up to Rp10 million, and mark those within about 5% of the limit.</li><li>Check that each tax number or national identity number is matched with the tax office’s data. The 2026 rule required this.</li></ol><h3>For C&B Managers</h3><ol><li>If your company used the 2026 scheme, tell staff that it was written for the tax year 2026 and that the next step depends on a new rule.</li><li>Review how one-off payments and fixed allowances are labelled. The 2026 test looked at fixed and regular pay.</li></ol><h3>For HR Directors</h3><ol><li>Name one person who checks the Ministry of Finance’s legal database every week in January.</li><li>Ask the payroll software provider how fast it can add the incentive, and whether January could be corrected later if the rule is backdated.</li></ol>",
+      "faqHtml": "<h3>Is PPh 21 DTP 2027 already in force?</h3><p>Reports up to 30 December 2026 said the regulation had not been issued. Check the Ministry of Finance’s legal database for a newer text before acting.</p><h3>Who would be covered in 2027?</h3><p>The plan describes workers in all sectors with pay up to Rp10 million a month. The detailed conditions are not yet known.</p><h3>Will the PTKP rise in 2027?</h3><p>The government has said it is evaluating an increase, looking at inflation and regional minimum wages. No amount or date was announced in the reports we read.</p>",
+      "dataFigure": "Rp10 million",
+      "dataLabel": "Monthly pay limit in the planned 2027 tax incentive",
+      "dataSource": "Coordinating Minister Airlangga Hartarto, via DDTCNews, Oct 2026",
+      "sources": [
+        {
+          "name": "DDTCNews",
+          "title": "Employee tax relief and higher PTKP included in 2027 incentive package (in Indonesian)",
+          "url": "https://news.ddtc.co.id/berita/nasional/1823568/bebas-pajak-karyawan-hingga-kenaikan-ptkp-masuk-paket-insentif-2027",
+          "date": "26 October 2026"
+        },
+        {
+          "name": "JournalArta",
+          "title": "2027 tax incentives: income tax on pay of Rp10 million (in Indonesian)",
+          "url": "https://journalarta.com/news/2026/12/30/insentif-pajak-2027-pph-dtp/",
+          "date": "30 December 2026"
+        },
+        {
+          "name": "KawanPajak",
+          "title": "PPh 21 DTP 2027: status and conditions (in Indonesian)",
+          "url": "https://www.kawanpajak.com/artikel/pph-21-dtp-2027-gaji-10-juta-semua-sektor-status-syarat",
+          "date": "13 December 2026 (updated)"
+        },
+        {
+          "name": "DDTCNews",
+          "title": "New regulation: government again provides PPh Article 21 DTP for employees (in Indonesian)",
+          "url": "https://news.ddtc.co.id/berita/nasional/1816340/pmk-baru-pemerintah-adakan-lagi-pph-pasal-21-dtp-untuk-pegawai",
+          "date": "4 January 2026"
+        },
+        {
+          "name": "Suara.com",
+          "title": "Explaining the proposed expansion of PPh 21 DTP in 2027 (in Indonesian)",
+          "url": "https://www.suara.com/bisnis/2026/11/10/073459/pekerja-gaji-10-juta-bebas-pajak-ini-penjelasan-wacana-perluasan-pph-21-dtp-2027",
+          "date": "10 November 2026"
+        }
+      ],
+      "seoTitle": "Indonesia PPh 21 DTP 2027: Rp10 Million Plan Explained",
+      "seoDescription": "Indonesia plans to bear income tax on pay up to Rp10 million in all sectors in 2027. The rule was not out by 30 December 2026. What payroll can prepare.",
+      "audience": [
+        "Payroll Lead",
+        "C&B Manager",
+        "HR Director"
+      ],
+      "tags": [
+        "PPh 21 DTP",
+        "Income tax",
+        "PMK 105/2025",
+        "PTKP",
+        "Payroll"
+      ],
+      "publishAt": "2027-01-01T12:00:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/indonesia-income-tax-borne-by-government-2027-rp10-million-plan.jpg"
+    },
+    {
+      "slug": "philippines-dole-halts-airasia-retrenchment-235-jobs-article-278",
+      "title": "Philippines: Labour Secretary Halts AirAsia Job Cuts Planned for 1 January 2027 and Bars a Strike",
+      "category": "Labour Law",
+      "countries": [
+        "Philippines"
+      ],
+      "articleType": "analysis",
+      "dek": "The Department of Labor and Employment took over the dispute between Philippines AirAsia and its pilots’ union on 29 December 2026. Job cuts planned for 1 January 2027 are suspended for staff who have not accepted the company’s offer, and a strike is barred. The order does not decide who is right.",
+      "summaryHtml": "<ul><li>Labour Secretary Francis Tolentino issued an Assumption of Jurisdiction Order on 29 December 2026, citing Article 278 of the Labor Code.</li><li>The airline’s termination report listed 235 of its 1,370 employees, including 96 pilots, for retrenchment from 1 January 2027.</li><li>The suspension covers pilots and other employees who have not accepted the retrenchment offer. Any strike or lockout is also barred.</li><li>Six conciliation meetings between 27 November and 28 December ended without agreement. In the strike vote, 92 of the 94 members who voted were in favour.</li><li>Both sides must attend a first conference with the Secretary on 7 January 2027.</li></ul>",
+      "analysisHtml": "<h3>One power, two effects</h3><p>An assumption order is often described as a way to stop strikes. This case shows that it can also stop an employer’s plan. The Labor Code allows the Secretary to step in when a dispute is likely to cause a strike or lockout in an industry that is indispensable to the national interest. The Secretary can then decide the dispute or send it to the National Labor Relations Commission for compulsory arbitration.</p><p>The law says that the order automatically stops an intended strike or lockout. The terms of this order go further in practice: management and union must keep the situation as it was, and DOLE wants crew and pilots restored to their earlier working relationship. For an employer, this means that a date written in a termination notice can lose its effect a few days before it arrives.</p><h3>The order does not say the job cuts are invalid</h3><p>DOLE stated that it is not judging the retrenchment itself or the union’s claims of unfair labour practice. Each side’s position remains open. The company attributes the cuts to high fuel prices and an unfavourable exchange rate, and says it respects the department’s authority. The union says the cuts include its officers and amount to union busting.</p><p>So three questions are now separate: whether the business reasons are sufficient, how the affected people were selected, and whether the selection had any link to union activity. A company can have a strong answer to the first and still need to answer the other two.</p><h3>Who is outside the suspension</h3><p>Reports say the order protects employees who have not accepted the retrenchment offer. Those who accepted appear to be outside it. We found no figure for how many accepted, and the coverage does not explain what happens to a person who accepted but has not left. This is a practical gap for the company’s payroll as much as for the workers.</p><p>It is also not clear how the pilots will return to work. Philstar reports that the company’s statement did not say whether the 96 would go back to flight duty.</p><h3>Will this apply to other sectors?</h3><p>Most employers will not meet the national-interest test that an airline meets. However, the normal rules on retrenchment apply much more widely. The Labor Code asks for written notice to the workers and the labour department at least one month before the date. For retrenchment to prevent losses, separation pay is one month’s pay or half a month’s pay for each year of service, whichever is higher. Those steps are the minimum. This dispute suggests that timing, selection and communication with a union can decide whether the plan can be carried out on the day.</p>",
+      "actionHtml": "<h3>For HR Directors</h3><ol><li>If a retrenchment plan is under discussion, write down the selection criteria before any names are listed, and keep the dated record.</li><li>Check whether union officers or members in an open representation process are on the list, and take legal advice before notices go out.</li><li>Prepare a second version of the plan in which the effective date moves by one or two months.</li></ol><h3>For Payroll Leads</h3><ol><li>Keep affected employees active in the payroll system until the termination date has actually passed and HR has confirmed it in writing.</li><li>Separate those who accepted an offer from those who did not. Final pay, benefits and tax may follow different dates.</li></ol><h3>For HR Business Partners</h3><ol><li>Give managers one short, neutral statement for staff questions. It should say what is known, what is not decided and when the next update is expected.</li><li>Watch for the result of the 7 January 2027 conference before drawing conclusions from this case.</li></ol>",
+      "faqHtml": "<h3>What is assumption of jurisdiction in the Philippines?</h3><p>It is the Labour Secretary’s power to take over a dispute in an industry indispensable to the national interest. The Secretary may decide it or send it to compulsory arbitration, and an intended strike or lockout is automatically stopped.</p><h3>Does the order cancel the AirAsia retrenchment?</h3><p>No. It suspends the planned terminations while the dispute is handled. DOLE says it has not judged whether the retrenchment is valid.</p><h3>How much notice does retrenchment need in the Philippines?</h3><p>The Labor Code requires written notice to the workers and to the labour department at least one month before the intended date. Contracts or collective agreements may ask for more.</p>",
+      "dataFigure": "235",
+      "dataLabel": "AirAsia jobs on the list for 1 January 2027; cuts halted for staff who did not accept",
+      "dataSource": "Company termination report, cited by Philstar, 29 Dec 2026",
+      "sources": [
+        {
+          "name": "Philstar.com",
+          "title": "DOLE halts AirAsia Philippines job cuts, bars pilots’ strike",
+          "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike",
+          "date": "29 December 2026"
+        },
+        {
+          "name": "PhilSTAR Life",
+          "title": "DOLE steps in on AirAsia labor dispute, assures workers they can keep jobs",
+          "url": "https://philstarlife.com/news-and-views/856079-dole-airasia-retrenchment-dispute",
+          "date": "29 December 2026"
+        },
+        {
+          "name": "People Matters",
+          "title": "Philippines suspends AirAsia worker terminations amid labour dispute involving 96 pilots",
+          "url": "https://sea.peoplemattersglobal.com/news/employee-relations/philippines-suspends-airasia-worker-terminations-amid-labour-dispute-involving-96-pilots-54199",
+          "date": "30 December 2026"
+        },
+        {
+          "name": "Labor Code of the Philippines (ChanRobles copy)",
+          "title": "Book Five, Article 263(g), the clause now numbered 278",
+          "url": "https://chanrobles.com/legal4labor5.htm",
+          "date": "Presidential Decree No. 442, as amended"
+        },
+        {
+          "name": "Labor Code of the Philippines (ChanRobles copy)",
+          "title": "Book Six, Article 283, closure of establishment and reduction of personnel (older numbering)",
+          "url": "https://chanrobles.com/legal4labor6.htm",
+          "date": "Presidential Decree No. 442, as amended"
+        }
+      ],
+      "seoTitle": "Philippines: DOLE Halts AirAsia Job Cuts, Bars Strike",
+      "seoDescription": "DOLE suspended AirAsia job cuts in the Philippines and barred a strike on 29 December 2026. What Article 278 does and what HR should check.",
+      "audience": [
+        "HR Director",
+        "HR Business Partner",
+        "Payroll Lead"
+      ],
+      "tags": [
+        "DOLE",
+        "Retrenchment",
+        "Article 278",
+        "Labour dispute",
+        "Separation pay",
+        "Aviation"
+      ],
+      "publishAt": "2027-01-01T10:45:00+08:00",
+      "language": "en",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/philippines-dole-halts-airasia-retrenchment-235-jobs-article-278.jpg"
+    },
     {
       "slug": "reply-time-agreement-hybrid-team-messages-one-page",
       "title": "Which Messages Need an Answer Now? A One-Page Reply-Time Agreement for Hybrid Teams",

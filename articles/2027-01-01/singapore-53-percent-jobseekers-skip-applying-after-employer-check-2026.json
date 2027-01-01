@@ -1,0 +1,68 @@
+{
+  "slug": "singapore-53-percent-jobseekers-skip-applying-after-employer-check-2026",
+  "title": "Singapore: 53% of Jobseekers Dropped an Application After Checking the Employer, Indeed Survey Finds",
+  "category": "Hiring & Retention",
+  "countries": [
+    "Singapore"
+  ],
+  "articleType": "analysis",
+  "dek": "A poll of 1,200 Singapore residents by the job site Indeed suggests that many candidates leave before the company knows they exist. With only 5.7% of employed residents changing jobs in a year, the silent loss of passive candidates deserves as much attention as the number of applications.",
+  "summaryHtml": "<ul><li>Indeed polled 1,200 residents aged 21 to 65 in July. They worked in technology, financial services, professional services, healthcare, and consumer goods and retail. Results were released on 21 December 2026.</li><li>53% had decided not to apply after researching an employer. The share was 59% among passive jobseekers and 48% among active ones.</li><li>The main reasons were negative reviews of management or culture (55%), missing or vague salary information (52%) and little evidence of career growth (50%).</li><li>34% had used artificial intelligence (AI) tools to research employers in the previous three months.</li><li>Ministry of Manpower (MOM) data show that 5.7% of employed residents changed jobs in the past year, down from 6.2% in 2025.</li></ul>",
+  "analysisHtml": "<h3>A loss that the recruitment report does not show</h3><p>Most hiring reports begin when an application arrives. They show how many people applied, were interviewed and accepted. The person who read two reviews, found no salary range and closed the page does not appear anywhere. A weak response to an advertisement is then easily explained as a shortage of candidates, and the advertisement is simply posted again.</p><p>The survey does not prove that any one company loses half of its candidates. The report says that people decided against applying, but not how often. A careful reading is that checking the employer is now a normal step before applying, and that the result is often negative.</p><h3>Passive candidates are harder to win in a slow market</h3><p>The gap between passive and active jobseekers is 11 points. This is logical: a person who is not in a hurry to leave needs only one doubt to stay. MOM’s figures make this group more important. The share of residents who changed jobs fell again in 2026, and the ministry links this to lower turnover and softer hiring.</p><p>MOM also reports that about seven in ten full-time job switchers aged 25 to 64 had real income growth. Those who do move therefore often have a financial reason. An advertisement with no pay information hides the point that many of them check first.</p><h3>Two of the three reasons are under HR’s control</h3><p>Changing a company’s culture takes years. Writing a salary range and describing a real career step takes an afternoon, although pay information may need approval from leaders who worry about the reaction of current staff. That worry is fair, and it is a reason to check internal pay differences before publishing a range, not a reason to stay silent for ever.</p><p>Reviews need a different approach. Asked about an employer rated 3.2 stars, 89% said their view would improve if the company answered reviews and published a clear action plan. In a direct comparison, 46% would trust review sites and 5% the company’s own careers page. A better careers page alone is therefore unlikely to solve the problem.</p><h3>Be careful with the source</h3><p>Indeed runs a job site that carries employer reviews and sells recruitment services, so it has an interest in this subject. We read a media report of the release, not the original, and the report gives no margin of error. The poll also covered five sectors only. Use the numbers as a prompt to check your own process, not as a benchmark.</p>",
+  "actionHtml": "<h3>For Talent Leads</h3><ol><li>Open your three hardest vacancies on a phone as a candidate would. Note whether pay, the manager’s role and the next career step are visible within one minute.</li><li>Ask the next ten candidates what they checked before applying and what nearly stopped them. Record the answers in one shared list.</li><li>Ask two AI tools what it is like to work at your company. If an answer is wrong, find the public page it came from and correct what you control.</li></ol><h3>For HR Business Partners</h3><ol><li>Read the last 20 public reviews and group them by theme. Bring the largest theme to the department head with one proposed action.</li><li>Agree who answers reviews, within how many days, and what may not be mentioned, such as personal details.</li></ol><h3>For HR Directors</h3><ol><li>Before publishing salary ranges, compare them with the pay of current staff in the same job and prepare an answer for those below the middle.</li></ol>",
+  "faqHtml": "<h3>Why do jobseekers in Singapore decide not to apply?</h3><p>In Indeed’s survey the most common reasons were negative reviews about management or culture, unclear salary information and little evidence of career growth. People could choose more than one reason.</p><h3>How many residents change jobs in Singapore each year?</h3><p>MOM’s advance release puts the share at 5.7% of employed residents in 2026, compared with 6.2% in 2025.</p><h3>Should a company reply to negative employer reviews?</h3><p>The survey suggests that replies combined with a visible action plan improve how candidates see the company. A reply should be short, polite and free of personal information.</p>",
+  "dataFigure": "53%",
+  "dataLabel": "Singapore jobseekers who decided not to apply after researching an employer",
+  "dataSource": "Indeed survey, released 21 December 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Active",
+        "value": 48,
+        "display": "48%"
+      },
+      {
+        "label": "Passive",
+        "value": 59,
+        "display": "59%"
+      },
+      {
+        "label": "All",
+        "value": 53,
+        "display": "53%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "DANAMIC",
+      "title": "53% of Singapore Jobseekers Have Skipped Applying After Checking Out an Employer",
+      "url": "https://danamic.org/2026/12/30/53-of-singapore-jobseekers-have-skipped-applying-after-checking-out-an-employer/",
+      "date": "30 December 2026"
+    },
+    {
+      "name": "Ministry of Manpower, Singapore",
+      "title": "Labour Force in Singapore Advance Release 2026",
+      "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1127-labour-force-in-singapore-advance-release-2026",
+      "date": "27 November 2026"
+    }
+  ],
+  "seoTitle": "Singapore: 53% of Jobseekers Skip Firms After Research",
+  "seoDescription": "An Indeed survey in Singapore finds 53% of jobseekers dropped an application after checking the employer. The reasons, and what talent teams can check.",
+  "audience": [
+    "Talent Lead",
+    "HR Business Partner",
+    "HR Director"
+  ],
+  "tags": [
+    "Employer branding",
+    "Recruitment",
+    "Indeed",
+    "Salary transparency",
+    "Employer reviews",
+    "Ministry of Manpower"
+  ],
+  "publishAt": "2027-01-01T13:15:00+08:00",
+  "language": "en",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/vriacademy-review-content/main/images/singapore-53-percent-jobseekers-skip-applying-after-employer-check-2026.jpg"
+}
